@@ -1,0 +1,11 @@
+{"id":"Torture1","title_top":"REAL OR MYTH? PART 1","speed":0.86,
+"cover":{"img":"tp/f20.jpg","title":"10 torture devices. Some never existed. Part 1","focus_y":0.5},
+"comment":"COMMENT 'PART 2'",
+"lines":[
+{"id":"hook","text":"Ten torture devices. Some were real. Some were invented later, to sell tickets."},
+{"id":"l1","text":"Number ten. The pillory. A wooden frame that locked your head and hands in place, out in public.","shots":[{"clip":"tort/a_pillory.mp4"}]},
+{"id":"l2","text":"Then the crowd got to punish you too. Real. England only abolished the pillory in 1837.","hit":true,"shots":[{"img":"tp/f07.jpg","mode":"up"},{"img":"tp/f04.jpg","mode":"in","tint":"dark"}]},
+{"id":"l3","text":"Number nine. The scold's bridle. An iron cage locked around the head, with a tab inside the mouth, so you couldn't talk.","shots":[{"clip":"tort/a_bridle.mp4"}]},
+{"id":"l4","text":"First recorded in Scotland in 1567. It was used mostly on women, accused of gossip or scolding. Real.","hit":true,"shots":[{"img":"tp/f20.jpg","mode":"in","tint":"dark"},{"img":"tp/f21.jpg","mode":"up"}]},
+{"id":"end","text":"Two real so far. The myths are coming. Comment part two, partner."}
+]}
