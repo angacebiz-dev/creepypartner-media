@@ -1,0 +1,47 @@
+{
+"name": "lafayette",
+"ritual": "Comment 'LET US IN'",
+"slides": [
+{
+"text": "THE CEMETERY NOBODY IS ALLOWED INTO",
+"img": "laf/f04.jpg",
+"cover": true
+},
+{
+"text": "New Orleans, Garden District. Lafayette Cemetery No. 1, founded in 1833.",
+"img": "laf/f00.jpg"
+},
+{
+"text": "The dead rest above ground, in family tombs and wall vaults.",
+"img": "laf/f03.jpg"
+},
+{
+"text": "In the 1800s, yellow fever tore through the city again and again. Many of its victims were buried here.",
+"img": "laf/f08.jpg",
+"tint": "dark"
+},
+{
+"text": "In 1878, one family, the Sercys, lost three children in two days to yellow fever.",
+"img": "laf/f05.jpg",
+"tint": "grey"
+},
+{
+"text": "Societies built tombs for their own. This one: the Society for the Relief of Destitute Orphan Boys.",
+"img": "laf/f02.jpg"
+},
+{
+"text": "Hollywood came too. It appears in 'Interview with the Vampire'.",
+"img": "laf/f12.jpg",
+"tint": "dark"
+},
+{
+"text": "Then, in September 2019, the city closed it to visitors for repairs. It's still closed to the public.",
+"img": "laf/f14.jpg"
+},
+{
+"text": "Only families of those buried inside can visit, by appointment.",
+"img": "laf/f11.jpg",
+"tint": "dark"
+}
+]
+}
