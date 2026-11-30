@@ -4,7 +4,7 @@
 "speed": 0.86,
 "cover": {
 "img": "tp/f84.jpg",
-"title": "The machine they used on Guy Fawkes. Part 4",
+"title": "The machine they used in the Tower of London. Part 4",
 "focus_y": 0.5
 },
 "comment": "COMMENT YOUR GUESS",
@@ -36,7 +36,7 @@
 },
 {
 "id": "l3",
-"text": "Number three. The rack. It stretched the body, to force a confession.",
+"text": "Number three. The torture rack. It stretched the body, to force a confession.",
 "shots": [
 {
 "clip": "tort/a_rack.mp4"
