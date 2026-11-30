@@ -1,0 +1,67 @@
+{
+"id": "Torture2",
+"title_top": "REAL OR MYTH? PART 2",
+"speed": 0.86,
+"cover": {
+"img": "tp/f41.jpg",
+"title": "Real or myth? One of these was never used. Part 2",
+"focus_y": 0.5
+},
+"comment": "COMMENT 'PART 3'",
+"lines": [
+{
+"id": "hook",
+"text": "Part two. One of these was never used."
+},
+{
+"id": "l1",
+"text": "Number eight. Thumbscrews. A small iron vise, tightened down on the thumbs. In Scotland, a version was called pilliwinks.",
+"shots": [
+{
+"clip": "tort/a_thumb.mp4"
+}
+]
+},
+{
+"id": "l2",
+"text": "In 1616, a French woman accused of witchcraft, Jacquotte Tixerand, was put through the thumbscrews and the rack. Real.",
+"hit": true,
+"shots": [
+{
+"img": "tp/f41.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "tp/f40.jpg",
+"mode": "up"
+}
+]
+},
+{
+"id": "l3",
+"text": "Number seven. The pear of anguish. A metal pear that supposedly opened up inside a victim's mouth.",
+"shots": [
+{
+"clip": "tort/a_pear.mp4"
+}
+]
+},
+{
+"id": "l4",
+"text": "But historian Chris Bishop found these objects first show up in the middle of the 1800s. Myth.",
+"hit": true,
+"shots": [
+{
+"img": "tp/f81.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "end",
+"text": "One real. One fake. Comment part three, partner."
+}
+]
+}
