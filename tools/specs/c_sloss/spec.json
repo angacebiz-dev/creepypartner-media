@@ -1,0 +1,47 @@
+{
+"name": "sloss",
+"ritual": "Comment 'GRAVEYARD SHIFT' if you'd work it",
+"slides": [
+{
+"text": "THE GHOST OF A MAN NOBODY CAN PROVE EXISTED",
+"img": "sloss/f03.jpg",
+"cover": true
+},
+{
+"text": "Birmingham, Alabama. Sloss Furnaces made pig iron here from 1882 to 1971.",
+"img": "sloss/f01.jpg"
+},
+{
+"text": "Brutal heat. Night shifts. Men worked beside molten iron.",
+"img": "sloss/f12.jpg",
+"tint": "dark"
+},
+{
+"text": "The legend: in the early 1900s a cruel foreman ran the graveyard shift. James 'Slag' Wormwood.",
+"img": "sloss/f07.jpg",
+"tint": "dark"
+},
+{
+"text": "The story says his own workers wanted him gone. One night he fell from the top of the biggest furnace, 'Big Alice'.",
+"img": "sloss/f05.jpg",
+"tint": "grey"
+},
+{
+"text": "Since then, people report sudden cold spots by the furnaces, often on the old graveyard shift.",
+"img": "sloss/f14.jpg",
+"tint": "dark"
+},
+{
+"text": "But no one has ever produced a record that Slag Wormwood lived or died here.",
+"img": "sloss/f09.jpg"
+},
+{
+"text": "Southern storyteller Kathryn Tucker Windham wrote a whole book about it in 1987: 'The Ghost in the Sloss Furnaces.'",
+"img": "sloss/f04.jpg"
+},
+{
+"text": "Sloss became a National Historic Landmark in 1981. Today you can walk it, and every October it becomes a haunted attraction.",
+"img": "sloss/f10.jpg"
+}
+]
+}
