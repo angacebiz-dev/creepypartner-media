@@ -1,0 +1,12 @@
+{"id":"Glasnevin","title_top":"GLASNEVIN CEMETERY","speed":0.86,
+"cover":{"img":"glas/f06.jpg","title":"They built watchtowers to guard the dead","focus_y":0.5},
+"comment":"COMMENT 'GUARD THE GRAVES'",
+"lines":[
+{"id":"hook","text":"They built watchtowers to guard the dead."},
+{"id":"l1","text":"Dublin, 1832. Glasnevin Cemetery opens, so Catholics and Protestants alike can bury their dead with dignity.","shots":[{"img":"glas/f00.jpg","mode":"in"},{"img":"glas/f02.jpg","mode":"pan","tint":"grey"}]},
+{"id":"l2","text":"But Dublin had a problem. Body snatchers. Men who dug up the newly buried at night and sold them to surgeons.","hit":true,"shots":[{"img":"glas/f06.jpg","mode":"up","tint":"night"},{"img":"glas/f07.jpg","mode":"in","tint":"dark"}]},
+{"id":"l3","text":"So Glasnevin built high walls. Strong gates. And watchtowers around the edge.","shots":[{"img":"glas/f05.jpg","mode":"pan","tint":"grey"},{"img":"glas/f10.jpg","mode":"in"}]},
+{"id":"l4","text":"At night, watchmen patrolled the walls with dogs, to keep the dead in the ground.","hit":true,"shots":[{"img":"glas/f01.jpg","mode":"in","tint":"dark"}]},
+{"id":"l5","text":"Today, about one and a half million people are buried here. The watchtowers still stand. And you can walk among them on a tour.","shots":[{"img":"glas/f02.jpg","mode":"up"},{"img":"glas/f04.jpg","mode":"pan","tint":"grey"}]},
+{"id":"end","text":"Would you have taken the night watch? Comment guard the graves, partner."}
+]}
