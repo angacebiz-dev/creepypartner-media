@@ -1,0 +1,12 @@
+{"id":"YumaPrison","title_top":"YUMA TERRITORIAL PRISON","speed":0.86,
+"cover":{"img":"yuma/f16.jpg","title":"They built their own cells. Then they were locked inside","focus_y":0.5},
+"comment":"COMMENT 'DARK CELL'",
+"lines":[
+{"id":"hook","text":"They built their own cells."},
+{"id":"l1","text":"July 1, 1876. Yuma, Arizona Territory. The first seven inmates walked into a brand new prison... and were locked into the cells they had built themselves.","shots":[{"img":"yuma/f01.jpg","mode":"in"},{"img":"yuma/f04.jpg","mode":"up","tint":"grey"}]},
+{"id":"l2","text":"Granite walls. Strap iron doors. Desert heat. They called it the hell hole. At times, up to ten men were packed into one cell.","hit":true,"shots":[{"img":"yuma/f02.jpg","mode":"in","tint":"dark"},{"img":"yuma/f16.jpg","mode":"pan"}]},
+{"id":"l3","text":"In 1894, they carved a new punishment into the hill. The dark cell. Solitary, in total darkness. Bread and water, once a day.","hit":true,"shots":[{"img":"yuma/f15.jpg","mode":"in","tint":"night"}]},
+{"id":"l4","text":"Over thirty three years, it held just over three thousand prisoners. One hundred and four of them are still buried on the hill.","shots":[{"img":"yuma/f10.jpg","mode":"pan","tint":"grey"},{"img":"yuma/f12.jpg","mode":"up"}]},
+{"id":"l5","text":"It closed in 1909. Today it's a state historic park. And visitors say the dark cell is where the prison never let go.","shots":[{"img":"yuma/f00.jpg","mode":"in","tint":"dark"},{"img":"yuma/f03.jpg","mode":"in"}]},
+{"id":"end","text":"Would you spend one hour in the dark cell? Comment dark cell, partner."}
+]}
