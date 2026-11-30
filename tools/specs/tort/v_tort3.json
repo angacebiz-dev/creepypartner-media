@@ -1,0 +1,66 @@
+{
+"id": "Torture3",
+"title_top": "REAL OR MYTH? PART 3",
+"speed": 0.86,
+"cover": {
+"img": "tol/f01.jpg",
+"title": "A tyrant's bronze bull. Real or myth? Part 3",
+"focus_y": 0.5
+},
+"comment": "COMMENT 'PART 4'",
+"lines": [
+{
+"id": "hook",
+"text": "Part three. Prisons, and a bronze bull."
+},
+{
+"id": "l1",
+"text": "Number six. The manacles. Iron cuffs on the wrists. Prisoners were hung up by them.",
+"shots": [
+{
+"clip": "tort/a_manacles.mp4"
+}
+]
+},
+{
+"id": "l2",
+"text": "At the Tower of London, the manacles were one of three main instruments of torture, along with the rack and the scavenger's daughter. Real.",
+"hit": true,
+"shots": [
+{
+"img": "tol/f01.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "tol/f06.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l3",
+"text": "Number five. The brazen bull. A hollow bronze bull. The tyrant Phalaris of Sicily supposedly locked victims inside, and lit a fire underneath.",
+"shots": [
+{
+"clip": "tort/a_bull.mp4"
+}
+]
+},
+{
+"id": "l4",
+"text": "But that story comes from a Greek historian writing about five hundred years later. It's likely a myth, or heavily embellished. Legend.",
+"hit": true,
+"shots": [
+{
+"clip": "tort/a_bull.mp4"
+}
+]
+},
+{
+"id": "end",
+"text": "Two left on the way to number one. Comment part four, partner."
+}
+]
+}

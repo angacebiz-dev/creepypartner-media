@@ -1,0 +1,67 @@
+{
+"id": "Torture4",
+"title_top": "REAL OR MYTH? PART 4",
+"speed": 0.86,
+"cover": {
+"img": "tp/f84.jpg",
+"title": "The machine they used on Guy Fawkes. Part 4",
+"focus_y": 0.5
+},
+"comment": "COMMENT YOUR GUESS",
+"lines": [
+{
+"id": "hook",
+"text": "Part four. The top three start now."
+},
+{
+"id": "l1",
+"text": "Number four. The breaking wheel. Not just torture. In the German speaking lands, it was a common method of execution.",
+"shots": [
+{
+"clip": "tort/a_wheel.mp4"
+}
+]
+},
+{
+"id": "l2",
+"text": "This old engraving shows one, in public. Real.",
+"hit": true,
+"shots": [
+{
+"img": "tp/f100.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l3",
+"text": "Number three. The rack. It stretched the body, to force a confession.",
+"shots": [
+{
+"clip": "tort/a_rack.mp4"
+}
+]
+},
+{
+"id": "l4",
+"text": "In 1546, Anne Askew was racked in the Tower of London. And a royal warrant shows Guy Fawkes could be racked too, in 1605. Real.",
+"hit": true,
+"shots": [
+{
+"img": "tp/f84.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "tp/f82.jpg",
+"mode": "pan"
+}
+]
+},
+{
+"id": "end",
+"text": "Number one is next. Real, or myth? Comment your guess, partner."
+}
+]
+}

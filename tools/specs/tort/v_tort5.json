@@ -1,0 +1,68 @@
+{
+"id": "Torture5",
+"title_top": "REAL OR MYTH? PART 5",
+"speed": 0.86,
+"cover": {
+"img": "tp/f60.jpg",
+"title": "Number one is a lie. Part 5",
+"focus_y": 0.5
+},
+"comment": "COMMENT 'I KNEW IT'",
+"lines": [
+{
+"id": "hook",
+"text": "Part five. The top two."
+},
+{
+"id": "l1",
+"text": "Number two. The scavenger's daughter. Invented under Henry the Eighth, by Leonard Skevington, Lieutenant of the Tower of London.",
+"shots": [
+{
+"clip": "tort/a_scav.mp4"
+}
+]
+},
+{
+"id": "l2",
+"text": "Where the rack stretched you, this did the opposite. It squeezed. The Tower's records barely mention it, so it was probably rarely used. Real.",
+"hit": true,
+"shots": [
+{
+"img": "tol/f12.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l3",
+"text": "And number one. The iron maiden. A spiked iron cabinet. Museums across Europe and America put them on display.",
+"shots": [
+{
+"clip": "tort/a_maiden.mp4"
+}
+]
+},
+{
+"id": "l4",
+"text": "But there's no evidence of iron maidens before the eighteen hundreds. The famous one in Nuremberg was built in the early 1800s, and destroyed by bombing in World War Two. Myth.",
+"hit": true,
+"shots": [
+{
+"img": "tp/f60.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "tp/f64.jpg",
+"mode": "up",
+"tint": "grey"
+}
+]
+},
+{
+"id": "end",
+"text": "The most famous torture device of all was a myth. Did you guess it? Comment, partner."
+}
+]
+}
