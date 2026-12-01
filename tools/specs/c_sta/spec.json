@@ -1,49 +1,11 @@
-{
- "name": "stanley",
- "caption": "Stephen King stayed one night in Room 217 at the Stanley Hotel in 1974. That night gave us The Shining. You can book the room today. Would you? Comment 'ROOM 217' if you'd stay #stanleyhotel #theshining #stephenking #hauntedhotel #colorado #creepy #horrormovies",
- "title": "The hotel behind The Shining",
- "ritual": "Comment 'ROOM 217' if you'd stay",
- "slides": [
-  {
-   "text": "THIS HOTEL GAVE STEPHEN KING THE SHINING",
-   "img": "sta/f12.jpg",
-   "cover": true
-  },
-  {
-   "text": "Estes Park, Colorado. The Stanley Hotel opened in 1909, high in the Rocky Mountains.",
-   "img": "sta/L9873.jpg"
-  },
-  {
-   "text": "It was built by F.O. Stanley, co-inventor of the Stanley Steamer car.",
-   "img": "sta/f15.jpg",
-   "tint": "grey"
-  },
-  {
-   "text": "October 1974. Stephen King and his wife check in... the night before the hotel shuts down for winter.",
-   "img": "sta/f13.jpg",
-   "tint": "dark"
-  },
-  {
-   "text": "They were almost the only guests. Empty halls. Chairs stacked on tables. They stayed in Room 217.",
-   "img": "sta/f22.jpg",
-   "tint": "grey"
-  },
-  {
-   "text": "King said he had a nightmare that night about his young son being chased through the halls.",
-   "img": "sta/L9870.jpg",
-   "tint": "dark"
-  },
-  {
-   "text": "By morning, he had the idea for The Shining.",
-   "img": "sta/f11.jpg"
-  },
-  {
-   "text": "For decades staff and guests have reported strange things: footsteps, voices, a piano playing by itself.",
-   "img": "sta/f23_b.jpg"
-  },
-  {
-   "text": "Room 217 is now one of the most requested rooms in the hotel. You can book it tonight.",
-   "img": "sta/L9871.jpg"
-  }
- ]
-}
+{"name":"staugustine","ritual":"Comment 'WE REMEMBER HER'","slides":[
+{"text":"THREE GIRLS DIED WHILE THIS LIGHTHOUSE WAS BEING BUILT","img":"sta2/f13.jpg","cover":true},
+{"text":"St. Augustine, Florida. The St. Augustine Lighthouse. A 165-foot tower.","img":"sta/f00.jpg"},
+{"text":"The sea was eating away at the old Spanish watchtower that held the light. So in 1871, work began on a new tower.","img":"sta/f03.jpg","tint":"grey"},
+{"text":"Superintendent Hezekiah Pittee came from Maine to build it, and brought his family.","img":"sta2/f10.jpg"},
+{"text":"July 10, 1873. His daughters Mary, 15, Eliza, 13, and Carrie, 4, climbed into a supply cart with another girl, about 10.","img":"sta/f17.jpg","tint":"grey"},
+{"text":"A wooden stop board wasn't in place. The cart ran down the track and flipped into the water.","img":"sta2/f19.jpg","tint":"dark"},
+{"text":"A young worker, Dan Sessions, lifted the cart off the girls. Only the youngest, Carrie, survived.","img":"sta2/f18.jpg","tint":"dark"},
+{"text":"The Pittees took their daughters home to Maine. The other girl's name, and her grave, have never been found.","img":"sta2/f14.jpg","tint":"night"},
+{"text":"Today the lighthouse runs its own ghost tours. At night. Inside the tower.","img":"sta/f02.jpg","tint":"dark"}
+]}
