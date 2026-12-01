@@ -1,0 +1,13 @@
+{"id":"Pendle","title_top":"THE PENDLE WITCHES","speed":0.86,
+"cover":{"img":"pen/f13.jpg","title":"A 9-year-old sent her family to the gallows","focus_y":0.5},
+"comment":"COMMENT 'JUSTICE FOR ALICE'",
+"lines":[
+{"id":"hook","text":"A nine year old girl sent her own family to the gallows."},
+{"id":"l1","text":"Lancashire, England. March 1612. On a road near Colne, a young woman named Alizon Device asks a peddler for some pins. He refuses. Moments later, he collapses.","shots":[{"img":"pen/f11.jpg","mode":"pan","tint":"grey"},{"img":"pen/f00.jpg","mode":"in","tint":"dark"}]},
+{"id":"l2","text":"Alizon confesses. She says she cursed him. And the magistrate starts asking questions.","shots":[{"img":"pen/f21.jpg","mode":"in","tint":"night"}]},
+{"id":"l3","text":"Two old families of healers under Pendle Hill are dragged in. Old Demdike, and Old Chattox. Both elderly widows. Demdike dies in Lancaster Castle's jail before her trial.","hit":true,"shots":[{"img":"pen/f13.jpg","mode":"pan","tint":"dark"},{"img":"lanc/f00.jpg","mode":"up","tint":"night"}]},
+{"id":"l4","text":"August 1612. The star witness is Jennet Device. She is nine years old. She testifies against her own mother, sister and brother. Her mother is taken out of court, screaming.","hit":true,"shots":[{"img":"lanc/f03.jpg","mode":"in","tint":"dark"},{"img":"lanc/f04.jpg","mode":"up","tint":"grey"}]},
+{"id":"l5","text":"On August 20, 1612, ten people are hanged on the moor above Lancaster. One of them, Alice Nutter, never confessed. Not even on the gallows.","shots":[{"img":"pen/f22.jpg","mode":"in","tint":"night"},{"img":"pen/f20.jpg","mode":"pan","tint":"dark"}]},
+{"id":"l6","text":"Lancaster Castle still stands above the town. And the signs on Pendle Hill still say beware of witches.","shots":[{"img":"lanc/f07.jpg","mode":"up","tint":"grey"},{"img":"pen/f17.jpg","mode":"in"}]},
+{"id":"end","text":"Did Alice Nutter deserve the rope? Comment justice for Alice, partner."}
+]}
