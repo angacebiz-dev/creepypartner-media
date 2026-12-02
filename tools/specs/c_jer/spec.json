@@ -1,0 +1,49 @@
+{
+"name": "jeromegrand",
+"ritual": "Comment 'TAKE THE STAIRS'",
+"slides": [
+{
+"text": "THIS HOTEL WAS A HOSPITAL FOR 23 YEARS",
+"img": "jer/f01.jpg",
+"cover": true
+},
+{
+"text": "Jerome, Arizona. A copper mining town on the side of a mountain.",
+"img": "jer/f19.jpg",
+"tint": "grey"
+},
+{
+"text": "January 1927: a copper company opened a hospital here, built of concrete to survive the mine blasts.",
+"img": "jer/f04.jpg"
+},
+{
+"text": "In 1930 it was called the most modern hospital in Arizona. It had the state's first self-service elevator.",
+"img": "jer/f05.jpg",
+"tint": "grey"
+},
+{
+"text": "The hospital closed in 1950. A few years later the mines closed too, and the town nearly emptied.",
+"img": "jer/f10.jpg",
+"tint": "night"
+},
+{
+"text": "The building stood empty for more than 40 years.",
+"img": "jer/f06.jpg",
+"tint": "dark"
+},
+{
+"text": "1994: Larry Altherr bought it. In 1996 it opened as the Jerome Grand Hotel.",
+"img": "jer/f02c.jpg"
+},
+{
+"text": "The old Otis elevator still carries guests. A story says a maintenance man died beneath it. Nobody has proven it.",
+"img": "jer/f16.jpg",
+"tint": "dark"
+},
+{
+"text": "Guests write their ghost stories in books at the front desk.",
+"img": "jer/f09.jpg",
+"tint": "night"
+}
+]
+}
