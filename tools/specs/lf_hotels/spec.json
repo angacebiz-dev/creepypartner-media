@@ -1,0 +1,296 @@
+{
+"id": "Hotels4",
+"title_top": "4 HAUNTED HOTELS\nYOU CAN ACTUALLY BOOK",
+"speed": 0.86,
+"comment": "WHICH ROOM?",
+"lines": [
+{
+"id": "hook",
+"text": "A hospital on a mountain. A fake cancer cure. A house where two people were murdered. And the hotel that gave Stephen King The Shining. Four real places, partner. And you can book a room in every one."
+},
+{
+"id": "j1",
+"chapter": "NUMBER FOUR|JEROME GRAND HOTEL, ARIZONA",
+"text": "The town of Jerome, Arizona. A copper mining town, hanging off the side of a mountain.",
+"shots": [
+{
+"img": "jer/f19.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "jer/f01.jpg",
+"mode": "in"
+}
+]
+},
+{
+"id": "j2",
+"text": "In January 1927, the United Verde Copper Company opened a hospital here, high on the hill. Concrete, built to stand up to the blasting from the mines. In 1930 it was called the most modern hospital in Arizona.",
+"shots": [
+{
+"img": "jer/f04.jpg",
+"mode": "up",
+"tint": "grey"
+},
+{
+"img": "jer/f06.jpg",
+"mode": "pan"
+}
+]
+},
+{
+"id": "j3",
+"text": "It had Arizona's first self service elevator, made by Otis. The hospital closed in 1950. A few years later the mines closed too, and the town nearly emptied.",
+"hit": true,
+"shots": [
+{
+"img": "jer/f05.jpg",
+"mode": "up",
+"tint": "dark"
+},
+{
+"img": "jer/f10.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "j4",
+"text": "The building stood empty for more than forty years. Then in 1994, Larry Altherr bought it, and in 1996 it opened as the Jerome Grand Hotel.",
+"shots": [
+{
+"img": "jer2/f05.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "jer/f16.jpg",
+"mode": "up"
+}
+]
+},
+{
+"id": "j5",
+"text": "The old elevator still carries guests. There is a story that a maintenance man died beneath it. Nobody has proven it. But guests write their ghost stories in books, at the front desk.",
+"shots": [
+{
+"img": "jer/f09.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "jer/f19.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "c1",
+"chapter": "NUMBER THREE|THE CRESCENT HOTEL, ARKANSAS",
+"text": "Eureka Springs, Arkansas. The Crescent Hotel opened in 1886, a luxury resort in the Ozark mountains.",
+"shots": [
+{
+"img": "cres/f19.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "cres/f00.jpg",
+"mode": "in"
+}
+]
+},
+{
+"id": "c2",
+"text": "In 1937, a man named Norman Baker bought it. He had no medical license. He opened the Baker Cancer Hospital, and promised a cure without surgery.",
+"hit": true,
+"shots": [
+{
+"img": "cres/f12.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "cres/f06.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "c3",
+"text": "Desperate patients came from all over the country. There was no cure. In 1940, Baker went to federal prison for mail fraud.",
+"shots": [
+{
+"img": "cres/f09.jpg",
+"mode": "up",
+"tint": "dark"
+},
+{
+"img": "cres/f15.jpg",
+"mode": "up",
+"tint": "grey"
+}
+]
+},
+{
+"id": "c4",
+"text": "Today it is a hotel again, with ghost tours every night. The tours go down to the basement he used as a morgue. And staff say a ghost called Michael likes room two eighteen.",
+"shots": [
+{
+"img": "cres/f01.jpg",
+"mode": "up",
+"tint": "night"
+},
+{
+"img": "cres/f03.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l1",
+"chapter": "NUMBER TWO|THE LIZZIE BORDEN HOUSE, MASSACHUSETTS",
+"text": "Fall River, Massachusetts. Ninety two Second Street.",
+"shots": [
+{
+"img": "liz2/f02.jpg",
+"mode": "pan",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l2",
+"text": "On the morning of August 4, 1892, Andrew Borden, sixty nine, and his wife Abby, sixty four, were killed inside this house.",
+"hit": true,
+"shots": [
+{
+"img": "liz2/f01.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "liz2/f06.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "l3",
+"text": "A week later, police arrested Andrew's daughter, Lizzie. In June 1893, a jury of twelve men found her not guilty. The murders remain officially unsolved.",
+"shots": [
+{
+"img": "liz2/f12.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "liz2/f13.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l4",
+"text": "Today the house is a bed and breakfast, and a museum. You can sleep in Lizzie's room. Or in Andrew and Abby's.",
+"shots": [
+{
+"img": "liz2/f03.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "liz2/f11.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+},
+{
+"id": "s1",
+"chapter": "NUMBER ONE|THE STANLEY HOTEL, COLORADO",
+"text": "Estes Park, Colorado. In 1903, an inventor named F. O. Stanley came to these mountains, sick and underweight. He got better. And he stayed.",
+"shots": [
+{
+"img": "stan/f07.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "stan/f17.jpg",
+"mode": "in"
+}
+]
+},
+{
+"id": "s2",
+"text": "In 1909, he opened a grand hotel here. Electric lights, telephones, a bathroom in the rooms. His Stanley Steamer car still sits in the lobby.",
+"shots": [
+{
+"img": "stan/f03.jpg",
+"mode": "in"
+},
+{
+"img": "stan/f08.jpg",
+"mode": "pan",
+"tint": "grey"
+}
+]
+},
+{
+"id": "s3",
+"text": "In 1974, a young author and his wife checked in. It was the hotel's last day of the season. They were given room two seventeen.",
+"hit": true,
+"shots": [
+{
+"img": "stan/f14.jpg",
+"mode": "up",
+"tint": "dark"
+},
+{
+"img": "stan/f12.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "s4",
+"text": "The author was Stephen King. That one night became The Shining.",
+"shots": [
+{
+"img": "stan/f06.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+},
+{
+"id": "s5",
+"text": "Tour guides say a housekeeper, Elizabeth Wilson, was badly hurt in an explosion in room two seventeen. She survived. They say she never really left.",
+"shots": [
+{
+"img": "stan/f04.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "stan/f11.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "end",
+"text": "Four hotels. Two old hospitals, one murder house, and room two seventeen. Which room would you book? Tell me in the comments. Subscribe for more files. I'll be waiting, partner."
+}
+]
+}
