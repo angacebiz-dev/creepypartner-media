@@ -1,0 +1,51 @@
+{
+"name": "kilmainham",
+"ritual": "Comment 'NEVER FORGOTTEN'",
+"slides": [
+{
+"text": "14 MEN WERE EXECUTED AT THIS PRISON IN 1916",
+"img": "kil2/f12.jpg",
+"cover": true
+},
+{
+"text": "Kilmainham Gaol, Dublin. The stone outside says 1787. It opened in 1796 as the county gaol.",
+"img": "kil2/f11.jpg",
+"tint": "grey"
+},
+{
+"text": "Above the door, serpents carved in stone.",
+"img": "kil2/f07.jpg",
+"tint": "dark"
+},
+{
+"text": "In the old West Wing, the cells were cramped and dark.",
+"img": "kil/f01.jpg",
+"tint": "dark"
+},
+{
+"text": "In the Great Famine, people broke the law just to be fed. Women and children slept on corridor floors.",
+"img": "kil/f03.jpg",
+"tint": "night"
+},
+{
+"text": "The youngest prisoner is believed to have been just seven.",
+"img": "kil2/f13.jpg",
+"tint": "night"
+},
+{
+"text": "May 1916. After the Easter Rising, 14 of its leaders were executed by firing squad in the Stonebreakers' Yard.",
+"img": "kil/f06.jpg",
+"tint": "dark"
+},
+{
+"text": "The gaol closed in 1924. Volunteers began restoring it in the 1960s.",
+"img": "kil2/f02.jpg",
+"tint": "grey"
+},
+{
+"text": "Today it is Europe's largest unoccupied prison. You can only enter on a guided tour.",
+"img": "kil2/f01.jpg",
+"tint": "grey"
+}
+]
+}
