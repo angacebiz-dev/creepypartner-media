@@ -1,0 +1,50 @@
+{
+"name": "greyfriarsbobby",
+"ritual": "Comment 'STICK FOR BOBBY'",
+"slides": [
+{
+"text": "HE GUARDED HIS MASTER'S GRAVE FOR 14 YEARS. OR DID HE?",
+"img": "bob/f10.jpg",
+"cover": true
+},
+{
+"text": "Edinburgh, February 1858. Night watchman John Gray dies of tuberculosis. He is buried in Greyfriars Kirkyard.",
+"img": "gfk/f07.jpg",
+"tint": "grey"
+},
+{
+"text": "His little terrier, Bobby, is said to have stayed by the grave. For 14 years.",
+"img": "gfk/f12.jpg",
+"tint": "dark"
+},
+{
+"text": "1867: every dog needed a licence. The Lord Provost paid for Bobby's himself. The collar is in the Museum of Edinburgh.",
+"img": "gfk/f13.jpg",
+"tint": "grey"
+},
+{
+"text": "January 14, 1872: Bobby died. He was buried in the kirkyard too.",
+"img": "gfk/f08.jpg",
+"tint": "night"
+},
+{
+"text": "Then the city gave him a statue. People rubbed his nose for luck until it wore to gold.",
+"img": "bob/f02.jpg",
+"tint": "grey"
+},
+{
+"text": "In 2011, historian Jan Bondeson called it a stunt: a stray fed by locals... later replaced by a second dog.",
+"img": "bob/f12.jpg",
+"tint": "night"
+},
+{
+"text": "True loyalty, or a Victorian hoax? Nobody can prove it either way.",
+"img": "bob/f06.jpg",
+"tint": "dark"
+},
+{
+"text": "Today people still leave sticks on Bobby's grave.",
+"img": "bob/f01.jpg"
+}
+]
+}
