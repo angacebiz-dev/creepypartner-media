@@ -106,7 +106,9 @@ def build(spec_path, video=False):
         a = bg_photo(s["img"], s.get("focus", 0.45), s.get("zoom", 1.0), s.get("tint"), bool(s.get("cover"))) if s.get("img") else np.zeros((H, W, 3), np.float32) + 10
         im = render(a, s, i, n, s.get("img"))
         fn = f"{out}/{name}_{i + 1:02d}.jpg"; im.save(fn, quality=88); files.append(fn)
-    pa = np.asarray(Image.open("/home/claude/partner/THE_PARTNER_vertical_1080x1920.png").convert("RGB")).astype(np.float32) * 0.55
+    # End card: the cover photo darkened (no Partner image, so carousels contain nothing AI-made; Lodo Dec 3)
+    s0 = slides[0]
+    pa = bg_photo(s0["img"], s0.get("focus", 0.45), s0.get("zoom", 1.0), "dark", False) * 0.45 if s0.get("img") else np.zeros((H, W, 3), np.float32) + 10
     im = render(pa, {}, n - 1, n, end=True, ritual=S["ritual"])
     fn = f"{out}/{name}_{n:02d}.jpg"; im.save(fn, quality=88); files.append(fn)
     sheet = Image.new("RGB", (216 * n, 384))
