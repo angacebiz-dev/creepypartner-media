@@ -1,0 +1,50 @@
+{
+ "f12.jpg": {
+  "artist": "Joe Loong",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/87957708@N00/6111113842",
+  "pid": "6111113842",
+  "title": "DSCN0224"
+ },
+ "f11.jpg": {
+  "artist": "fhwrdh",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/71947277@N00/1015319133",
+  "pid": "1015319133",
+  "title": "Kilmainham Gaol"
+ },
+ "f07.jpg": {
+  "artist": "Adam Jones",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41000732@N04/43514478471",
+  "pid": "43514478471",
+  "title": "Detail of Exterior of Kilmainham Gaol - Kilmainham - Dublin - Ireland - 06"
+ },
+ "f13.jpg": {
+  "artist": "David Sim",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40223874@N00/3729942046",
+  "pid": "3729942046",
+  "title": "Kilmainham Gaol"
+ },
+ "f02.jpg": {
+  "artist": "Andrew Parnell",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/71893348@N00/215219085",
+  "pid": "215219085",
+  "title": "Kilmainham Gaol"
+ },
+ "f01.jpg": {
+  "artist": "David Jones",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/45457437@N00/3690968006",
+  "pid": "3690968006",
+  "title": "Kilmainham Gaol East Wing"
+ }
+}

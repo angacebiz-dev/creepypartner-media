@@ -1,0 +1,42 @@
+{
+ "f10.jpg": {
+  "artist": "Martin Myotis",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/192317721@N08/53746129008",
+  "pid": "53746129008",
+  "title": "Greyfriars Bobby   (\u2728 #1)"
+ },
+ "f02.jpg": {
+  "artist": "Mike Knapp",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/37719966@N03/5503349655",
+  "pid": "5503349655",
+  "title": "IMG_0290"
+ },
+ "f12.jpg": {
+  "artist": "MonkeyMyshkin",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/27462949@N00/2555791052",
+  "pid": "2555791052",
+  "title": "Edinburgh-5906"
+ },
+ "f06.jpg": {
+  "artist": "Spixey",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12414404@N03/3969206077",
+  "pid": "3969206077",
+  "title": "Greyfriars Bobby"
+ },
+ "f01.jpg": {
+  "artist": "Ben Heathwood",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131707339@N03/16873686412",
+  "pid": "16873686412",
+  "title": "Greyfriars Bobby"
+ }
+}

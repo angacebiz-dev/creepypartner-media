@@ -44,6 +44,21 @@ def decade(n):  # 1960 -> nineteen sixties, 1900 -> nineteen hundreds
 PRON = {"Boleyn": "Bullen", "Bodie": "Bohdee", "Sedlec": "Sedlets", "Aspairt": "Ahs-pair", "Philibert": "Fee-lee-bear", "Hallstatt": "Hall-shtat", "Evora": "Ehvora", "Evora's": "Ehvora's", "Frantisek": "Frantishek", "Schwarzenberg": "Schwarzen berg", "Glattke": "Glat-kee", "Golgotha": "Gol-guh-thuh", "911": "nine one one", "NOAA": "Noah", "NOAA's": "Noah's", "Cthulhu": "kuh Thoo loo", "Hokkaido": "Hoh kydoh", "Quesnel": "Kwuhnell", "Okiku": "Ohkeeku", "Eikichi": "Eh-kee-chee",
         "Tavernier": "Tavernyay", "Bagans": "Baygans", "Toschi": "Toskee", "Estes": "Esteez", "Ina": "Eyena", "Francisville": "Fransisville", "Villisca": "Vuh-Lisska", "Heilstatten": "Hile-shtetten", "Hoia": "Hoya", "Baciu": "Bah-choo", "Cluj": "Kloozh", "Napoca": "Nah-poka", "Laveau": "Lah-voe", "Speidel": "Spy-dell", "Swifte": "Swift", "Honecker": "Honnecker", "Glasnevin": "Glass nevvin", "Askew": "Asskew", "Recoleta": "Reckoh letta", "Rufina": "Roo feena", "Cambaceres": "Kahm bah sair ess", "Pittee": "Pitty", "Colne": "Cohln", "Alizon": "Alison", "Chattox": "Chat ox", "Close": "Clohss", "Gibo": "Gee boh", "Aiko": "Eye koh", "Gaol": "Jail", "gaol": "jail"}
 
+# phoneme-level fixes (Kokoro en-us phonemes -> what bm_lewis should say); applied via speak()
+PHONFIX = {"bˈɑːbi": "bˈɒbi"}  # Bobby: en-us /ɑː/ sounds like "Barbie" in bm_lewis (Dec 3 whisper check)
+
+
+def speak(k, text, **kw):
+    """Kokoro create() with say() + PHONFIX. Use instead of k.create(say(text), ...)."""
+    t = say(text)
+    ph = k.tokenizer.phonemize(t, kw.get("lang", "en-us"))
+    if any(a in ph for a in PHONFIX):
+        for a, b in PHONFIX.items():
+            ph = ph.replace(a, b)
+        return k.create(ph, is_phonemes=True, **kw)
+    return k.create(t, **kw)
+
+
 def say(text):
     for k, v in PRON.items():
         text = re.sub(r"\b%s\b" % k, v, text)

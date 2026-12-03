@@ -12,7 +12,7 @@ from scipy.signal import butter, sosfilt
 
 sys.path.insert(0, "/home/claude/partner/video02"); sys.path.insert(0, "/home/claude/partner")
 from tts import creepy
-from spoken import say
+from spoken import say, speak
 
 WK = "/home/claude/partner/wk/"; FONTS = "/home/claude/partner/fonts/"
 W, H, FPS = 1920, 1080, 24
@@ -27,7 +27,7 @@ if not os.path.exists("voice.wav") or "--revoice" in sys.argv:
     SR = 44100; t = 1.0; audio = [np.zeros(int(SR * 1.0))]; tl = []
     for L in spec["lines"]:
         segf = f"seg_{L['id']}.wav"
-        s, sr = k.create(say(L["text"]), voice="bm_lewis", speed=spec.get("speed", 0.86), lang="en-us")
+        s, sr = speak(k, L["text"], voice="bm_lewis", speed=spec.get("speed", 0.86), lang="en-us")
         sf.write("tmp.wav", s, sr); creepy("tmp.wav", segf, semis=-2.5)
         a, _ = sf.read(segf); a = a.mean(1) if a.ndim > 1 else a
         nz = np.where(np.abs(a) > 0.01)[0]; a = a[max(nz[0] - 400, 0): nz[-1] + 1500]

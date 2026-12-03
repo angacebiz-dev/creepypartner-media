@@ -1,0 +1,34 @@
+{
+ "f07.jpg": {
+  "artist": "Lisa",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/44372118@N05/4514207596",
+  "pid": "4514207596",
+  "title": ""
+ },
+ "f12.jpg": {
+  "artist": "Magnus Hagdorn",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43405950@N07/25749451851",
+  "pid": "25749451851",
+  "title": "Greyfriars Kirkyard"
+ },
+ "f13.jpg": {
+  "artist": "Olivia Mobbs",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/13319346@N05/24009680415",
+  "pid": "24009680415",
+  "title": "Greyfriars Kirkyard"
+ },
+ "f08.jpg": {
+  "artist": "Tony Austin",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/27948364@N00/5252078886",
+  "pid": "5252078886",
+  "title": "Greyfriars Kirkyard"
+ }
+}
