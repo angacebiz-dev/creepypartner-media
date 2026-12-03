@@ -1,0 +1,120 @@
+{
+"id": "MaryKingsClose",
+"title_top": "MARY KING'S CLOSE",
+"speed": 0.86,
+"cover": {
+"img": "mkc/f01.jpg",
+"title": "Strangers leave toys here for a girl who may never have existed",
+"focus_y": 0.5
+},
+"comment": "COMMENT 'FOR ANNIE'",
+"lines": [
+{
+"id": "hook",
+"text": "They leave toys for a ghost."
+},
+{
+"id": "l1",
+"text": "Edinburgh, Scotland. Under the City Chambers on the Royal Mile lies a whole street that was built over in 1753.",
+"shots": [
+{
+"img": "mkc2/f03.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "mkc2/f05.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l2",
+"text": "Mary King's Close. The legend says plague victims were walled in down here in 1645, and left to die. That part is a myth.",
+"hit": true,
+"shots": [
+{
+"img": "mkc/f00.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "mkc/f03.jpg",
+"mode": "pan",
+"tint": "night"
+}
+]
+},
+{
+"id": "l3",
+"text": "But in the 1990s, a Japanese psychic named Aiko Gibo stopped at a small room off Allan's Close. She said a lost little girl was standing beside her... and the girl had lost her doll.",
+"hit": true,
+"shots": [
+{
+"img": "mkc/f01.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "mkc2/f21.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+},
+{
+"id": "l4",
+"text": "Gibo bought a doll from a shop on the Royal Mile, and left it in the room. The girl became known as Annie.",
+"shots": [
+{
+"img": "mkc2/f22.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "mkc/f04.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+},
+{
+"id": "l5",
+"text": "Since then, visitors from all over the world have brought her dolls, toys, even police badges. Yet the attraction's own researchers have never found a child named Annie in the history books.",
+"shots": [
+{
+"img": "mkc2/f00.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "mkc2/f06.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l6",
+"text": "On April 17, 2019, the first doll vanished from its spot. It has never been found. You can still walk Mary King's Close today, on a guided tour.",
+"hit": true,
+"shots": [
+{
+"img": "mkc/f04.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "mkc2/f05.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+},
+{
+"id": "end",
+"text": "Leave Annie a toy in the comments. Comment, for Annie, partner."
+}
+]
+}
