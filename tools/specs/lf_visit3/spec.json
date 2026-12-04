@@ -1,0 +1,280 @@
+{
+"id": "Visit3",
+"title_top": "4 HAUNTED PLACES\nYOU CAN STILL VISIT",
+"speed": 0.86,
+"comment": "WHICH ONE?",
+"lines": [
+{
+"id": "hook",
+"text": "A prison built by its own prisoners. A bellman who promised he'd come back. A queen who ran for her life down a gallery. And the town where Dracula was born. Four real places, partner. All four are open."
+},
+{
+"id": "a1",
+"chapter": "NUMBER FOUR|FREMANTLE PRISON, AUSTRALIA",
+"text": "Fremantle, Western Australia. Between 1852 and 1859, convicts shipped out from Britain cut limestone from this hill... and built the prison that would hold them.",
+"shots": [
+{
+"img": "frem/f03.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "frem/f13.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "a2",
+"text": "Forty four people were hanged inside. Forty three men, and one woman. The last hanging was in 1964.",
+"hit": true,
+"shots": [
+{
+"img": "frem/f02.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "frem/f18.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "a3",
+"text": "In 1988, prisoners rioted, took five officers hostage, and set parts of the prison on fire. It closed in 1991.",
+"shots": [
+{
+"img": "frem/f07.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "frem/f15.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "a4",
+"text": "Today it's a World Heritage site. You can walk the cells by torchlight, or ride a boat through the convict tunnels underneath.",
+"shots": [
+{
+"img": "frem/f09.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "frem/f05.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "b1",
+"chapter": "NUMBER THREE|BANFF SPRINGS HOTEL, CANADA",
+"text": "The Canadian Rockies. The Banff Springs Hotel, built by the Canadian Pacific Railway, welcomed its first guests in 1888.",
+"shots": [
+{
+"img": "banff/f00.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "banff/f12.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "b2",
+"text": "Its most famous ghost is a bride, said to have fallen on a marble staircase when her gown brushed a candle. But the stories can't agree on the decade, or how she fell. Not one of them gives her name.",
+"shots": [
+{
+"img": "banff2/f10.jpg",
+"mode": "up",
+"tint": "dark"
+},
+{
+"img": "banff2/f02.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "b3",
+"text": "The other ghost has a name. Sam McAuley, head bellman in the sixties and seventies. Sam always said that when he died, he'd come back to haunt the hotel.",
+"hit": true,
+"shots": [
+{
+"img": "banff2/f09.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "banff2/f13.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+},
+{
+"id": "b4",
+"text": "Since he died in the mid seventies, guests say an old bellman in an old uniform helps with their bags... and vanishes before they can tip him.",
+"shots": [
+{
+"img": "banff2/f01.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "banff/f05.jpg",
+"mode": "pan",
+"tint": "grey"
+}
+]
+},
+{
+"id": "c1",
+"chapter": "NUMBER TWO|HAMPTON COURT PALACE, ENGLAND",
+"text": "Hampton Court Palace, on the River Thames. 1541. King Henry the Eighth's teenage queen, Catherine Howard, is accused, and kept under guard in her rooms.",
+"shots": [
+{
+"img": "hcp/f03.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "hcp2/f02.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c2",
+"text": "The legend says she broke free and ran down this gallery, screaming for the King, who was at prayer in the Chapel. The guards caught her just before the door.",
+"hit": true,
+"shots": [
+{
+"img": "hcp3/f00.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "hcp/f08.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "c3",
+"text": "Three months later, she was beheaded at the Tower of London. But her ghost wasn't really reported until the eighteen hundreds... and the famous postcards of her ghost were faked.",
+"shots": [
+{
+"img": "hcp2/f12.jpg",
+"mode": "up",
+"tint": "night"
+},
+{
+"img": "hcp/f19.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c4",
+"text": "Historian Lucy Worsley says the gallery's cold spot is just a draught from the stairs. You can walk it today, and decide for yourself.",
+"shots": [
+{
+"img": "hcp/f07.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "hcp2/f16.jpg",
+"mode": "pan",
+"tint": "grey"
+}
+]
+},
+{
+"id": "d1",
+"chapter": "NUMBER ONE|WHITBY, ENGLAND",
+"text": "Whitby, on the Yorkshire coast. An abbey's ruins on the cliff. Summer 1890, an author named Bram Stoker checks into a guesthouse at 6 Royal Crescent.",
+"shots": [
+{
+"img": "whit/f15.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "whit4/f01.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "d2",
+"text": "On August 8th, in the town library, he opens an old book about Wallachia, and copies down one line. Dracula, in the Wallachian language, means devil.",
+"hit": true,
+"shots": [
+{
+"img": "whit/f12.jpg",
+"mode": "up",
+"tint": "night"
+},
+{
+"img": "whit/f08.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "d3",
+"text": "Five years earlier, a Russian ship, the Dmitry from Narva, had run aground below the cliff. In his novel she becomes the Demeter, from Varna... and Dracula leaps ashore as a huge dog, and runs up the 199 steps.",
+"shots": [
+{
+"img": "whit4/f02.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "whit2/f00.jpg",
+"mode": "up",
+"tint": "grey"
+}
+]
+},
+{
+"id": "d4",
+"text": "He even wrote down names from the gravestones in the churchyard. The steps, the church and the abbey are all still there.",
+"shots": [
+{
+"img": "whit3/f02.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "whit3/f05.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "end",
+"text": "Four places. A prison, a hotel, a palace, and a town on a cliff. Which one would you visit after dark? Tell me in the comments. Subscribe for more files. I'll be waiting, partner."
+}
+]
+}
