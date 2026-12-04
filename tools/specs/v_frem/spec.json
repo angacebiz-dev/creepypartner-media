@@ -1,0 +1,12 @@
+{"id":"Fremantle","title_top":"FREMANTLE PRISON","speed":0.86,
+"cover":{"img":"frem/f00.jpg","title":"44 people were hanged inside this prison","focus_y":0.5},
+"comment":"COMMENT 'LIGHTS OUT'",
+"lines":[
+{"id":"hook","text":"The convicts built this prison themselves. Out of the hill it stands on."},
+{"id":"l1","text":"Fremantle, Western Australia. Between 1852 and 1859, convicts shipped out from Britain cut limestone from this very hill... and built the walls that would hold them.","shots":[{"img":"frem/f17.jpg","mode":"in"},{"img":"frem/f16.jpg","mode":"pan","tint":"grey"}]},
+{"id":"l2","text":"Row after row of tiny cells. For the next hundred and thirty six years, it never stopped taking prisoners.","shots":[{"img":"frem/f18.jpg","mode":"up","tint":"dark"},{"img":"frem/f04.jpg","mode":"in","tint":"grey"}]},
+{"id":"l3","text":"Forty four people were hanged here. Forty three men, and one woman. The gallows room is still inside. The last hanging was in 1964.","hit":true,"shots":[{"img":"frem/f02.jpg","mode":"in","tint":"dark"},{"img":"frem/f06.jpg","mode":"in","tint":"night"}]},
+{"id":"l4","text":"In 1988, the prisoners rioted. Five officers were taken hostage, and parts of the prison were set on fire. Three years later, the gates closed for good.","hit":true,"shots":[{"img":"frem/f07.jpg","mode":"pan","tint":"grey"},{"img":"frem/f12.jpg","mode":"up","tint":"dark"}]},
+{"id":"l5","text":"Today it's a World Heritage site. You can walk the cells by torchlight... or ride a boat through the tunnels the convicts dug beneath it.","shots":[{"img":"frem/f10.jpg","mode":"in","tint":"dark"},{"img":"frem/f14.jpg","mode":"pan"}]},
+{"id":"end","text":"Would you take the torchlight tour? Comment lights out, partner."}
+]}
