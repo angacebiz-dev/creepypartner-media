@@ -1,0 +1,51 @@
+{
+"name": "whit",
+"ritual": "Comment '199' if you'd climb them at night",
+"slides": [
+{
+"text": "THE TOWN WHERE DRACULA WAS BORN",
+"img": "whit/f16.jpg",
+"cover": true
+},
+{
+"text": "Whitby, on the Yorkshire coast. In 657 an abbess named Hild founded a monastery on this cliff. Its ruins still loom over the town.",
+"img": "whit/f06.jpg",
+"tint": "grey"
+},
+{
+"text": "Summer 1890. A writer named Bram Stoker checks into a guesthouse at 6 Royal Crescent.",
+"img": "whit4/f01.jpg",
+"tint": "dark"
+},
+{
+"text": "On August 8th he walks into the town library and opens an old book about Wallachia.",
+"img": "whit2/f00.jpg",
+"tint": "night"
+},
+{
+"text": "A footnote catches his eye. He copies it down: 'Dracula in the Wallachian language means Devil.'",
+"img": "whit/f17.jpg",
+"tint": "night"
+},
+{
+"text": "Five years earlier, in October 1885, a Russian ship, the Dmitry from Narva, ran aground on the sands below the East Cliff, carrying silver sand.",
+"img": "whit4/f02.jpg",
+"tint": "dark"
+},
+{
+"text": "In his novel she becomes the Demeter, from Varna. Narva, rearranged.",
+"img": "whit4/f00.jpg",
+"tint": "dark"
+},
+{
+"text": "His Dracula leaps ashore as a huge dog and runs up the 199 steps to the church.",
+"img": "whit2/f01.jpg",
+"tint": "grey"
+},
+{
+"text": "Stoker even copied names off these gravestones. One of them, Swales, became Dracula's first victim in Whitby.",
+"img": "whit3/f04.jpg",
+"tint": "dark"
+}
+]
+}

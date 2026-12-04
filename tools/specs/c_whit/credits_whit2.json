@@ -1,0 +1,34 @@
+{
+ "f00.jpg": {
+  "artist": "Paul Stephenson",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/25979189@N00/2978729265",
+  "pid": "2978729265",
+  "title": "Whitby - 199 steps"
+ },
+ "f01.jpg": {
+  "artist": "David Hastings",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22755818@N00/203919390",
+  "pid": "203919390",
+  "title": "199 steps, Whitby"
+ },
+ "f02.jpg": {
+  "artist": ". Ray in Manila",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/21186555@N07/53033209164",
+  "pid": "53033209164",
+  "title": "Whitby Abbey, North Yorkshire"
+ },
+ "f03.jpg": {
+  "artist": "Richard Szwejkowski",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/68112440@N07/14227990623",
+  "pid": "14227990623",
+  "title": "Whitby100514_28"
+ }
+}
