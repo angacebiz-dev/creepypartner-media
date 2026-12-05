@@ -1,0 +1,12 @@
+{"id":"Corvin","title_top":"CORVIN CASTLE","speed":0.86,
+"cover":{"img":"corv/f05.jpg","title":"Was Dracula really locked up in this castle?","focus_y":0.5},
+"comment":"COMMENT 'WRONG CASTLE'",
+"lines":[
+{"id":"hook","text":"Tour guides say Dracula went mad in this castle's dungeon. There's a problem with that story."},
+{"id":"l1","text":"Corvin Castle, in Hunedoara, Transylvania. Laid out in 1446 by John Hunyadi, one of the most powerful men in Hungary.","shots":[{"img":"corv/f16.jpg","mode":"pan","tint":"grey"},{"img":"corv/f12.jpg","mode":"in","tint":"dark"}]},
+{"id":"l2","text":"His family crest is a raven with a gold ring in its beak. The legend says Hunyadi shot that raven to get his ring back... a legend he may have spread himself.","shots":[{"img":"corv/f09.jpg","mode":"in","tint":"dark"},{"img":"corv/f10.jpg","mode":"pan","tint":"grey"}]},
+{"id":"l3","text":"Visitors are told that Vlad the Impaler, the real Dracula, was held prisoner here for seven years, and lost his mind.","hit":true,"shots":[{"img":"corv/f02.jpg","mode":"in","tint":"night"},{"img":"corv/f14.jpg","mode":"up","tint":"dark"}]},
+{"id":"l4","text":"But historians call that story unlikely. Another version puts his prison in Hungary, at Visegrad.","hit":true,"shots":[{"img":"corv/f01.jpg","mode":"in","tint":"night"},{"img":"corv/f03.jpg","mode":"up","tint":"dark"}]},
+{"id":"l5","text":"The castle has darker legends. A well said to be cursed by Ottoman prisoners, promised freedom if they dug it... then executed. And a pit where prisoners were said to be thrown to bears.","shots":[{"img":"corv/f08.jpg","mode":"up","tint":"dark"},{"img":"corv/f11.jpg","mode":"in","tint":"night"},{"img":"corv/f15.jpg","mode":"pan","tint":"grey"}]},
+{"id":"end","text":"Would you walk its dungeon after dark? Comment wrong castle, partner."}
+]}
