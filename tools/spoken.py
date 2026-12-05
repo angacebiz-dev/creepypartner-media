@@ -45,7 +45,7 @@ PRON = {"Boleyn": "Bullen", "Bodie": "Bohdee", "Sedlec": "Sedlets", "Aspairt": "
         "Tavernier": "Tavernyay", "Bagans": "Baygans", "Toschi": "Toskee", "Estes": "Esteez", "Ina": "Eyena", "Francisville": "Fransisville", "Villisca": "Vuh-Lisska", "Heilstatten": "Hile-shtetten", "Hoia": "Hoya", "Baciu": "Bah-choo", "Cluj": "Kloozh", "Napoca": "Nah-poka", "Laveau": "Lah-voe", "Speidel": "Spy-dell", "Swifte": "Swift", "Honecker": "Honnecker", "Glasnevin": "Glass nevvin", "Askew": "Asskew", "Recoleta": "Reckoh letta", "Rufina": "Roo feena", "Cambaceres": "Kahm bah sair ess", "Pittee": "Pitty", "Colne": "Cohln", "Alizon": "Alison", "Chattox": "Chat ox", "Close": "Clohss", "Gibo": "Gee boh", "Aiko": "Eye koh", "Gaol": "Jail", "gaol": "jail", "Wallachia": "Wa lay kia", "Wallachian": "Wa lay kian", "Dmitry": "Dmeetree"}
 
 # phoneme-level fixes (Kokoro en-us phonemes -> what bm_lewis should say); applied via speak()
-PHONFIX = {"bˈɑːbi": "bˈɒbi"}  # Bobby: en-us /ɑː/ sounds like "Barbie" in bm_lewis (Dec 3 whisper check)
+PHONFIX = {"bˈɑːbi": "bˈɒbi", "bˈɑːdmɪn": "bˈɒdmɪn"}  # Bobby: en-us /ɑː/ sounds like "Barbie" in bm_lewis (Dec 3 whisper check)
 
 
 def speak(k, text, **kw):
