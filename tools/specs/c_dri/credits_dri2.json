@@ -1,0 +1,26 @@
+{
+ "f00.jpg": {
+  "artist": "Ken Zirkel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40472720@N00/6287314477",
+  "pid": "6287314477",
+  "title": "Driskill Lobby HDR"
+ },
+ "f01.jpg": {
+  "artist": "Sam Butler",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/33709378@N02/4176031478",
+  "pid": "4176031478",
+  "title": "Photo walk at the Driskill"
+ },
+ "f02.jpg": {
+  "artist": "Lev Lazinskiy",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/152889076@N07/35576464990",
+  "pid": "35576464990",
+  "title": "Interior of the Driskill Hotel"
+ }
+}
