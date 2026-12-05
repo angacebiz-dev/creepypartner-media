@@ -1,0 +1,51 @@
+{
+ "name": "slh",
+ "ritual": "Comment 'KEEP YOUR HEAD'",
+ "slides": [
+  {
+   "text": "IS THE HEADLESS HORSEMAN BURIED HERE?",
+   "img": "slh2/f10.jpg",
+   "cover": true
+  },
+  {
+   "text": "Sleepy Hollow, New York. In 1820 Washington Irving published a story about a schoolteacher chased by a headless rider.",
+   "img": "slh2/f00.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "His horseman was a Hessian soldier whose head was carried off by a cannonball in the Revolutionary War.",
+   "img": "slh/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Irving didn't invent that part. A newspaper in 1798 described an American cannonball taking off a Hessian's head.",
+   "img": "slh/f11.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Local lore says a Hessian was buried beside the Old Dutch Church, in an unmarked grave. Nobody can point to the spot.",
+   "img": "slh/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Irving borrowed real names too. Van Tassel, his heroine Katrina's family name, is carved on stones in that old churchyard.",
+   "img": "slh/f07.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "The bridge from the story is gone. Only a sign marks where it stood.",
+   "img": "slh2/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Irving died in 1859. He's buried here, in Sleepy Hollow Cemetery.",
+   "img": "slh2/f11.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "And the town? Until 1996 it was North Tarrytown. Then it voted to rename itself Sleepy Hollow.",
+   "img": "slh/f06.jpg",
+   "tint": "night"
+  }
+ ]
+}
