@@ -1,0 +1,51 @@
+{
+"name": "poe",
+"ritual": "Comment 'THREE ROSES'",
+"slides": [
+{
+"text": "FOR 60 YEARS A STRANGER VISITED POE'S GRAVE",
+"img": "poe/f02.jpg",
+"cover": true
+},
+{
+"text": "Baltimore, October 1849. Edgar Allan Poe is found delirious, in clothes that aren't his. Four days later he's dead. Nobody knows why.",
+"img": "poe/f11.jpg",
+"tint": "grey"
+},
+{
+"text": "He's buried in an unmarked grave. A headstone ordered in 1860 is destroyed before it's put up: a freight train derails into the stone yard.",
+"img": "poe/f04.jpg",
+"tint": "dark"
+},
+{
+"text": "In 1875 he's moved under a monument, paid for partly with schoolchildren's pennies.",
+"img": "poe/f05.jpg",
+"tint": "grey"
+},
+{
+"text": "Then, from about 1949, every January 19th, his birthday, a figure in black comes in the dark before dawn.",
+"img": "poe/f01.jpg",
+"tint": "night"
+},
+{
+"text": "Black hat. White scarf. He raises a toast, then leaves three red roses and the rest of a bottle of cognac.",
+"img": "poe/f06.jpg",
+"tint": "dark"
+},
+{
+"text": "Notes start appearing. One says: 'The torch will be passed.' In 1999 another says the original visitor has died, and a son has taken over.",
+"img": "poe/f03.jpg",
+"tint": "night"
+},
+{
+"text": "In 2009 he comes for the last time. Nobody ever learns who he was.",
+"img": "poe/f08.jpg",
+"tint": "dark"
+},
+{
+"text": "In 2016, Baltimore picked a new, anonymous 'Poe Toaster'. The grave is open to visitors, dawn to dusk.",
+"img": "poe/f00.jpg",
+"tint": "grey"
+}
+]
+}
