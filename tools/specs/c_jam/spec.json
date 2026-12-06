@@ -1,0 +1,51 @@
+{
+"name": "jam",
+"ritual": "Comment 'FINISH YOUR DRINK'",
+"slides": [
+{
+"text": "HE LEFT HIS DRINK ON THE BAR AND NEVER CAME BACK",
+"img": "jam/f02.jpg",
+"cover": true
+},
+{
+"text": "Jamaica Inn, Bodmin Moor, Cornwall. A coaching inn dating back to the 1750s, alone on the road across the moor.",
+"img": "jam/f07.jpg",
+"tint": "grey"
+},
+{
+"text": "Its name is said to come from the Trelawny family, two of whom governed Jamaica.",
+"img": "jam/f10.jpg",
+"tint": "dark"
+},
+{
+"text": "Legend says smugglers hid brandy and tobacco here. Even Cornwall's tourist board says there's little evidence of it.",
+"img": "jam/f06.jpg",
+"tint": "dark"
+},
+{
+"text": "November 1930: Daphne du Maurier gets lost on the moor in the dark and rain, and ends up here. In 1936 she publishes 'Jamaica Inn'.",
+"img": "jam/f09.jpg",
+"tint": "night"
+},
+{
+"text": "Then the ghost story. A stranger leaves his drink on the bar, steps outside... and is found dead on the moor the next morning.",
+"img": "jam/f04.jpg",
+"tint": "dark"
+},
+{
+"text": "The killer was never found. People say he still sits on the wall outside.",
+"img": "jam/f00.jpg",
+"tint": "night"
+},
+{
+"text": "Owners and staff have reported footsteps in the corridor, and a man in a tricorn hat.",
+"img": "jam/f05.jpg",
+"tint": "dark"
+},
+{
+"text": "It's still an inn. You can book a 'haunted' room, or join a ghost hunt.",
+"img": "jam/f03.jpg",
+"tint": "grey"
+}
+]
+}
