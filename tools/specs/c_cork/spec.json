@@ -1,0 +1,51 @@
+{
+"name": "cork",
+"ritual": "Comment 'FOR A QUILT'",
+"slides": [
+{
+"text": "THEY SENT A 16-YEAR-OLD TO AUSTRALIA FOR A QUILT",
+"img": "cork/f02.jpg",
+"cover": true
+},
+{
+"text": "Cork City Gaol, Ireland. Built like a castle by the Deane family. The first prisoner arrived in 1824.",
+"img": "cork/f01.jpg",
+"tint": "grey"
+},
+{
+"text": "1850: Mary Sullivan, 16, steals a quilt. Her sentence: seven years' transportation to Van Diemen's Land. Tasmania.",
+"img": "cork/f05.jpg",
+"tint": "dark"
+},
+{
+"text": "One prisoner served his sentence at nine years old. One woman had 57 convictions.",
+"img": "cork/f00.jpg",
+"tint": "dark"
+},
+{
+"text": "From 1878 it held only women. In 1919 it held Countess Markievicz, the first woman elected to the British parliament.",
+"img": "cork/f12.jpg",
+"tint": "night"
+},
+{
+"text": "In the Civil War it was packed with republican prisoners. The writer Frank O'Connor described four men in a one-man cell 'seething with vermin'.",
+"img": "cork/f03.jpg",
+"tint": "dark"
+},
+{
+"text": "It closed in 1923. Prisoners' graffiti is still on the walls.",
+"img": "cork/f06.jpg",
+"tint": "night"
+},
+{
+"text": "Restoration workers reported men's voices. Visitors say they've seen women in long dresses.",
+"img": "cork/f10.jpg",
+"tint": "dark"
+},
+{
+"text": "Today it's a museum with life-size figures in the cells. You can walk the landings yourself.",
+"img": "cork/f11.jpg",
+"tint": "grey"
+}
+]
+}
