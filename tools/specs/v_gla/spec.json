@@ -1,0 +1,114 @@
+{
+"id": "Glamis",
+"title_top": "GLAMIS CASTLE",
+"speed": 0.86,
+"cover": {
+"img": "gla/f00.jpg",
+"title": "The castle with a room nobody could find",
+"focus_y": 0.5
+},
+"comment": "COMMENT 'OPEN THE ROOM'",
+"lines": [
+{
+"id": "hook",
+"text": "This castle was said to hide a secret room. And something living inside it."
+},
+{
+"id": "l1",
+"text": "Glamis Castle, in Angus, Scotland. Home of the Lyon family since 1372.",
+"shots": [
+{
+"img": "gla/f12.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "gla/f10.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l2",
+"text": "The Queen Mother grew up here. Princess Margaret was born here, in 1930.",
+"shots": [
+{
+"img": "gla/f01.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "gla/f13.jpg",
+"mode": "pan",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l3",
+"text": "Victorian visitors whispered about a hidden chamber. One tale says guests hung a towel from every window they could find... and one window stayed bare.",
+"hit": true,
+"shots": [
+{
+"img": "gla/f08.jpg",
+"mode": "up",
+"tint": "night"
+},
+{
+"img": "gla/f07.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l4",
+"text": "Later the legend grew. A son born in October 1821 is recorded as dying the same day. The story says he lived, deformed, locked away for life.",
+"hit": true,
+"shots": [
+{
+"img": "gla3/f01.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "gla/f03.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l5",
+"text": "There's no evidence he survived. In 1905, the Earl of Crawford said the secret is that there is no secret.",
+"shots": [
+{
+"img": "gla/f09.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l6",
+"text": "The real horror is older. In 1537, Janet Douglas, Lady Glamis, was burned on Castle Hill in Edinburgh, on charges many believe were invented.",
+"shots": [
+{
+"img": "edi/f01.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "gla/f04.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "end",
+"text": "You can still tour it. Would you look for the room? Comment, open the room, partner."
+}
+]
+}
