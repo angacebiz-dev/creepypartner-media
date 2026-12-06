@@ -1,0 +1,119 @@
+{
+"id": "Chillingham",
+"title_top": "CHILLINGHAM CASTLE",
+"speed": 0.86,
+"cover": {
+"img": "chi/f00.jpg",
+"title": "Some of this castle's horrors were made for a film",
+"focus_y": 0.5
+},
+"comment": "COMMENT 'GOODNIGHT, BLUE BOY'",
+"lines": [
+{
+"id": "hook",
+"text": "They call it one of the most haunted castles in England. Some of its horrors were made for a film."
+},
+{
+"id": "l1",
+"text": "Chillingham Castle, Northumberland. Fortified in 1344 against the Scots. Edward the First stayed here in 1298.",
+"shots": [
+{
+"img": "chi/f13.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "chi/f07.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l2",
+"text": "Last century it fell into ruin. In 1982 Sir Humphry Wakefield took it on, and brought it back.",
+"shots": [
+{
+"img": "chi/f09.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "chi/f06.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l3",
+"text": "Then there's the Blue Boy. Guests in the Pink Room reported cries at midnight, and a boy dressed in blue. The story says a child's bones were later found inside a ten-foot-thick wall.",
+"hit": true,
+"shots": [
+{
+"img": "chi2/f06.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "chi/f08.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l4",
+"text": "And the torture chamber. A rack, a bed of nails, a spiked chair, a nailed barrel.",
+"shots": [
+{
+"img": "chi2/f09.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "chi2/f11.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l5",
+"text": "But a visitors' guide says the real torture chamber was sealed off. And the iron maiden? Reportedly made for a film about Elizabeth the First.",
+"hit": true,
+"shots": [
+{
+"img": "chi2/f02.jpg",
+"mode": "up",
+"tint": "night"
+},
+{
+"img": "chi2/f13.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l6",
+"text": "You can still take a ghost tour, or sleep inside the castle walls.",
+"shots": [
+{
+"img": "chi2/f03.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "chi/f12.jpg",
+"mode": "pan",
+"tint": "grey"
+}
+]
+},
+{
+"id": "end",
+"text": "Would you spend the night? Comment, goodnight blue boy, partner."
+}
+]
+}
