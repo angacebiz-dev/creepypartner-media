@@ -1,0 +1,82 @@
+{
+ "f00.jpg": {
+  "artist": "D. Miller",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/92653143@N00/1013869805",
+  "pid": "1013869805",
+  "title": "Lockheed U2 Spy Plane"
+ },
+ "f01.jpg": {
+  "artist": "ausdew",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/55421523@N08/25754503452",
+  "pid": "25754503452",
+  "title": "PLANE MJ LOCKHEED U-2 A"
+ },
+ "f02.jpg": {
+  "artist": "Robert Sullivan",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/47430793@N08/34940815366",
+  "pid": "34940815366",
+  "title": "Lockheed Martin Dragon Lady"
+ },
+ "f03.jpg": {
+  "artist": "Alan Wilson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65001151@N03/26668627033",
+  "pid": "26668627033",
+  "title": "Lockheed D-21B \u2018537'"
+ },
+ "f04.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/21577502702",
+  "pid": "21577502702",
+  "title": "Burbank, California"
+ },
+ "f05.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/21400812110",
+  "pid": "21400812110",
+  "title": "The Tower, Burbank, California"
+ },
+ "f06.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/21562662386",
+  "pid": "21562662386",
+  "title": "Burbank, California"
+ },
+ "f07.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/21400777270",
+  "pid": "21400777270",
+  "title": "Burbank, California"
+ },
+ "f08.jpg": {
+  "artist": "Hugh Llewelyn",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/58433307@N08/50117912958",
+  "pid": "50117912958",
+  "title": "English Electric Lightening F1"
+ },
+ "f09.jpg": {
+  "artist": "Hugh Llewelyn",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/58433307@N08/50116319463",
+  "pid": "50116319463",
+  "title": "English Electric Lightening F1"
+ }
+}

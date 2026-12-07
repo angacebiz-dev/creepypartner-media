@@ -1,0 +1,119 @@
+{
+ "id": "Area51",
+ "title_top": "AREA 51",
+ "speed": 0.86,
+ "cover": {
+  "img": "a51/f02.jpg",
+  "title": "What the CIA finally admitted about Area 51",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'SPY PLANE' OR 'ALIENS'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The CIA finally put Area 51 on paper. Not one word about aliens."
+  },
+  {
+   "id": "l1",
+   "text": "Groom Lake, Nevada. In April 1955, a CIA team flew over this dry lake bed and picked it to test a secret spy plane: the U-2.",
+   "shots": [
+    {
+     "img": "a51/f01.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "a51d/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Then came what the CIA's own history calls an unexpected side effect: a tremendous increase in reports of unidentified flying objects.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "a51d/f02.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "a51/f03.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "CIA officials later estimated that over half of all UFO reports from the late fifties through the sixties were spy flights.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "a51c/f11.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "a51c/f01.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "In 1989, Bob Lazar told Las Vegas TV he had worked on alien craft near the base. Skeptics found no record of the degrees he claimed.",
+   "shots": [
+    {
+     "img": "a51/f14.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "a51/f05.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "In 2013, the CIA released its history of the program. In 2019, two million people clicked interested in Storm Area 51. The festival in Rachel drew about three thousand.",
+   "shots": [
+    {
+     "img": "a51/f06.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "a51/f11.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "You can still drive the Extraterrestrial Highway, right up to the signs that warn of deadly force.",
+   "shots": [
+    {
+     "img": "a51/f17.jpg",
+     "mode": "up",
+     "tint": "grey"
+    },
+    {
+     "img": "a51/f10.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Spy plane, or something else? Tell me in the comments, partner."
+  }
+ ]
+}
