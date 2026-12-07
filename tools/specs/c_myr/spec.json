@@ -1,0 +1,51 @@
+{
+ "name": "myr",
+ "ritual": "Comment 'COVER THE MIRROR'",
+ "slides": [
+  {
+   "text": "NO RECORD OF ITS FAMOUS GHOST. THE MURDER WAS REAL.",
+   "img": "myr/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Myrtles, St. Francisville, Louisiana. Built around 1796 by General David Bradford, who fled here after the Whiskey Rebellion.",
+   "img": "myr/f17.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "It was a cotton and indigo plantation, worked by enslaved people. Its most famous ghost story is about one of them.",
+   "img": "myr/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The legend: an enslaved woman named Chloe poisoned a cake, killing Sara Woodruff and two of her children. They say Chloe still walks the house.",
+   "img": "myr/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "But ghost historian Troy Taylor checked the Woodruff family's records. No Chloe is listed. 'Chloe simply did not exist.'",
+   "img": "myr/f03.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Sara Woodruff died of yellow fever in July 1823. Her son James and daughter Cornelia died of it the next year.",
+   "img": "myr/f08.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "The one murder on record: January 1871. A rider called William Winter out to the front porch and shot him. The killer was never confirmed.",
+   "img": "myr/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Legend says the mirror in the house holds Sara and her children. The owners say they replaced the glass twice, and the handprints came back.",
+   "img": "myr/f09.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Today it's a bed and breakfast with 20 rooms and mystery tours. You can still book a night.",
+   "img": "myr/f14.jpg",
+   "tint": "grey"
+  }
+ ]
+}
