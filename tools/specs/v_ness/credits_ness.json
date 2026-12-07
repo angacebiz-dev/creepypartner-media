@@ -1,0 +1,146 @@
+{
+ "f00.jpg": {
+  "artist": "Jeremy Oakley",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/82062408@N05/19998159803",
+  "pid": "19998159803",
+  "title": "Loch Ness, Cherry Island"
+ },
+ "f01.jpg": {
+  "artist": "Karoly Lorentey",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/25246181@N00/1417736713",
+  "pid": "1417736713",
+  "title": "Loch Ness"
+ },
+ "f02.jpg": {
+  "artist": "Karoly Lorentey",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/25246181@N00/1418642294",
+  "pid": "1418642294",
+  "title": "Loch Ness"
+ },
+ "f03.jpg": {
+  "artist": "Michael Tyler",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/81402356@N00/726807649",
+  "pid": "726807649",
+  "title": "Scotland - Loch Ness castle Urquart"
+ },
+ "f04.jpg": {
+  "artist": "Xabier Cid",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/33148051@N00/726980278",
+  "pid": "726980278",
+  "title": "Loch Ness: Spring \u2022 Primavera"
+ },
+ "f05.jpg": {
+  "artist": "Xabier Cid",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/33148051@N00/726980156",
+  "pid": "726980156",
+  "title": "Loch Ness: Spring \u2022 Primavera"
+ },
+ "f06.jpg": {
+  "artist": "Joao De Almeida",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/135481151@N08/20723536233",
+  "pid": "20723536233",
+  "title": "Loch Ness Bay"
+ },
+ "f07.jpg": {
+  "artist": "Andrew Bone",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65344061@N06/49956562928",
+  "pid": "49956562928",
+  "title": "Loch Ness Monster?"
+ },
+ "f08.jpg": {
+  "artist": "Richard Mortel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43714545@N06/53991912255",
+  "pid": "53991912255",
+  "title": "Loch Ness, Scotland (12)"
+ },
+ "f09.jpg": {
+  "artist": "Richard Mortel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43714545@N06/53991486846",
+  "pid": "53991486846",
+  "title": "Loch Ness, Scotland (11)"
+ },
+ "f10.jpg": {
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/101561334@N08/9816023934",
+  "pid": "9816023934",
+  "title": "Loch Ness, Scotland"
+ },
+ "f11.jpg": {
+  "artist": "caroline legg",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/128941223@N02/51311668393",
+  "pid": "51311668393",
+  "title": "Moody banks of Loch Ness"
+ },
+ "f12.jpg": {
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/101561334@N08/9816048116",
+  "pid": "9816048116",
+  "title": "Loch Ness, Scotland"
+ },
+ "f13.jpg": {
+  "artist": "Richard Mortel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43714545@N06/53991912345",
+  "pid": "53991912345",
+  "title": "Loch Ness, Scotland (9)"
+ },
+ "f14.jpg": {
+  "artist": "Richard Mortel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43714545@N06/53990592527",
+  "pid": "53990592527",
+  "title": "Loch Ness, Scotland (1)"
+ },
+ "f15.jpg": {
+  "artist": "Richard Mortel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43714545@N06/53991487031",
+  "pid": "53991487031",
+  "title": "Loch Ness, Scotland (4)"
+ },
+ "f16.jpg": {
+  "artist": "Richard Mortel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43714545@N06/53991799964",
+  "pid": "53991799964",
+  "title": "Loch Ness, Scotland (2)"
+ },
+ "f17.jpg": {
+  "artist": "Richard Mortel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43714545@N06/53991799739",
+  "pid": "53991799739",
+  "title": "Loch Ness, Scotland (8)"
+ }
+}

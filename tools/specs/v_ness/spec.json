@@ -1,0 +1,119 @@
+{
+ "id": "LochNess",
+ "title_top": "LOCH NESS",
+ "speed": 0.86,
+ "cover": {
+  "img": "ness2/f05.jpg",
+  "title": "The most famous Nessie photo was a toy",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'NESSIE' OR 'EEL'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The most famous photo of the Loch Ness Monster was a toy submarine."
+  },
+  {
+   "id": "l1",
+   "text": "Loch Ness, Scotland. About two hundred and thirty metres deep, with more fresh water than all the lakes in England and Wales combined.",
+   "shots": [
+    {
+     "img": "ness/f13.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "ness/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "The legend goes back to around 565, when Saint Columba is said to have driven off a beast in the River Ness.",
+   "shots": [
+    {
+     "img": "ness2/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ness2/f01.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "The modern monster began in 1933, when a new road opened along the shore and a couple reported something huge in the water.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "ness/f09.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "ness/f05.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "In 1934 the Daily Mail printed the Surgeon's Photograph. Sixty years later, the man who built it confessed: a toy submarine, with a head and neck of plastic wood.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "ness2/f16.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ness/f04.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "In 2018, scientists sampled DNA from all over the loch. No reptiles. But a lot of eel.",
+   "shots": [
+    {
+     "img": "ness/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "ness/f06.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Over eleven hundred sightings are on record. You can still watch the water from Urquhart Castle.",
+   "shots": [
+    {
+     "img": "ness2/f10.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "ness2/f14.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Nessie, or eel? Tell me in the comments, partner."
+  }
+ ]
+}
