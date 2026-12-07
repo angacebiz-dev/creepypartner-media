@@ -1,0 +1,51 @@
+{
+ "name": "opk",
+ "ritual": "Comment 'CHARLES DICKENS' 3 times",
+ "slides": [
+  {
+   "text": "SAY HIS NAME 3 TIMES AT THIS HOTEL'S MIRROR",
+   "img": "opk/f02.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Omni Parker House, Boston. Harvey Parker opened it in 1855. It claims to be the longest continuously operating hotel in America.",
+   "img": "opk/f14.jpg",
+   "tint": "sepia"
+  },
+  {
+   "text": "Boston cream pie was born here. So were Parker House rolls.",
+   "img": "opk/f06.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "In 1867 Charles Dickens moved in for months and rehearsed his readings in front of a tall mirror. The mirror still hangs in the hotel.",
+   "img": "opk/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Emerson, Longfellow and Hawthorne met here. In 1946 John F. Kennedy announced his run for Congress here.",
+   "img": "opk/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Harvey Parker died in 1884. Staff used to say he still roamed the tenth floor.",
+   "img": "opk/f07.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "The hotel's own blog: orbs of light floating down a tenth-floor corridor, and a rocking chair creaking all night. The hotel has no rocking chairs.",
+   "img": "opk/f10.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "And the elevators keep getting called to the third floor: the floor where Dickens stayed.",
+   "img": "opk/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The legend: say 'Charles Dickens' three times at his mirror and the elevator bells chime. You can still book a room.",
+   "img": "opk/f15.jpg",
+   "tint": "grey"
+  }
+ ]
+}
