@@ -1,0 +1,51 @@
+{
+ "name": "idp",
+ "ritual": "Comment 'SIBERIA'",
+ "slides": [
+  {
+   "text": "INMATES BUILT THIS PRISON STONE BY STONE",
+   "img": "idp/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "Old Idaho Penitentiary, Boise. Building started on July 4, 1870. The first prisoners arrived in 1872.",
+   "img": "idp/f12.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Inmates built almost every building here, from sandstone they quarried in the hills above the prison.",
+   "img": "idp/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 101 years, more than 13,000 people were locked up here. 216 of them were women.",
+   "img": "idp2/f00.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1931 Lyda Southard, the prison's 'most infamous female resident', went over the wall. She was caught in Topeka, Kansas, 15 months later.",
+   "img": "idp/f11.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "'Siberia': twelve solitary cells, three feet by eight. One man in each.",
+   "img": "idp2/f11.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Ten men were executed here. Six were hanged in the northeast corner, a spot called the Rose Garden.",
+   "img": "idp/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1971 and 1973 inmates rioted over living conditions, and buildings burned. It closed in December 1973.",
+   "img": "idp2/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Today it's a museum you can walk yourself. The state historical society says there's 'no conclusive evidence' of ghosts, but visitors still describe a heaviness in Siberia.",
+   "img": "idp/f16.jpg",
+   "tint": "grey"
+  }
+ ]
+}
