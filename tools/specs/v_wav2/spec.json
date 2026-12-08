@@ -1,0 +1,13 @@
+{"id": "WaverlyTimmy", "title_top": "WAVERLY HILLS", "speed": 0.86,
+ "cover": {"img": "wav2/f11.jpg", "title": "The ghost here plays ball with visitors", "focus_y": 0.5},
+ "comment": "COMMENT 'ROLL THE BALL'",
+ "lines": [
+  {"id": "hook", "text": "They say a little boy here will roll your ball back."},
+  {"id": "l1", "text": "Louisville, Kentucky. Waverly Hills Sanatorium opened in 1910, for patients with tuberculosis.", "shots": [{"img": "wav2/f05.jpg", "mode": "up", "tint": "grey"}, {"img": "wav2/f03.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l2", "text": "It took in children too. A children's pavilion housed young patients, and children whose parents were too sick to care for them.", "shots": [{"img": "wav2/f09.jpg", "mode": "in", "tint": "dark"}, {"img": "wav2/f04.jpg", "mode": "pan", "tint": "grey"}]},
+  {"id": "l3", "text": "The cure was fresh air, on open porches, even in winter. Ghost tours claim fifty thousand died here. No record backs that up. The owner says his records show thousands.", "hit": true, "shots": [{"img": "wav2/f21.jpg", "mode": "pan", "tint": "grey"}, {"img": "wav2/f07.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l4", "text": "It closed as a sanatorium in 1961, became a nursing home, and was shut down by the state in 1982.", "shots": [{"img": "wav2/f19.jpg", "mode": "in", "tint": "dark"}, {"img": "wav2/f16.jpg", "mode": "up", "tint": "grey"}]},
+  {"id": "l5", "text": "In 2001 new owners bought it and opened it for tours, some of them all night long. One ghost gets asked about more than any other: Timmy.", "shots": [{"img": "wav2/f13.jpg", "mode": "in", "tint": "dark"}, {"img": "wav2/f10.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l6", "text": "A child, the guides say, who plays with the balls left around the halls. So visitors roll a ball down the long corridor, and wait.", "hit": true, "shots": [{"img": "wav2/f11.jpg", "mode": "in", "tint": "night"}, {"img": "wav2/f18.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "end", "text": "Would you roll the ball, partner? Tell me in the comments."}
+ ]}
