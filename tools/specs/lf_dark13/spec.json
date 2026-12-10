@@ -1,0 +1,216 @@
+{
+"id": "Dark13",
+"title_top": "4 DARK PLACES\nYOU CAN STILL VISIT",
+"speed": 0.86,
+"comment": "WHICH ONE?",
+"lines": [
+{
+"id": "hook",
+"text": "A warship where sailors are still seen on duty. An empty tomb waiting for a living movie star. A crypt that a woman in black visited every year. And a sheriff who still checks on his staff. Four real places, partner."
+},
+{
+"id": "a1",
+"chapter": "NUMBER FOUR|USS HORNET, ALAMEDA",
+"text": "The aircraft carrier USS Hornet was commissioned in November 1943. Her planes fought at the Philippine Sea and Okinawa, and she came under air attack fifty-nine times.",
+"shots": [
+{
+"img": "hor/f06.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "hor2/f01.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "a2",
+"text": "In July 1969 she picked Apollo 11's crew out of the Pacific, and President Nixon welcomed them on board. Since 1998 she has been a museum in Alameda, California.",
+"shots": [
+{
+"img": "hor/f18.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "hor/f03.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "a3",
+"text": "A painter restoring her said he saw two men in sailor uniforms with faces he couldn't make out. A docent alone at night says the lights clicked on down a passageway, one after another.",
+"hit": true,
+"shots": [
+{
+"img": "hor2/f00.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "hor/f07.jpg",
+"mode": "pan",
+"tint": "night"
+}
+]
+},
+{
+"id": "b1",
+"chapter": "NUMBER THREE|NICOLAS CAGE'S TOMB, NEW ORLEANS",
+"text": "St. Louis Cemetery Number One opened in 1789. It's the oldest cemetery still standing in New Orleans, and the voodoo queen Marie Laveau rests here.",
+"shots": [
+{
+"img": "stl2/f04.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "stl2/f06.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "b2",
+"text": "In 2010, Nicolas Cage bought two plots and built a nine-foot white pyramid. He's alive. The tomb is empty, with no name and no dates. Just three Latin words: everything from one.",
+"hit": true,
+"shots": [
+{
+"img": "stl2/f01.jpg",
+"mode": "up",
+"tint": "grey"
+},
+{
+"img": "stl2/f00.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "b3",
+"text": "He has never explained it. Since 2015, after years of vandalism, you can only go in with a licensed guide. Visitors still leave lipstick kisses on the pyramid.",
+"shots": [
+{
+"img": "stl2/f13.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "stl2/f05.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c1",
+"chapter": "NUMBER TWO|VALENTINO'S CRYPT, HOLLYWOOD",
+"text": "August 1926. Rudolph Valentino, the biggest star of the silent screen, died in New York at thirty-one. Thousands of mourners rioted outside the funeral home.",
+"shots": [
+{
+"img": "hfc2/f19.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "hfc2/f05.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "c2",
+"text": "His friend, June Mathis, offered him a crypt she owned at Hollywood Memorial Park, just for a while. Within a year she died too, and was laid beside him. He never left.",
+"shots": [
+{
+"img": "hfc/f04.jpg",
+"mode": "up",
+"tint": "dark"
+},
+{
+"img": "hfc/f06.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c3",
+"text": "Every August twenty-third, a woman in black came, veiled, with a single red rose. Her identity is still disputed, and as many as a dozen imitators followed her.",
+"hit": true,
+"shots": [
+{
+"img": "hfc/f01.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "hfc2/f17.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "d1",
+"chapter": "NUMBER ONE|THE BULLOCK HOTEL, DEADWOOD",
+"text": "Deadwood, South Dakota. Seth Bullock arrived in 1876 with a wagon of hardware, and soon became the town's first sheriff. After fire took his store in 1894, he built a sandstone hotel on the ruins.",
+"shots": [
+{
+"img": "bul2/f14.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "bul/f01.jpg",
+"mode": "up",
+"tint": "grey"
+}
+]
+},
+{
+"id": "d2",
+"text": "He died of cancer in 1919, and lies on the hill above Mount Moriah. But staff say he never clocked out. A tall figure in the restaurant. Plates that rattle when workers stand around.",
+"hit": true,
+"shots": [
+{
+"img": "bul2/f00.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "bul/f16.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "d3",
+"text": "Guests hear a man call their name in empty halls, and showers turn on by themselves. The hotel is still open, and you can book a room.",
+"shots": [
+{
+"img": "bul/f13.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "bul/f12.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "end",
+"text": "Four places. A warship, a pyramid, a crypt, and a hotel. Which one would you visit after dark? Tell me in the comments. Subscribe for more files. I'll be waiting, partner."
+}
+]
+}
