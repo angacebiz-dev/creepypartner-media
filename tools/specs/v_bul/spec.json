@@ -1,0 +1,118 @@
+{
+"id": "BullockHotel",
+"title_top": "BULLOCK HOTEL",
+"speed": 0.86,
+"cover": {
+"img": "bul/f01.jpg",
+"title": "The sheriff still checks on his staff",
+"focus_y": 0.45
+},
+"comment": "COMMENT 'YES, SHERIFF'",
+"lines": [
+{
+"id": "hook",
+"text": "The man who built this hotel died in 1919. Staff say he still checks if they're working."
+},
+{
+"id": "l1",
+"text": "Deadwood, South Dakota, 1876. Seth Bullock and his partner, Sol Star, arrive in the gold camp with a wagon of hardware, and auction it off on the very first night.",
+"shots": [
+{
+"img": "bul2/f14.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "bul/f02.jpg",
+"mode": "in",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l2",
+"text": "That August, Wild Bill Hickok is shot dead at a card table. Soon after, Bullock becomes Deadwood's first sheriff.",
+"shots": [
+{
+"img": "bul2/f06.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "bul2/f03.jpg",
+"mode": "up",
+"tint": "grey"
+}
+]
+},
+{
+"id": "l3",
+"text": "In 1894, fire destroys his store. On the ruins he builds a sandstone hotel with sixty-three rooms.",
+"shots": [
+{
+"img": "bul/f01.jpg",
+"mode": "up",
+"tint": "grey"
+},
+{
+"img": "bul/f17.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l4",
+"text": "He dies of cancer in 1919, and is buried on the hill above Mount Moriah, the cemetery where Wild Bill lies.",
+"shots": [
+{
+"img": "bul2/f02.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "bul2/f00.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l5",
+"text": "But staff say he never clocked out. A tall figure in the restaurant and the basement. Plates that rattle when workers stand around. Showers that turn on by themselves.",
+"hit": true,
+"shots": [
+{
+"img": "bul/f16.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "bul/f12.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l6",
+"text": "Guests hear a man call their name in empty halls. And in room three oh five, an old clock is said to chime all on its own.",
+"shots": [
+{
+"img": "bul/f13.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "bul/f11.jpg",
+"mode": "pan",
+"tint": "night"
+}
+]
+},
+{
+"id": "end",
+"text": "The hotel's still open, partner. Would you dare stand around in there? Tell me in the comments."
+}
+]
+}
