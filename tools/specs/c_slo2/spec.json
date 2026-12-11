@@ -1,0 +1,51 @@
+{
+ "name": "slo2",
+ "ritual": "Comment 'REST, THEO'",
+ "slides": [
+  {
+   "text": "THE GHOST THAT CHANGED FURNACES.",
+   "img": "slo2/f04.jpg",
+   "cover": true
+  },
+  {
+   "text": "Birmingham, Alabama. Sloss Furnaces went into blast in April 1882, making pig iron for almost 90 years.",
+   "img": "slo2/f19.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "At the top: an all-white staff of managers and engineers. At the bottom: an all-Black 'labor gang', kept to 'helper' jobs, with separate bath houses and separate time clocks.",
+   "img": "slo2/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The work was dangerous. At least 47 workers are confirmed to have died at the ironworks.",
+   "img": "slo2/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Local folklore tells of another man, at the nearby Alice Furnace, in the late 1800s. Theophilus Calvin Jowers was helping replace an iron bell when the rope slipped.",
+   "img": "slo2/f17.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He fell into the furnace below. After that, workers there reported an eerie chill. Some said they saw a shadowy figure pacing the catwalks.",
+   "img": "slo2/f00.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Then Alice Furnace was torn down. And the story goes that Jowers didn't leave. He moved to Sloss.",
+   "img": "slo2/f15.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Folklore says his ghost is still seen there today.",
+   "img": "slo2/f13.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Sloss stopped making iron in 1971 and opened as a city museum in 1983. Self-guided visits are free.",
+   "img": "slo2/f09.jpg",
+   "tint": "grey"
+  }
+ ]
+}
