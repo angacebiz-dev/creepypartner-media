@@ -1,0 +1,51 @@
+{
+ "name": "slj",
+ "ritual": "Comment '225'",
+ "slides": [
+  {
+   "text": "IN THIS TOWN, EVEN THE JAIL TRIED TO ESCAPE.",
+   "img": "slj/f01.jpg",
+   "cover": true
+  },
+  {
+   "text": "Jerome, Arizona. A copper-mining town built on the side of Cleopatra Hill.",
+   "img": "jer3/f20.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "During the World War I copper boom, as many as 15,000 people lived here. It was once called 'the wickedest town in America.'",
+   "img": "jer3/f18.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Under the streets, miners blasted their way through the mountain. The ground beneath the town began to shift.",
+   "img": "jer3/f16.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The town jail: a concrete cell block inside a wood and tin building. Barred windows. Two cells.",
+   "img": "slj/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In the 1930s, underground blasting moved the ground again. The concrete cell block tore away from the rest of the building.",
+   "img": "slj/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "And it started to slide. About 225 feet down the hill, until it stopped in the middle of the street.",
+   "img": "slj/f03.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Later, the state highway department pushed it even further, off the road. Today retaining walls and an iron fence hold it in place.",
+   "img": "slj/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "You can still see it for free, just below the parking lots on Hull Avenue. The hillside isn't stable. It could slide again.",
+   "img": "slj/f07.jpg",
+   "tint": "dark"
+  }
+ ]
+}

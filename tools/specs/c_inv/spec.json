@@ -1,0 +1,51 @@
+{
+ "name": "inv",
+ "ritual": "Comment 'CELL 10'",
+ "slides": [
+  {
+   "text": "STAFF NICKNAMED ONE CELL IN THIS JAIL 'CELL X'.",
+   "img": "inv/f02.jpg",
+   "cover": true
+  },
+  {
+   "text": "Inveraray, on the west coast of Scotland. Its courthouse and jail were finished around 1820.",
+   "img": "inv/f00.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "The first prison was one block of eight dark, damp cells. Women were packed into overcrowded cells with men.",
+   "img": "inv/f07.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Prisoners were as young as seven. In 1868 a boy, James McCulloch, was sent away for five years for theft. Others were locked up for stealing sheep... or turnips.",
+   "img": "inv/f11.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1848 a new prison opened. The jail closed in 1889. The courtroom upstairs held trials until 1954.",
+   "img": "inv/f13.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "In 1989 it reopened as a museum. Then the stories started.",
+   "img": "inv/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The manager says the place people react to most is cell 10. 'During the height of the X Files days we used to call it Cell X.'",
+   "img": "inv/f14.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Staff describe footsteps by cell 4, a voice calling a warder's name when he was alone, doors found shut. A visitor's photo showed what she called a 'misty figure' between the airing cells.",
+   "img": "inv/f06.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "It's open almost all year, and it hosts ghost-hunting nights. One warder says the jail has held over 60 of them.",
+   "img": "inv/f17.jpg",
+   "tint": "dark"
+  }
+ ]
+}
