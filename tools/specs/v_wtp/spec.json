@@ -1,0 +1,102 @@
+{
+ "id": "WyomingTerritorialPrison",
+ "title_top": "WYOMING TERRITORIAL PRISON",
+ "speed": 0.86,
+ "cover": {
+  "img": "wtp/f07.jpg",
+  "title": "The prison that held Butch Cassidy",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'LET HIM GO' OR 'KEEP HIM'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This prison once held Butch Cassidy. Staff say another prisoner never checked out."
+  },
+  {
+   "id": "l1",
+   "text": "Laramie, Wyoming. The Territorial Prison opened in 1872, the only federal penitentiary ever built in Wyoming. Breakouts were constant: of its first forty-four prisoners, eleven escaped.",
+   "shots": [
+    {
+     "img": "wtp/f11.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "wtp/f06.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "In July 1894, a young cowboy named Robert LeRoy Parker was sentenced to two years for stealing horses. He gave his name as George Cassidy.",
+   "shots": [
+    {
+     "img": "wtp/f00.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "wtp/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Eighteen months later, the governor pardoned him. That August, Butch Cassidy and two gang members robbed a bank in Montpelier, Idaho.",
+   "shots": [
+    {
+     "img": "wtp/f08.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "wtp/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "But the ghost here isn't Butch. It's a cigar maker from Poland, prisoner three three eight, who died of a heart attack inside.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "wtp/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "wtp/f05.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "The curator says people smell cigar smoke in the cells, and hear a woman laugh when nobody's there. Others say tools vanished during renovations.",
+   "shots": [
+    {
+     "img": "wtp/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "wtp/f07.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "The prison's open for tours, partner. The governor let Butch go. Would you have? Tell me in the comments."
+  }
+ ]
+}
