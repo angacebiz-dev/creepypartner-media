@@ -1,0 +1,51 @@
+{
+ "name": "miz",
+ "ritual": "Comment 'GOODNIGHT, ROSE'",
+ "slides": [
+  {
+   "text": "GUESTS SAY THEY WAKE UP WITH A PEARL UNDER THE PILLOW.",
+   "img": "ton2/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "Tonopah, Nevada. In 1900 a prospector named Jim Butler found silver here, and a boomtown rose out of the desert.",
+   "img": "ton2/f17.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "The Mizpah Hotel went up in 1907: five floors, for years the tallest building in Nevada.",
+   "img": "ton2/f11.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Wyatt Earp spent time in Tonopah. The hotel's history says boxer Jack Dempsey worked as a bouncer at the Mizpah.",
+   "img": "ton2/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "But its most famous guest never checked out. Legend calls her the Lady in Red, maybe named Rose, a working woman with a suite on the fifth floor.",
+   "img": "ton2/f01.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "The story says a jealous ex-lover killed her on the fifth floor, near rooms 502 and 504. Her true identity is lost to history.",
+   "img": "ton2/f20.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Men staying here say they hear a woman whispering, especially in the elevator. The manager says guests feel their arm stroked, or someone lying beside them.",
+   "img": "ton2/f04.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Others wake to find a pearl under the pillow. From her broken necklace, they say.",
+   "img": "ton2/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The hotel closed around 2000 and reopened in 2011. You can book the Lady in Red Suite. Staff sometimes hide a mannequin of her in a closet.",
+   "img": "ton2/f10.jpg",
+   "tint": "dark"
+  }
+ ]
+}
