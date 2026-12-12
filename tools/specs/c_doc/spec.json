@@ -1,0 +1,51 @@
+{
+ "name": "doc",
+ "ritual": "Comment 'THIS IS FUNNY'",
+ "slides": [
+  {
+   "text": "NOBODY KNOWS WHERE DOC HOLLIDAY IS BURIED.",
+   "img": "doc/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "Glenwood Springs, Colorado, May 1887. Doc Holliday, gunfighter of the O.K. Corral, arrives here dying of tuberculosis.",
+   "img": "doc/f08.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "He's said to have come for the hot springs. He spent his last weeks in the new Hotel Glenwood, too sick to leave his bed.",
+   "img": "doc/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "November 8, 1887. He died at 36. Legend says he asked for a whiskey, and his last words were: 'This is funny.'",
+   "img": "doc/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "But one local history says he didn't speak on his last day, and a biographer doubts he could speak at all.",
+   "img": "doc/f14.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He died penniless. He was buried that same afternoon in Linwood Cemetery, up a steep trail above town.",
+   "img": "doc/f04.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "His original marker vanished long ago, and no record of the exact spot has been found. He was probably buried in the section for the poor.",
+   "img": "doc/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The headstone came in the 1950s. A small stone beside it says he is buried 'someplace in this cemetery.'",
+   "img": "doc/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Some relatives believe he was moved home to Georgia. Visitors still climb the half-mile trail and leave playing cards, cigarettes and little bottles of whiskey.",
+   "img": "doc/f01.jpg",
+   "tint": "dark"
+  }
+ ]
+}
