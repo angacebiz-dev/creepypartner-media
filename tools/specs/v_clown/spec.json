@@ -1,0 +1,102 @@
+{
+ "id": "ClownMotel",
+ "title_top": "THE CLOWN MOTEL",
+ "speed": 0.86,
+ "cover": {
+  "img": "ton/f09.jpg",
+  "title": "The motel next to a miners' graveyard",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'FOR BIG BILL'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This motel is full of clowns. Thousands of them. And it sits right next to a graveyard."
+  },
+  {
+   "id": "l1",
+   "text": "Tonopah, Nevada. In 1985, a brother and sister opened the Clown Motel beside the old town cemetery, where their father is buried. He loved clowns.",
+   "shots": [
+    {
+     "img": "ton/f08.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "ton/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "The collection never stopped growing. Today, the count runs from two thousand to six thousand clowns, many of them sent in by guests.",
+   "shots": [
+    {
+     "img": "ton/f11.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "ton/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Next door, about three hundred people lie in the desert. In 1902, a mystery illness swept the town. Nobody knows what it was.",
+   "shots": [
+    {
+     "img": "ton/f19.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "ton/f01.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "In February 1911, fire tore through the Belmont Mine. Fourteen of the miners rest here, among them Big Bill Murphy, who died saving other men. Bill was twenty eight.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "ton/f21.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ton/f12.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Ghost Adventures investigated the motel. Guests report footsteps and flickering lights, and the local legend says that at night, the miners' ghosts move into the clowns.",
+   "shots": [
+    {
+     "img": "ton/f00.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ton/f13.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "It's open, partner, and the rooms book up. Before you sleep, say goodnight to Big Bill. Comment, for Big Bill."
+  }
+ ]
+}
