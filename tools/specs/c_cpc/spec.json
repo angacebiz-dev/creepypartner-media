@@ -1,0 +1,51 @@
+{
+ "name": "cpc",
+ "ritual": "Comment 'PRANK or MYTH'",
+ "slides": [
+  {
+   "text": "TOUR GUIDES SAY SOLDIERS CHANGED THE DATES ON GRAVES IN THIS CEMETERY.",
+   "img": "cpc2/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "Savannah, Georgia. Colonial Park Cemetery opened in 1750. Nobody has been buried here since 1853.",
+   "img": "cpc/f23.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Around ten thousand people were buried here. Only a fraction of their stones remain.",
+   "img": "cpc/f24.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Button Gwinnett, who signed the Declaration of Independence, is buried here. A duel ended his life.",
+   "img": "cpc/f07.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Legend says about 700 victims of the 1820 yellow fever epidemic went into a mass grave here.",
+   "img": "cpc/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "At Christmas 1864, General Sherman's Union troops took Savannah.",
+   "img": "cpc2/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The story says bored soldiers camped among the graves and changed the dates on the headstones. One man lived to 421. His neighbor, to 544.",
+   "img": "cpc/f00.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "MYTH-BUSTER: no record proves it. Atlas Obscura calls it local legend. Even a tour company admits there's no concrete proof.",
+   "img": "cpc2/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Broken headstones now hang on a brick wall in one corner. The cemetery is a free city park, and ghost tours stop here at night.",
+   "img": "cpc/f03.jpg",
+   "tint": "dark"
+  }
+ ]
+}
