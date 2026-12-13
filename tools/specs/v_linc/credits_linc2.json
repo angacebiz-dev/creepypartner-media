@@ -1,0 +1,34 @@
+{
+ "f00.jpg": {
+  "artist": "Eden, Janine and Jim",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/10485077@N06/14853404746",
+  "pid": "14853404746",
+  "title": "Rubbing Lincoln's Nose"
+ },
+ "f01.jpg": {
+  "artist": "Phil Warren",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/9773060@N04/13164458984",
+  "pid": "13164458984",
+  "title": "Shiny Lincoln"
+ },
+ "f02.jpg": {
+  "artist": "Eden, Janine and Jim",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/10485077@N06/14689868797",
+  "pid": "14689868797",
+  "title": "Lincoln by Borglum"
+ },
+ "f03.jpg": {
+  "artist": "Joe Passe",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/98623843@N05/30611178316",
+  "pid": "30611178316",
+  "title": "Burial chamber"
+ }
+}

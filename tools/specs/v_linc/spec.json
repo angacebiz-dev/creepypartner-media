@@ -1,0 +1,118 @@
+{
+ "id": "LincolnTomb",
+ "title_top": "LINCOLN'S TOMB",
+ "speed": 0.86,
+ "cover": {
+  "img": "linc/f08.jpg",
+  "title": "Thieves tried to steal Lincoln's body",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'RUB THE NOSE'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In 1876, a gang broke into Abraham Lincoln's tomb. They wanted his body. For ransom."
+  },
+  {
+   "id": "l1",
+   "text": "Springfield, Illinois. Oak Ridge Cemetery. Lincoln was laid to rest here, inside this tomb.",
+   "shots": [
+    {
+     "img": "linc/f06.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "linc/f21.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "A Chicago counterfeiting gang wanted its engraver, Benjamin Boyd, out of prison. The plan: steal the coffin, and trade it for two hundred thousand dollars, and Boyd's freedom.",
+   "shots": [
+    {
+     "img": "linc/f16.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "linc/f22.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "On election night, November seventh, they filed through the padlock, opened the stone sarcophagus, and started dragging the coffin out.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "linc2/f03.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "linc/f20.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "But one of the men, Lewis Swegles, was a Secret Service informant. Agents waited in the dark. A pistol went off, and the thieves ran. Back then, stealing a body wasn't even a crime in Illinois.",
+   "shots": [
+    {
+     "img": "linc/f05.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "linc/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "For years, the custodian kept the coffin hidden inside the tomb. In 1901, Lincoln was sealed in a steel cage, ten feet down, under concrete.",
+   "shots": [
+    {
+     "img": "linc/f15.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "linc/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Today, visitors rub the bronze nose of his bust for luck. It shines like gold.",
+   "shots": [
+    {
+     "img": "linc2/f02.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "linc2/f01.jpg",
+     "mode": "up",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Would you touch it, partner? Comment, rub the nose."
+  }
+ ]
+}
