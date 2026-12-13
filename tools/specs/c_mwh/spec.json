@@ -1,0 +1,51 @@
+{
+ "name": "mwh",
+ "ritual": "Comment 'GOODNIGHT, PRINCESS'",
+ "slides": [
+  {
+   "text": "GUESTS WAKE UP TO A WOMAN AT THE END OF THE BED, BRUSHING HER HAIR.",
+   "img": "mwh/f11.jpg",
+   "cover": true
+  },
+  {
+   "text": "Bretton Woods, New Hampshire. Coal and railroad man Joseph Stickney built the Mount Washington Hotel in 1902.",
+   "img": "mwh/f00.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "He died the following year. His wife, Carolyn, kept coming back to the hotel every season.",
+   "img": "mwh/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "She later married a French prince, and became known as the Princess.",
+   "img": "mwh/f07.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In July 1944, delegates from 44 nations met here and created the International Monetary Fund.",
+   "img": "mwh/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Carolyn died in 1936. Since then, staff say they've seen her coming down the stairs for dinner.",
+   "img": "mwh/f06.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Her four-poster bed is still in room 314, the Princess Room.",
+   "img": "mwh/f20.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Guests in 314 report a woman sitting at the end of the bed, brushing her hair. Lights switch on and off. Floral perfume drifts in at night.",
+   "img": "mwh/f09.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Some guests ask for room 314 on purpose.",
+   "img": "mwh/f24.jpg",
+   "tint": "dark"
+  }
+ ]
+}
