@@ -1,0 +1,51 @@
+{
+ "name": "pfi",
+ "ritual": "Comment 'LET ME SLEEP'",
+ "slides": [
+  {
+   "text": "BIG LEAGUE BASEBALL PLAYERS SAY THEY CAN'T SLEEP IN THIS HOTEL.",
+   "img": "pfi/f05.jpg",
+   "cover": true
+  },
+  {
+   "text": "Milwaukee, Wisconsin. The Pfister Hotel opened in 1893. Guido Pfister dreamed it up. His son Charles finished it.",
+   "img": "pfi/f19.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Charles died in 1927. The legend says he never checked out.",
+   "img": "pfi/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Visiting teams stay here when they play the Brewers. In 2013, ESPN asked the players about it.",
+   "img": "pfi/f21.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Bryce Harper said he laid his clothes on a table, then woke up to find them on the floor, and the table across the room. He moved to a higher floor.",
+   "img": "pfi/f12.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Pablo Sandoval said his iPod started playing by itself after a shower. He left the hotel.",
+   "img": "pfi/f00.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "C.J. Wilson reported flickering lights and scratching in the walls. A teammate got locked in his own bathroom.",
+   "img": "pfi/f09.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Shane Victorino says it's not haunted. There's nothing wrong with that hotel, he says.",
+   "img": "pfi/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The hotel doesn't comment. In 2013 it tweeted that the only thing haunting it is the spirit of hospitality.",
+   "img": "pfi/f23.jpg",
+   "tint": "dark"
+  }
+ ]
+}
