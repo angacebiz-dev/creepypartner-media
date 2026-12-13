@@ -1,0 +1,276 @@
+{
+ "id": "Dark16",
+ "title_top": "4 DARK PLACES\nYOU CAN STILL VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A hotel room with no phone that kept calling the switchboard. A cemetery where the headstones say people lived five hundred years. A prison guard who never went home. And a gang that tried to steal a president. Four real places, partner."
+  },
+  {
+   "id": "a1",
+   "chapter": "NUMBER FOUR|COLONIAL PARK CEMETERY",
+   "text": "Savannah, Georgia. Colonial Park Cemetery opened in 1750 and closed to burials in 1853. Around ten thousand people were buried here. Only a fraction of their stones remain.",
+   "shots": [
+    {
+     "img": "cpc/f23.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "cpc/f24.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "cpc2/f04.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Button Gwinnett, a signer of the Declaration of Independence, lies here. Legend says about seven hundred victims of the 1820 yellow fever epidemic went into a mass grave.",
+   "shots": [
+    {
+     "img": "cpc/f14.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "cpc/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "cpc2/f07.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "hit": true,
+   "text": "At Christmas 1864, Sherman's Union troops took the city. Tour guides say bored soldiers camped among the graves and changed the dates on the headstones. One man lived to 421, his neighbor to 544. No record proves it. Even a tour company admits there's no concrete proof.",
+   "shots": [
+    {
+     "img": "cpc/f01.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "cpc2/f00.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "cpc/f02.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "chapter": "NUMBER THREE|THE BROWN PALACE",
+   "text": "Denver, Colorado. The Brown Palace opened in 1892, on a triangular lot, with an atrium lobby rising eight floors. Its history says it has never closed, not even for a day.",
+   "shots": [
+    {
+     "img": "bph/f18.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "bph/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bph/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "A night worker once found a string quartet practicing in the old San Marco dining room. When he told them they weren't allowed in, they said: don't worry about us. We live here. Others see a man in an old train conductor's uniform walk into a wall.",
+   "shots": [
+    {
+     "img": "bph/f24.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bph/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "bph/f00.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "hit": true,
+   "text": "Socialite Louise Crawford Hill lived in room 904 until she died in 1955. Years later, with the room stripped for renovation and no phone line, the switchboard got calls from room 904.",
+   "shots": [
+    {
+     "img": "bph/f03.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bph/f16.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "bph/f25.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "chapter": "NUMBER TWO|OHIO STATE REFORMATORY",
+   "text": "Mansfield, Ohio. The Ohio State Reformatory opened in 1896. Its East Cell Block, six tiers of steel, is called the largest free-standing steel cell block in the world. The Shawshank Redemption was filmed here.",
+   "shots": [
+    {
+     "img": "osr3/f20.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "osr3/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "osr3/f12.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "On the night of October 2, 1932, inmates tried to break out. One of them jumped guard Frank Hanger and struck him with an iron bar. Hanger died four days later. Two of the ringleaders were executed.",
+   "shots": [
+    {
+     "img": "osr3/f22.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "osr3/f11.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "osr3/f10.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "hit": true,
+   "text": "The society that runs the prison says Hanger has been spotted again and again, on camera and during live investigations. It closed in 1990. Today you can tour it, or stay the night on a ghost hunt.",
+   "shots": [
+    {
+     "img": "osr3/f18.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "osr3/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "osr3/f16.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "chapter": "NUMBER ONE|LINCOLN'S TOMB",
+   "text": "Springfield, Illinois. Abraham Lincoln rests in Oak Ridge Cemetery. In 1876, a Chicago counterfeiting gang wanted its engraver, Benjamin Boyd, out of prison. Their plan: steal Lincoln's coffin, and ransom it for two hundred thousand dollars and Boyd's freedom.",
+   "shots": [
+    {
+     "img": "linc/f06.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "linc/f16.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "linc/f21.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "hit": true,
+   "text": "On election night, November seventh, they filed through the padlock, opened the sarcophagus, and started dragging the coffin out. But one of them, Lewis Swegles, was a Secret Service informant. A pistol went off, and the thieves ran. They were caught ten days later.",
+   "shots": [
+    {
+     "img": "linc2/f03.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "linc/f20.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "linc/f05.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "Stealing a body wasn't even a crime in Illinois back then. The custodian kept the coffin hidden inside the tomb for years. In 1901, Lincoln was sealed in a steel cage, ten feet down, under concrete. Visitors still rub his bronze nose for luck.",
+   "shots": [
+    {
+     "img": "linc/f15.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "linc/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "linc2/f02.jpg",
+     "mode": "up",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Four places. A cemetery of impossible dates, a hotel room that calls, a guard still on duty, and a president nobody could steal. Which one would you visit, partner? Tell me in the comments."
+  }
+ ]
+}
