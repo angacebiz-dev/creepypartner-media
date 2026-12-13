@@ -1,0 +1,51 @@
+{
+ "name": "plk",
+ "ritual": "Comment 'THIS IS MY HOME'",
+ "slides": [
+  {
+   "text": "THEY CALL IT THE MOST HAUNTED LIGHTHOUSE ON THE CHESAPEAKE BAY.",
+   "img": "plk/f06.jpg",
+   "cover": true
+  },
+  {
+   "text": "Point Lookout, Maryland, where the Potomac River meets the Chesapeake Bay. The lighthouse here was built in 1830.",
+   "img": "plk/f04.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "After Gettysburg, the Union built a prison camp on the point: Camp Hoffman. By the next summer it held more than 20,000 Confederate prisoners.",
+   "img": "plk/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "They slept in tents, one blanket each. The wells were contaminated. In winter, men froze to death.",
+   "img": "plk/f16.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Between 3,000 and 8,000 men died here. Two monuments now stand over the Confederate cemetery.",
+   "img": "plk/f19.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "At the lighthouse, people report Ann Davis, the first keeper's wife, at the top of the stairs in a white blouse and a long blue skirt.",
+   "img": "plk/f00.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "A ghost-hunting team advised by Hans Holzer recorded voices inside. One seemed to say: this is my home.",
+   "img": "plk/f03.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Former resident Laura Berg says six lights circled her bed one night. Then she smelled smoke. A space heater was on fire.",
+   "img": "plk/f05.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "The lighthouse opens only a few times a year, and on paranormal nights, small groups investigate it after dark.",
+   "img": "plk/f01.jpg",
+   "tint": "dark"
+  }
+ ]
+}
