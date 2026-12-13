@@ -1,0 +1,51 @@
+{
+ "name": "osr3",
+ "ritual": "Comment 'FOR FRANK'",
+ "slides": [
+  {
+   "text": "A GUARD WAS KILLED IN THIS PRISON IN 1932. STAFF SAY HE'S STILL ON DUTY.",
+   "img": "osr3/f08.jpg",
+   "cover": true
+  },
+  {
+   "text": "Mansfield, Ohio. The Ohio State Reformatory took in its first 150 prisoners in September 1896.",
+   "img": "osr3/f20.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Its East Cell Block, six tiers of steel, is called the largest free-standing steel cell block in the world.",
+   "img": "osr3/f17.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "On the night of October 2, 1932, inmates tried to break out. Guard Frank Hanger was on duty.",
+   "img": "osr3/f22.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "An inmate named Merrill Chandler jumped him and struck him with an iron bar. Frank Hanger died four days later. He never woke up.",
+   "img": "osr3/f11.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Chandler and another ringleader were later executed for his murder.",
+   "img": "osr3/f10.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "One history says another guard died here before him: in 1926, a paroled inmate came back and shot 72-year-old Urban Wilford.",
+   "img": "osr3/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The society that runs the site says Hanger has been spotted again and again, on camera and during live investigations.",
+   "img": "osr3/f14.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "The prison closed in 1990. The Shawshank Redemption was filmed here. It's open for tours, and you can stay the night on a ghost hunt.",
+   "img": "osr3/f02.jpg",
+   "tint": "dark"
+  }
+ ]
+}
