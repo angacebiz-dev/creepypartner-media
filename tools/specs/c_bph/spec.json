@@ -1,0 +1,51 @@
+{
+ "name": "bph",
+ "ritual": "Comment '904'",
+ "slides": [
+  {
+   "text": "AN EMPTY HOTEL ROOM WITH NO PHONE KEPT CALLING THE SWITCHBOARD.",
+   "img": "bph/f15.jpg",
+   "cover": true
+  },
+  {
+   "text": "Denver, Colorado. The Brown Palace opened on August 12, 1892, on a triangular lot. Henry Cordes Brown built it.",
+   "img": "bph/f14.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Its atrium lobby rises eight floors. Its history says the hotel has never closed, not even for a day.",
+   "img": "bph/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Staff tell of a night worker who found a string quartet in formal dress, practicing in the dining room once called the San Marco Room.",
+   "img": "bph/f24.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He told them they weren't allowed in there. They answered: Oh, don't worry about us. We live here.",
+   "img": "bph/f01.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Others report a man in an old train conductor's uniform, near the old railroad ticket office. He disappears into the wall.",
+   "img": "bph/f00.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Socialite Louise Crawford Hill lived in room 904 for about fifteen years, until she died in 1955.",
+   "img": "bph/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Years later, the room was stripped for renovation: no furniture, no phone line. The switchboard started getting calls from room 904.",
+   "img": "bph/f09.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "Staff also report a waiter in the service elevator, and children laughing in empty halls. The hotel still takes guests.",
+   "img": "bph/f21.jpg",
+   "tint": "dark"
+  }
+ ]
+}
