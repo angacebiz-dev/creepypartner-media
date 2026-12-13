@@ -1,0 +1,276 @@
+{
+ "id": "Dark17",
+ "title_top": "4 DARK PLACES\nYOU CAN STILL VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A cemetery where the headstones talk back. A hotel where big league ballplayers can't sleep. A princess who never left her room. And a lighthouse beside a field of the dead. Four real places, partner."
+  },
+  {
+   "id": "a1",
+   "chapter": "NUMBER FOUR|THE PFISTER HOTEL",
+   "text": "Milwaukee, Wisconsin. The Pfister Hotel opened in 1893. Guido Pfister dreamed it up, and his son Charles finished it. Charles died in 1927, and the legend says he never checked out.",
+   "shots": [
+    {
+     "img": "pfi/f01.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "pfi/f19.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "pfi/f06.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Visiting baseball teams stay here. Bryce Harper told ESPN he woke up to find his clothes on the floor, and the table across the room. Pablo Sandoval said his iPod started playing by itself. He left the hotel.",
+   "shots": [
+    {
+     "img": "pfi/f21.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "pfi/f12.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "pfi/f00.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "hit": true,
+   "text": "C.J. Wilson heard scratching in the walls. Shane Victorino says it's not haunted at all. The hotel won't comment. In 2013, it tweeted that the only thing haunting it is the spirit of hospitality.",
+   "shots": [
+    {
+     "img": "pfi/f09.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "pfi/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "pfi/f23.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "chapter": "NUMBER THREE|KEY WEST CEMETERY",
+   "text": "Key West, Florida. In 1846, a hurricane ripped open the old cemetery by the shore and scattered the dead through the forest. In 1847, the town moved its dead to higher ground.",
+   "shots": [
+    {
+     "img": "kwc/f09.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "kwc/f20.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "kwc/f15.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "As many as a hundred thousand people may lie here, most of them above ground, because the water table is so high. Two dozen sailors of the USS Maine rest here, and the Otto family, the family behind Robert the Doll.",
+   "shots": [
+    {
+     "img": "kwc/f06.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "kwc/f02.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "kwc/f19.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "hit": true,
+   "text": "And the epitaphs talk back. I'm just resting my eyes. If you're reading this, you desperately need a hobby. And B. P. Roberts, who died in 1979: I told you I was sick.",
+   "shots": [
+    {
+     "img": "kwc/f10.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "kwc/f24.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "kwc/f25.jpg",
+     "mode": "up",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "chapter": "NUMBER TWO|MOUNT WASHINGTON HOTEL",
+   "text": "Bretton Woods, New Hampshire. Joseph Stickney built the Mount Washington Hotel in 1902, and died the next year. His wife Carolyn kept coming back. After she married a French prince, she was the Princess.",
+   "shots": [
+    {
+     "img": "mwh/f00.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "mwh/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mwh/f07.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "In July 1944, delegates from 44 nations met here and created the International Monetary Fund. Carolyn died in 1936. Staff say they still see her coming down the stairs for dinner.",
+   "shots": [
+    {
+     "img": "mwh/f12.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "mwh/f06.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "mwh/f16.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "hit": true,
+   "text": "Her four-poster bed is still in room 314. Guests there say they wake up to a woman sitting at the end of the bed, brushing her hair.",
+   "shots": [
+    {
+     "img": "mwh/f20.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "mwh/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "mwh/f11.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "chapter": "NUMBER ONE|POINT LOOKOUT",
+   "text": "Point Lookout, Maryland. After Gettysburg, the Union built a prison camp here. By the next summer, more than twenty thousand Confederate prisoners lived in tents, with one blanket each and contaminated wells.",
+   "shots": [
+    {
+     "img": "plk/f04.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "plk/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "plk/f16.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "Between three thousand and eight thousand men died. Two monuments stand over the Confederate cemetery. And beside the old camp stands a lighthouse from 1830.",
+   "shots": [
+    {
+     "img": "plk/f19.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "plk/f21.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "plk/f05.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "hit": true,
+   "text": "People report the first keeper's wife, Ann Davis, at the top of the stairs in a long blue skirt. A team advised by Hans Holzer recorded voices inside. One seemed to say: this is my home.",
+   "shots": [
+    {
+     "img": "plk/f00.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "plk/f03.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "plk/f06.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Four places. A princess, a lighthouse, a cemetery that talks back, and a hotel ballplayers fear. Which one would you visit, partner? Tell me in the comments."
+  }
+ ]
+}
