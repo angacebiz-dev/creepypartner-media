@@ -1,0 +1,118 @@
+{
+ "id": "KeyWestCemetery",
+ "title_top": "KEY WEST CEMETERY",
+ "speed": 0.86,
+ "cover": {
+  "img": "kwc/f25.jpg",
+  "title": "Her headstone says: I told you I was sick",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'I TOLD YOU I WAS SICK'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This woman's grave says: I told you I was sick."
+  },
+  {
+   "id": "l1",
+   "text": "Key West, Florida. In October 1846, a hurricane ripped open the old cemetery by the shore, and scattered the dead through the forest.",
+   "shots": [
+    {
+     "img": "kwc/f09.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "kwc/f20.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "So in 1847, the town moved its dead to higher ground. As many as a hundred thousand people may lie here.",
+   "shots": [
+    {
+     "img": "kwc/f15.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "kwc/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Two dozen sailors of the USS Maine are buried here, killed when the battleship exploded in Havana harbor in 1898.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "kwc/f02.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "kwc/f03.jpg",
+     "mode": "up",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "The Otto family, the family behind Robert the Doll, has a plot here too, with markers for their Yorkshire terriers, and a pet deer.",
+   "shots": [
+    {
+     "img": "kwc/f19.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "kwc/f15.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "But people come for the epitaphs. I'm just resting my eyes. If you're reading this, you desperately need a hobby.",
+   "shots": [
+    {
+     "img": "kwc/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "kwc/f24.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "And locals say a woman's ghost comes up to anyone who sits on the graves.",
+   "shots": [
+    {
+     "img": "kwc/f07.jpg",
+     "mode": "up",
+     "tint": "night"
+    },
+    {
+     "img": "kwc/f21.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "It's free to walk in, partner. Just don't sit on the graves. Comment, I told you I was sick."
+  }
+ ]
+}
