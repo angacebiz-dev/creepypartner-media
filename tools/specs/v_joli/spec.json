@@ -1,0 +1,23 @@
+{
+ "id": "OldJolietPrison",
+ "title_top": "OLD JOLIET PRISON",
+ "speed": 0.86,
+ "cover": {"img": "joli/f13.jpg", "title": "The prisoners built this prison. Then they were locked inside it.", "focus_y": 0.5},
+ "comment": "COMMENT 'ANGEL OF JOLIET'",
+ "lines": [
+  {"id": "hook", "text": "The prisoners built this prison. Then they were locked inside it."},
+  {"id": "l1", "text": "Joliet, Illinois. In May 1858, the first convicts arrived, quarried yellow limestone right on the spot, and built the walls around themselves.",
+   "shots": [{"img": "joli/f00.jpg", "mode": "pan", "tint": "grey"}, {"img": "joli/f24.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l2", "text": "Twenty five foot walls. More than six hundred cells. The first cells were barely four feet wide, built for two men.",
+   "shots": [{"img": "joli/f10.jpg", "mode": "pan", "tint": "dark"}, {"img": "joli/f04.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l3", "text": "Leopold and Loeb, Baby Face Nelson and James Earl Ray all passed through here.",
+   "shots": [{"img": "joli/f19.jpg", "mode": "in", "tint": "grey"}, {"img": "joli/f17.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l4", "hit": true, "text": "In June 1915, the warden's wife, Odette Allen, was found dead in the administration building. An inmate was charged. What really happened is still a mystery.",
+   "shots": [{"img": "joli/f08.jpg", "mode": "in", "tint": "night"}, {"img": "joli/f01.jpg", "mode": "pan", "tint": "night"}]},
+  {"id": "l5", "text": "Prisoners called her the Angel of Joliet. She used to sing in the stone cell houses. And on a night tour in 2018, a guest's photo seemed to show a woman in white, in the prison yard.",
+   "shots": [{"img": "joli/f20.jpg", "mode": "up", "tint": "night"}, {"img": "joli/f14.jpg", "mode": "pan", "tint": "night"}]},
+  {"id": "l6", "text": "The prison closed in 2002. Today a local museum runs tours by day, and by flashlight. Its curator says he has never seen a thing.",
+   "shots": [{"img": "joli/f05.jpg", "mode": "pan", "tint": "dark"}, {"img": "joli/f03.jpg", "mode": "up", "tint": "night"}]},
+  {"id": "end", "text": "If you hear singing in the cell house, partner, comment: Angel of Joliet."}
+ ]
+}

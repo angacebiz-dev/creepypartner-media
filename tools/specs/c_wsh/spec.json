@@ -1,0 +1,15 @@
+{
+ "name": "wsh",
+ "ritual": "Comment 'SAVE ME A DRINK'",
+ "slides": [
+  {"text": "THEY SAY A LADY IN BLUE WAITS AT THE TOP OF THESE STAIRS.", "img": "wsh/f11c.jpg", "cover": true},
+  {"text": "Virginia City, Nevada, boomtown of the Comstock Lode. The Washoe Club opened here on June 1, 1875.", "img": "wsh/f25.jpg", "tint": "grey"},
+  {"text": "A fire wiped out its first home within months, so the club moved into this three-storey brick building on C Street, with a saloon on the ground floor.", "img": "wsh/f05.jpg", "tint": "grey"},
+  {"text": "Upstairs was the Millionaires' Club. To join, you had to be a millionaire, and membership was capped at 200. Ulysses S. Grant and the actor Edwin Booth came through.", "img": "wsh/f13c.jpg", "tint": "dark"},
+  {"text": "It had a billiard room, a wine room with a carved black walnut sideboard, and one of the finest libraries east of San Francisco.", "img": "wsh/f17c.jpg", "tint": "dark"},
+  {"text": "And a custom-built spiral staircase that made Ripley's Believe It or Not: the longest of its kind without a supporting pole.", "img": "wsh/f18c.jpg", "tint": "dark"},
+  {"text": "The club closed in 1897. The upper floors have sat empty for more than a century.", "img": "wsh/f12c.jpg", "tint": "night"},
+  {"text": "People tell of a Lady in Blue at the top of the staircase, an old prospector who steals unattended drinks, and a back room called the crypt, once used to store bodies in winter.", "img": "wsh/f23c.jpg", "tint": "night"},
+  {"text": "Ghost Adventures has been here more than once. The saloon is still open, and ghost tours run every day.", "img": "wsh/f00.jpg", "tint": "dark"}
+ ]
+}
