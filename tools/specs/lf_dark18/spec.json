@@ -1,0 +1,276 @@
+{
+ "id": "Dark18",
+ "title_top": "4 DARK PLACES\nYOU CAN STILL VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A saloon with a crypt in the back. A battleship with a night guard who won't stop seeing things. An angel that cries black tears. And a prison the prisoners built themselves. Four real places, partner."
+  },
+  {
+   "id": "a1",
+   "chapter": "NUMBER FOUR|THE WASHOE CLUB",
+   "text": "Virginia City, Nevada, boomtown of the Comstock Lode. The Washoe Club opened on June 1, 1875. Within months a fire wiped out its first home, so it moved into a three-storey brick building on C Street.",
+   "shots": [
+    {
+     "img": "wsh/f25.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "wsh/f05.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "wsh/f14.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Upstairs was the Millionaires' Club. To join, you had to be a millionaire. Ulysses S. Grant came through. And its spiral staircase made Ripley's Believe It or Not, the longest of its kind without a supporting pole.",
+   "shots": [
+    {
+     "img": "wsh/f13c.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "wsh/f17c.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "wsh/f16c.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "hit": true,
+   "text": "The club closed in 1897, and the upper floors have sat empty ever since. People tell of a Lady in Blue at the top of the stairs, an old prospector who steals drinks, and a back room called the crypt, once used to store bodies in winter.",
+   "shots": [
+    {
+     "img": "wsh/f12c.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "wsh/f11c.jpg",
+     "mode": "up",
+     "tint": "night"
+    },
+    {
+     "img": "wsh/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "chapter": "NUMBER THREE|BATTLESHIP NORTH CAROLINA",
+   "text": "Wilmington, North Carolina. The battleship North Carolina was commissioned in April 1941, and fought from Guadalcanal to Okinawa.",
+   "shots": [
+    {
+     "img": "bbnc/f05.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "bbnc/f10.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "bbnc/f03.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "On September 15, 1942, a Japanese torpedo tore a hole thirty two feet wide in her hull, and five men were killed. In 1958 she was headed for scrap, until North Carolina's schoolchildren raised the money to save her, a dime at a time.",
+   "shots": [
+    {
+     "img": "bbnc/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bbnc/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bbnc/f25.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "hit": true,
+   "text": "Her night guard, Danny Bradshaw, says a figure with a flaming head holds his gaze, turns, and disappears. He hears footsteps, and hatches opening and closing on their own. Paranormal groups still hold investigation nights aboard.",
+   "shots": [
+    {
+     "img": "bbnc/f22.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "bbnc/f20.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "bbnc/f07.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "chapter": "NUMBER TWO|THE HASEROT ANGEL",
+   "text": "Lake View Cemetery, Cleveland, Ohio. In section 9 sits a bronze angel by sculptor Herman Matzen, made for the family of Francis Haserot, a grocer who made his fortune in canned goods.",
+   "shots": [
+    {
+     "img": "has/f21.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "has/f20.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "has/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "Its real name is the Angel of Death Victorious. It holds a torch turned upside down, a life gone out. And black streaks run from its eyes, down the cheeks and the neck.",
+   "shots": [
+    {
+     "img": "has/f24.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "has/f00.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "has/f03.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "hit": true,
+   "text": "People call it the weeping angel. But the tears are weathered bronze: decades of industrial air, washed down by the rain. A local geologist says the entire statue is striped. Still, some visitors swear they've seen it move.",
+   "shots": [
+    {
+     "img": "has/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "has/f17.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "has/f18.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "chapter": "NUMBER ONE|OLD JOLIET PRISON",
+   "text": "Joliet, Illinois. In 1858 the first convicts arrived, quarried yellow limestone on the spot, and built the prison around themselves. Leopold and Loeb, Baby Face Nelson and James Earl Ray all passed through here.",
+   "shots": [
+    {
+     "img": "joli/f00.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "joli/f24.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "joli/f19.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "In June 1915, the warden's wife, Odette Allen, was found dead in the administration building. An inmate was charged, and what really happened is still a mystery. Prisoners had called her the Angel of Joliet. She used to sing in the cell houses.",
+   "shots": [
+    {
+     "img": "joli/f08.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "joli/f01.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "joli/f17.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "hit": true,
+   "text": "The prison closed in 2002. On a night tour in 2018, a guest's photo seemed to show a woman in white in the prison yard. The museum's curator says he has never seen a thing. You can take the tour, and decide.",
+   "shots": [
+    {
+     "img": "joli/f20.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "joli/f14.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "joli/f03.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Four places. A saloon, a battleship, a weeping angel, and a prison built by its own prisoners. Which one would you visit, partner? Tell me in the comments."
+  }
+ ]
+}
