@@ -14,7 +14,7 @@ sys.path.insert(0, "/home/claude/partner/video02"); sys.path.insert(0, "/home/cl
 from tts import creepy
 from kokoro_onnx import Kokoro
 from cover import make_cover
-from spoken import say
+from spoken import say, speak
 
 WK = "/home/claude/partner/wk/"; FONTS = "/home/claude/partner/fonts/"
 W, H, FPS = 1080, 1920, 30
@@ -42,7 +42,7 @@ if not os.path.exists("voice.wav") or "--revoice" in sys.argv:
             tl.append({"id": L["id"], "start": round(t, 3), "end": round(t + d, 3)}); reals.append((t, a))
             audio += [np.zeros(len(a)), np.zeros(int(SR * p))]; t += d + p
             continue
-        s, sr = k.create(say(L["text"]), voice="bm_lewis", speed=spec.get("speed", 0.86), lang="en-us")
+        s, sr = speak(k, L["text"], voice="bm_lewis", speed=spec.get("speed", 0.86), lang="en-us")
         sf.write("tmp.wav", s, sr); creepy("tmp.wav", f"seg_{L['id']}.wav", semis=-2.5)
         a, _ = sf.read(f"seg_{L['id']}.wav"); a = a.mean(1) if a.ndim > 1 else a
         nz = np.where(np.abs(a) > 0.01)[0]; a = a[max(nz[0] - 400, 0): nz[-1] + 1500]
@@ -345,7 +345,10 @@ def ts(x):
     return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
 ev = []
 for lid in ORDER:
-    if LN[lid].get("listen"): continue
+    if LN[lid].get("listen"):
+        for a0, a1, tx in LN[lid]["listen"].get("cues", []):  # captions for spoken real recordings (rel. seconds)
+            ev.append(f"Dialogue: 0,{ts(TL[lid]['start'] + a0)},{ts(TL[lid]['start'] + a1)},Cue,,0,0,0,,{tx}")
+        continue
     L = TL[lid]; words = LN[lid]["text"].replace("...", "… ").split()
     wt = [len(re.sub(r"[^A-Za-z0-9]", "", say(w))) + 2 + (5 if w.endswith(("…", ".", ",", "?", "!")) else 0) for w in words]
     cum = np.concatenate([[0], np.cumsum(wt)]) / sum(wt) * (L["end"] - L["start"]) + L["start"]
@@ -373,6 +376,7 @@ WrapStyle: 2
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Anton,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,80,80,520,1
+Style: Cue,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,6,3,2,70,70,210,1
 Style: Top,Anton,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,8,70,70,230,1
 
 [Events]

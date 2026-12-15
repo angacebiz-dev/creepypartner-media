@@ -1,0 +1,51 @@
+{
+ "name": "cmh",
+ "ritual": "Comment 'ENCORE'",
+ "slides": [
+  {
+   "text": "THEY KEEP FINDING BONES UNDER THIS CONCERT HALL.",
+   "img": "cmh/f08.jpg",
+   "cover": true
+  },
+  {
+   "text": "Cincinnati Music Hall, Ohio. From 1818 this ground was a public cemetery, a potter's field for the poor and the unclaimed.",
+   "img": "cmh/f25.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "1876: workers digging the foundations hit human remains. They were packed into dry goods boxes. Eighteen boxes went to Spring Grove Cemetery.",
+   "img": "cmh/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "1927: crews under the south wing uncovered 65 graves. Souvenir hunters stole skulls. The rest were buried again, right here.",
+   "img": "cmh/f16.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "1988: a new elevator shaft brought up more than 200 pounds of bones.",
+   "img": "cmh/f21.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "2016: workers found more, this time under the orchestra pit. Then came six grave shafts with wooden coffins.",
+   "img": "cmh/f07.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1875, a night watchman in the hall that stood here before told a newspaper: 'They never touch me, but I always know when they are around.'",
+   "img": "cmh/f10.jpg",
+   "tint": "night"
+  },
+  {
+   "text": "A man who ran the building for 13 years calls himself a skeptic. He still wrote down the stories: children in an empty hall, a haunted freight elevator.",
+   "img": "cmh/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "You can take a ghost tour of Music Hall. When we checked, the December 30 and January 14 nights were already sold out.",
+   "img": "cmh/f22.jpg",
+   "tint": "dark"
+  }
+ ]
+}
