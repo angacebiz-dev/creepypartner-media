@@ -362,7 +362,8 @@ for lid in ORDER:
             txt = " ".join(("{\\c&H00D6FF&}" + cl(words[j]) + "{\\c&HFFFFFF&}") if j == i else cl(words[j]) for j in ch)
             ev.append(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{txt}")
 top = spec["title_top"].upper(); SER = spec.get("series", "PARTNER FILES")
-ev.append(f"Dialogue: 1,{ts(0)},{ts(TL[ORDER[0]]['end'])},Top,,0,0,0,,{{\\fad(0,300)}}{SER}\\N{{\\c&H00D6FF&}}{top}")
+_tid = next((L["id"] for L in spec["lines"] if not L.get("listen")), ORDER[0])
+ev.append(f"Dialogue: 1,{ts(TL[_tid].get('start', 0))},{ts(TL[_tid]['end'])},Top,,0,0,0,,{{\\fad(0,300)}}{SER}\\N{{\\c&H00D6FF&}}{top}")
 open("captions.ass", "w").write(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
