@@ -1,0 +1,118 @@
+{
+ "id": "FaceOnMars",
+ "title_top": "LOOK CLOSER",
+ "speed": 0.9,
+ "cover": {
+  "img": "nasa_mars/mars_0.jpg",
+  "title": "NASA photographed a face on Mars.",
+  "focus_y": 0.5
+ },
+ "comment": "WHAT DO YOU SEE? COMMENT 'FACE' OR 'ROCK'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In 1976, a NASA spacecraft photographed a face on Mars. This is the real picture.",
+   "shots": [
+    {
+     "img": "nasa_mars/mars_0.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "July 25, 1976. Viking 1 was in orbit, scouting a landing spot for Viking 2 over a region called Cydonia.",
+   "shots": [
+    {
+     "img": "nasa_mars/mars_24.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "nasa_mars/mars_17.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "In one frame, a rock formation about a mile across seemed to stare back. Eyes. A nose. A mouth.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "nasa_mars/mars_0.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "NASA's own caption days later said it resembles a human head, but called it a trick of shadows.",
+   "shots": [
+    {
+     "img": "nasa_mars/mars_0.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "That didn't stop the theories. Some said someone built it. Others said NASA was hiding the truth.",
+   "shots": [
+    {
+     "img": "nasa_mars/mars_8.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "April 1998. Mars Global Surveyor flew over with a far sharper camera. Look again.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "nasa_mars/mars_6.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "nasa_mars/mars_7.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "No eyes. No mouth. Just a worn-down mesa. Later images from NASA and Europe showed the same thing.",
+   "shots": [
+    {
+     "img": "nasa_mars/mars_5.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "mars/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Your brain is wired to find faces, even on another planet. So, what do you see?",
+   "shots": [
+    {
+     "img": "nasa_mars/mars_0.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}

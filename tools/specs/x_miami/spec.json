@@ -1,0 +1,13 @@
+{"id": "MiamiMallAliens", "title_top": "MIAMI MALL ALIENS", "speed": 0.9,
+ "cover": {"img": "bay/f12.jpg", "title": "The internet said aliens were at this mall.", "focus_y": 0.5},
+ "comment": "COMMENT 'ALIENS' OR 'FIREWORKS'",
+ "lines": [
+  {"id": "hook", "text": "January, 2024. The internet swore there were aliens at a Miami mall.", "shots": [{"img": "bay/f03.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l1", "text": "New Year's night. Bayside Marketplace, downtown Miami. People called nine one one about what sounded like gunshots.", "shots": [{"img": "bay/f11.jpg", "mode": "pan", "tint": "night"}, {"img": "bay/f19.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l2", "text": "Dozens of police cars poured in. Phone videos showed tall, dark shapes moving in the night.", "hit": true, "shots": [{"img": "bay/f04.jpg", "mode": "pan", "tint": "night"}, {"img": "bay/f02.jpg", "mode": "up", "tint": "night"}]},
+  {"id": "l3", "text": "Within days, people claimed they'd seen aliens, eight to ten feet tall. Miami Mall Alien was trending on X.", "shots": [{"img": "bay/f18.jpg", "mode": "in", "tint": "night"}, {"img": "bay/f07.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l4", "text": "The truth? Police say a group of about fifty teenagers caused a riot, and the bangs were fireworks. No shots were fired.", "hit": true, "shots": [{"img": "bay/f09.jpg", "mode": "in", "tint": "dark"}, {"img": "bay/f00.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l5", "text": "And the alien in the video? A police spokesman said it was a person, walking.", "shots": [{"img": "bay/f16.jpg", "mode": "pan", "tint": "night"}]},
+  {"id": "l6", "text": "Miami police even posted a video to say it: there are no aliens in Miami. At the moment.", "hit": true, "shots": [{"img": "bay/f05.jpg", "mode": "in", "tint": "grey"}]},
+  {"id": "end", "text": "Aliens, or fireworks? Tell me in the comments.", "shots": [{"img": "bay/f01.jpg", "mode": "pan", "tint": "night"}]}
+ ]}

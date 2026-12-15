@@ -1,0 +1,13 @@
+{"id": "TwoTruthsStanley", "title_top": "TWO TRUTHS, ONE LIE", "speed": 0.92,
+ "cover": {"img": "stan/f03.jpg", "title": "Two are true. One is a lie. Spot it.", "focus_y": 0.5},
+ "comment": "WHICH WAS THE LIE? COMMENT 1, 2 OR 3",
+ "lines": [
+  {"id": "hook", "text": "Two of these are true. One is a lie. Can you spot it before I tell you?", "shots": [{"img": "stan/f03.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "t1", "text": "One. Stephen King spent a night at the Stanley Hotel in Colorado, in room two seventeen.", "shots": [{"img": "stan/f05.jpg", "mode": "pan", "tint": "dark"}, {"img": "stan/f14.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "t2", "text": "Two. The hotel was built by F. O. Stanley, one of the twin brothers behind the Stanley Steamer car.", "shots": [{"img": "stan/f07.jpg", "mode": "pan", "tint": "dark"}, {"img": "stan/f08.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "t3", "text": "Three. Stanley Kubrick filmed The Shining right here.", "hit": true, "shots": [{"img": "stan/f02.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "pause", "text": "Lock in your answer. One, two, or three.", "shots": [{"img": "stan/f06.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "r1", "text": "The lie is number three. Kubrick used Timberline Lodge in Oregon for the outside, and built the rest on sets in England.", "hit": true, "shots": [{"img": "stan/f12.jpg", "mode": "pan", "tint": "night"}]},
+  {"id": "r2", "text": "The Stanley got its turn in 1997, when King's own TV version of The Shining was filmed here.", "shots": [{"img": "stan/f03.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "end", "text": "So, did you get it right? Be honest.", "shots": [{"img": "stan/f14.jpg", "mode": "in", "tint": "night"}]}
+ ]}

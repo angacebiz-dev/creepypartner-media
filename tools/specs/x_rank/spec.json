@@ -1,0 +1,12 @@
+{"id": "HauntedHotelsRanked", "title_top": "RANKED", "speed": 0.92,
+ "cover": {"img": "jer/f01.jpg", "title": "5 haunted hotels you can book tonight, ranked.", "focus_y": 0.5},
+ "comment": "WHICH WOULD YOU BOOK? COMMENT 1 TO 5",
+ "lines": [
+  {"id": "hook", "text": "Five haunted hotels you can actually book tonight, ranked from creepy to creepiest.", "shots": [{"img": "jer/f01.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l5", "text": "Number five. The Menger Hotel, beside the Alamo. Staff say chambermaid Sallie White, shot by her husband in 1876, still carries towels down the halls.", "shots": [{"img": "meng/f00.jpg", "mode": "pan", "tint": "dark"}, {"img": "meng/f19.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l4", "text": "Number four. The Myrtles, in Louisiana. The owners say they replaced the mirror's glass twice, and the handprints came back.", "shots": [{"img": "myr/f17.jpg", "mode": "pan", "tint": "dark"}, {"img": "myr/f09.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l3", "text": "Number three. The Crescent Hotel in Arkansas, once a fake cancer hospital. Housekeepers say a woman named Theodora waits outside room four nineteen.", "shots": [{"img": "cres/f00.jpg", "mode": "pan", "tint": "dark"}, {"img": "cres/f11.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l2", "text": "Number two. The Stanley Hotel in Colorado. One night in room two seventeen gave Stephen King The Shining.", "hit": true, "shots": [{"img": "stan/f02.jpg", "mode": "pan", "tint": "dark"}, {"img": "stan/f14.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l1", "text": "And number one. The Jerome Grand Hotel in Arizona. A hospital on a mountain for twenty-three years, then empty for more than forty.", "hit": true, "shots": [{"img": "jer/f04.jpg", "mode": "in", "tint": "dark"}, {"img": "jer/f06.jpg", "mode": "pan", "tint": "night"}]},
+  {"id": "end", "text": "Which one would you actually book? Give me the number.", "shots": [{"img": "jer/f16.jpg", "mode": "in", "tint": "night"}]}
+ ]}

@@ -1,0 +1,14 @@
+{"id": "Julia", "title_top": "Julia", "series": "REAL SIGNALS", "speed": 0.9, "duck": 0.15,
+ "cover": {"img": "nasa_ice/ice_23.jpg", "title": "Turn your sound up. This is real.", "focus_y": 0.5},
+ "comment": "COMMENT 'ICE' OR 'ALIVE'",
+ "lines": [
+  {"id": "L1", "listen": {"file": "nasa_ice/julia_sound.wav", "ss": 0, "dur": 10.3, "label": "\"JULIA\"  ·  MARCH 1, 1999", "sub": "NOAA HYDROPHONE  ·  SPED UP 16x", "credit": "Audio: NOAA PMEL Acoustics Program / public domain", "bg": "nasa_ice/ice_23.jpg", "pal": "sonar", "fmax": 1000, "soundon": true}},
+  {"id": "h1", "text": "That is a real sound. U.S. government microphones recorded it under the Pacific Ocean in 1999. They named it Julia.", "hit": true, "shots": [{"img": "nasa_ice/julia_spec.jpg", "mode": "in"}]},
+  {"id": "n1", "text": "It was loud enough to reach every hydrophone in an array spread across the eastern equatorial Pacific.", "shots": [{"img": "nasa_ice/ice_18.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "n2", "text": "To a lot of listeners, it sounds like a woman humming in the dark. People online were sure something down there was alive.", "shots": [{"img": "nasa_ice/ice_23.jpg", "mode": "out", "tint": "night"}]},
+  {"id": "n3", "text": "NOAA's answer is colder. The most likely source, they say, is a giant iceberg running aground off Antarctica.", "hit": true, "shots": [{"img": "nasa_ice/ice_2.jpg", "mode": "in", "tint": "dark"}, {"img": "nasa_ice/ice_9.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "n4", "text": "Ice grinding against the seafloor, thousands of miles away, sent that moan across an entire ocean.", "shots": [{"img": "nasa_ice/ice_8.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "n5", "text": "Now that you know, listen one more time.", "shots": [{"img": "nasa_ice/ice_7.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "L2", "listen": {"file": "nasa_ice/julia_sound.wav", "ss": 0, "dur": 10.3, "label": "\"JULIA\"  ·  MARCH 1, 1999", "sub": "NOAA HYDROPHONE  ·  SPED UP 16x", "credit": "Audio: NOAA PMEL Acoustics Program / public domain", "bg": "nasa_ice/ice_9.jpg", "pal": "sonar", "fmax": 1000, "soundon": true}},
+  {"id": "end", "text": "Still sounds alive, doesn't it? Iceberg, or something else?", "shots": [{"img": "nasa_ice/ice_23.jpg", "mode": "in", "tint": "night"}]}
+ ]}

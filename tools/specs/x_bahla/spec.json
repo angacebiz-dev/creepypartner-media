@@ -1,0 +1,112 @@
+{
+ "id": "CityOfJinn",
+ "title_top": "WOULD YOU STAY?",
+ "speed": 0.9,
+ "cover": {
+  "img": "bahla/f18.jpg",
+  "title": "Locals say this town belongs to the jinn after dark.",
+  "focus_y": 0.5
+ },
+ "comment": "AFTER SUNSET: COMMENT 'STAY' OR 'LEAVE'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In Oman, there's a town many people call the City of Jinn. And it comes with an old warning about sunset.",
+   "shots": [
+    {
+     "img": "bahla/f18.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "This is Bahla. Its giant mud-brick fort has been a UNESCO World Heritage Site since 1987.",
+   "shots": [
+    {
+     "img": "bahla/f19.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bahla/f16.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Around the old town runs a wall about thirteen kilometres long. Legend says it was built in a single night.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "bahla/f07.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "bahla/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Not by people. By jinn, the spirits of Arabian folklore. One version even names two sisters, Maitha and Gaitha.",
+   "shots": [
+    {
+     "img": "bahla/f11.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "One man born in Bahla told reporters that as a child, he was warned never to go out after sunset, because of magic.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "bahla/f03.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "bahla/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "The fort was restored and reopened to visitors in 2012. You can walk its towers today, in daylight.",
+   "shots": [
+    {
+     "img": "bahla/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bahla/f17.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "So you made it to Bahla, and the sun is going down. Do you stay, or do you leave?",
+   "shots": [
+    {
+     "img": "bahla/f02.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
