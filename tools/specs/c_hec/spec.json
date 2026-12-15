@@ -1,0 +1,51 @@
+{
+ "name": "hec",
+ "ritual": "Comment 'LEAVE THE GLASS'",
+ "slides": [
+  {
+   "text": "A WORKER BROKE THE ATTIC WINDOW IN THIS HOUSE. THAT NIGHT, SOMETHING SWEPT UP THE GLASS.",
+   "img": "hec/f25.jpg",
+   "cover": true
+  },
+  {
+   "text": "Heceta Head, Oregon. The lighthouse cast its first beam on March 30, 1894, from a cliff 205 feet above the Pacific.",
+   "img": "hec/f07.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Just down the path stands the old lightkeepers' house. In 1975 a workman was cleaning a window in its attic.",
+   "img": "hec/f27.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In the glass he saw a reflection behind him: an elderly woman with grey hair, in a long, old-fashioned gown.",
+   "img": "hec/f26c.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He ran, and refused to go back up. Later, working from outside, he broke an attic window and fixed it without ever stepping in.",
+   "img": "hec/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "That night the caretakers heard scraping overhead. By morning, the broken glass was swept into a neat pile.",
+   "img": "hec/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Students staying in the house once used a Ouija board. They said it spelled three letters: R, U, E. People have called her Rue ever since.",
+   "img": "hec/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Legend says she's a keeper's wife looking for a baby's grave. One account describes a small stone in the bushes. PBS says it was never found.",
+   "img": "hec/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Today the house is a bed and breakfast. Six rooms, a seven-course breakfast, and an attic.",
+   "img": "hec/f12.jpg",
+   "tint": "dark"
+  }
+ ]
+}
