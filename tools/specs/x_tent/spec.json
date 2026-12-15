@@ -1,13 +1,118 @@
-{"id": "TentGirl", "title_top": "SOLVED BY THE INTERNET #1", "speed": 0.9,
- "cover": {"img": "tent/f01.jpg", "title": "For 30 years she was only called Tent Girl.", "focus_y": 0.5},
+{
+ "id": "TentGirl",
+ "title_top": "SOLVED BY THE INTERNET #1",
+ "speed": 0.9,
+ "cover": {
+  "img": "tent/f01.jpg",
+  "title": "For 30 years she was only called Tent Girl.",
+  "focus_y": 0.5
+ },
  "comment": "SAY HER NAME: COMMENT 'BARBARA'",
  "lines": [
-  {"id": "hook", "text": "For thirty years, she had no name. Just two words on a gravestone: Tent Girl.", "shots": [{"img": "tent/f01.jpg", "mode": "in", "tint": "night"}]},
-  {"id": "l1", "text": "May 1968. Near Georgetown, Kentucky, a young woman was found wrapped in an old tent. Nobody knew who she was.", "shots": [{"img": "tent/f00.jpg", "mode": "up", "tint": "night"}, {"img": "tent/f10.jpg", "mode": "pan", "tint": "night"}]},
-  {"id": "l2", "text": "In 1987, a seventeen-year-old named Todd Matthews heard her story. He couldn't let it go.", "shots": [{"img": "tent/f13.jpg", "mode": "in", "tint": "dark"}]},
-  {"id": "l3", "text": "Then came the internet. In January 1998, he found a post from an Arkansas woman searching for her sister Bobbie, missing since late 1967, from Lexington, about ten miles away.", "hit": true, "shots": [{"img": "tent/f07.jpg", "mode": "pan", "tint": "dark"}, {"img": "tent/f09.jpg", "mode": "in", "tint": "grey"}]},
-  {"id": "l4", "text": "Same height. Same reddish-brown hair. Same gap in her front teeth. Investigators exhumed the body, and the DNA matched.", "shots": [{"img": "tent/f08.jpg", "mode": "in", "tint": "night"}, {"img": "tent/f06.jpg", "mode": "pan", "tint": "dark"}]},
-  {"id": "l5", "text": "April 1998. Tent Girl had her name back: Barbara Ann Hackmann Taylor. Who killed her is still unsolved.", "hit": true, "shots": [{"img": "tent/f11.jpg", "mode": "in", "tint": "night"}]},
-  {"id": "l6", "text": "Todd went on to help start the Doe Network, which puts names back on the unidentified.", "shots": [{"img": "tent/f15.jpg", "mode": "pan", "tint": "night"}]},
-  {"id": "end", "text": "She waited thirty years for her name. Say it in the comments.", "shots": [{"img": "tent/f10.jpg", "mode": "in", "tint": "night"}]}
- ]}
+  {
+   "id": "hook",
+   "text": "For thirty years, she had no name. Just two words on a gravestone: Tent Girl.",
+   "shots": [
+    {
+     "img": "tent/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "May 1968. Near Georgetown, Kentucky, a young woman was found wrapped in an old tent. Nobody knew who she was.",
+   "shots": [
+    {
+     "img": "tent/f00.jpg",
+     "mode": "up",
+     "tint": "night"
+    },
+    {
+     "img": "tent/f10.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "In 1987, a seventeen-year-old named Todd Matthews heard her story. He couldn't let it go.",
+   "shots": [
+    {
+     "img": "tent/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Then came the internet. In January 1998, he found a post from an Arkansas woman searching for her sister Bobbie, missing since late 1967, from Lexington, about ten miles away.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "tent/f07.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "tent/f09.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Same height. Same reddish-brown hair. Same gap in her front teeth. Investigators exhumed the body, and the DNA matched.",
+   "shots": [
+    {
+     "img": "tent/f08.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "tent/f06.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "April 1998. Tent Girl had her name back: Barbara Ann Hackmann Taylor. Who killed her is still unsolved.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "tent/f11.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Todd went on to help build the Doe Network, which puts names back on the unidentified.",
+   "shots": [
+    {
+     "img": "tent/f15.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "She waited thirty years for her name. Say it in the comments.",
+   "shots": [
+    {
+     "img": "tent/f10.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
