@@ -1,0 +1,211 @@
+{
+ "id": "UFO52",
+ "title_top": "Washington 1952",
+ "series": "REAL SIGNALS",
+ "speed": 0.97,
+ "duck": 0.2,
+ "cover": {
+  "img": "dcn/f22.jpg",
+  "title": "The Pentagon just posted this 1952 UFO tape",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'WEATHER' OR 'SAUCERS'",
+ "lines": [
+  {
+   "id": "h1",
+   "hit": true,
+   "text": "This tape is real. It's an Air Force general, in 1952, talking about UFOs. The Pentagon put it online in December 2026.",
+   "shots": [
+    {
+     "img": "dcn/f25.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "dcn/f22.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "L1",
+   "listen": {
+    "file": "sam/s1.wav",
+    "ss": 0,
+    "dur": 8.5,
+    "gain": 1.1,
+    "label": "THE PENTAGON  ·  JULY 29, 1952",
+    "sub": "AIR FORCE PRESS CONFERENCE ON UFOs",
+    "credit": "Audio: U.S. Dept. of War / AARO via DVIDS / public domain",
+    "bg": "dcn/f32.jpg",
+    "pal": "sonar",
+    "fmax": 4000,
+    "cues": [
+     [
+      0.1,
+      2.9,
+      "“...REPORTS THAT HAVE COME\\NFROM CREDIBLE OBSERVERS"
+     ],
+     [
+      3.0,
+      8.4,
+      "OF RELATIVELY\\NINCREDIBLE THINGS.”"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "text": "July 19, 1952. Just before midnight, a controller at Washington National Airport sees seven blips on his radar. Nothing should be there.",
+   "shots": [
+    {
+     "img": "dcn/f11.jpg",
+     "mode": "pan",
+     "tint": null
+    },
+    {
+     "img": "dcn/f29.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "hit": true,
+   "text": "They drift over the White House, and the Capitol. An airline pilot reports six bright lights. Two fighter jets race in, and the blips vanish. The jets leave. The blips come back.",
+   "shots": [
+    {
+     "img": "dcn/f00.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ufa/f29.jpg",
+     "mode": "pan",
+     "tint": null
+    },
+    {
+     "img": "ufa/f27.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "text": "One week later, it happens again. Three days after that, the Air Force faces the press. Its theory: warm air, bending the radar beams. So, are they certain?",
+   "shots": [
+    {
+     "img": "dcn/f18.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "dcn/f28.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "listen": {
+    "file": "sam/s2.wav",
+    "ss": 0,
+    "dur": 6.5,
+    "gain": 1.1,
+    "label": "THE PENTAGON  ·  JULY 29, 1952",
+    "sub": "AIR FORCE PRESS CONFERENCE ON UFOs",
+    "credit": "Audio: U.S. Dept. of War / AARO via DVIDS / public domain",
+    "bg": "dcn/f24.jpg",
+    "pal": "sonar",
+    "fmax": 4000,
+    "cues": [
+     [
+      0.1,
+      4.0,
+      "“THE GAMBLE AS TO WHETHER\\NTHAT IS THE CAUSE OR NOT"
+     ],
+     [
+      4.1,
+      6.4,
+      "IS ABOUT A 50-50\\NPROPOSITION.”"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "text": "Then a reporter brings up the airline pilots. Radar sent them toward the blips, and some of them saw lights.",
+   "shots": [
+    {
+     "img": "ufa/f28.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "dcn/f23.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "listen": {
+    "file": "sam/s3.wav",
+    "ss": 0,
+    "dur": 4.7,
+    "gain": 1.1,
+    "label": "THE PENTAGON  ·  JULY 29, 1952",
+    "sub": "AIR FORCE PRESS CONFERENCE ON UFOs",
+    "credit": "Audio: U.S. Dept. of War / AARO via DVIDS / public domain",
+    "bg": "dcn/f27.jpg",
+    "pal": "sonar",
+    "fmax": 4000,
+    "cues": [
+     [
+      0.1,
+      3.3,
+      "“HOW DO YOU EXPLAIN THIS...\\NIS THAT AUTOSUGGESTION?”"
+     ],
+     [
+      3.4,
+      4.7,
+      "“I CAN'T EXPLAIN IT.”"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "hit": true,
+   "text": "The official answer never changed. False radar echoes, plus stars and city lights. Some of the radar men never believed it.",
+   "shots": [
+    {
+     "img": "dcn/f09.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "dcn/f16.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "So what was over Washington? Was it weather? Or flying saucers?",
+   "shots": [
+    {
+     "img": "dcn/f05.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  }
+ ]
+}

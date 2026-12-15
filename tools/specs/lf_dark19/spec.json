@@ -1,0 +1,378 @@
+{
+ "id": "Dark19",
+ "title_top": "4 DARK PLACES\nYOU CAN STILL VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A concert hall built on top of a graveyard. A house where the owner was born, and died, and may not have left. A lighthouse with a woman in the attic. And a theater where the party never stopped. Four real places.",
+   "shots": [
+    {
+     "img": "cmh/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mhm/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "hec/f06.jpg",
+     "mode": "pan",
+     "tint": null
+    },
+    {
+     "img": "bct/f00.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Tombstone, Arizona. December 1881. Two months after the gunfight at the O.K. Corral, Billy and Lottie Hutchinson open the Bird Cage Theatre. One history says the bar stayed open twenty four hours a day.",
+   "shots": [
+    {
+     "img": "bct/f20.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "bct/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bct/f18.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ],
+   "chapter": "NUMBER FOUR|THE BIRD CAGE THEATRE"
+  },
+  {
+   "id": "a2",
+   "text": "There was a stage, a bar, and curtained boxes above the floor, where women entertained the customers. Those boxes are said to be the bird cages. The bullet holes are still in the walls, and the ceiling.",
+   "shots": [
+    {
+     "img": "bct/f15.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "bct/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "bct/f19.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Downstairs, there's a poker room. Local legend says the last game ended abruptly, and the room was sealed for decades. By the mid eighteen nineties the show was over, and for years it was used for storage.",
+   "shots": [
+    {
+     "img": "bct/f10.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "bct/f17.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bct/f08.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "The operators say twenty six ghosts are still here. At night they report shouting, and loud music, with nobody inside. Visitors smell cigar smoke, and whiskey. And a lady in white is said to walk one hallway. You can take the ghost tour, and listen for yourself.",
+   "shots": [
+    {
+     "img": "bct/f13.jpg",
+     "mode": "up",
+     "tint": null
+    },
+    {
+     "img": "bct/f12.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "bct/f03.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "b1",
+   "text": "The Oregon coast. Heceta Head Lighthouse cast its first beam on March 30, 1894, from a cliff two hundred and five feet above the Pacific. Just down the path stands the old lightkeepers' house.",
+   "shots": [
+    {
+     "img": "hec/f07.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "hec/f00.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "hec/f27.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "NUMBER THREE|HECETA HEAD LIGHTHOUSE"
+  },
+  {
+   "id": "b2",
+   "text": "In 1975, a workman was cleaning a window in the attic. In the glass he saw a reflection behind him. An elderly woman, with grey hair, in a long, old fashioned gown. He ran, and he refused to go back up.",
+   "shots": [
+    {
+     "img": "hec/f26c.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "hec/f25.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "hec/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "Later, working from outside, he broke an attic window, and fixed it without ever stepping in. That night the caretakers heard scraping above their heads. By morning, the broken glass was swept into a neat pile.",
+   "shots": [
+    {
+     "img": "hec/f13.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "hec/f16.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "hec/f12.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "b4",
+   "text": "Students with a Ouija board said it spelled out three letters. R, U, E. So people call her Rue. Legend says she's a keeper's wife, looking for a baby's grave. Today the house is a bed and breakfast. You can book a room, right under the attic.",
+   "shots": [
+    {
+     "img": "hec/f18.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "hec/f22.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "hec/f20.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "text": "New York City. Number 29 East Fourth Street. A row house from 1832, squeezed between modern buildings. The Tredwell family lived here for nearly a hundred years. Today it's the Merchant's House Museum, and much of what's inside still belongs to them.",
+   "shots": [
+    {
+     "img": "mhm/f25.jpg",
+     "mode": "up",
+     "tint": "grey"
+    },
+    {
+     "img": "mhm/f18.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "mhm/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "NUMBER TWO|THE MERCHANT'S HOUSE"
+  },
+  {
+   "id": "c2",
+   "text": "Gertrude, the youngest of eight children, was born upstairs in 1840. She never married. She died in the same house in 1933, at ninety three. The museum says at least eight people died within these walls.",
+   "shots": [
+    {
+     "img": "mhm/f27.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "mhm/f22.jpg",
+     "mode": "up",
+     "tint": null
+    },
+    {
+     "img": "mhm/f04.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "The story goes that soon after she died, some neighborhood boys were out on the street when the front door flew open, and a figure chased them away. Since then, decades apart, people have described the same woman, in the same brown dress.",
+   "shots": [
+    {
+     "img": "mhm/f02.jpg",
+     "mode": "up",
+     "tint": null
+    },
+    {
+     "img": "mhm/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "mhm/f03.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "d1",
+   "text": "Cincinnati, Ohio. Music Hall looks like a castle, and it stands on the dead. From 1818, this ground was a public cemetery, a potter's field for the poor, and the unclaimed.",
+   "shots": [
+    {
+     "img": "cmh/f25.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "cmh/f11.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "cmh/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "NUMBER ONE|CINCINNATI MUSIC HALL"
+  },
+  {
+   "id": "d2",
+   "text": "In 1876, workers digging the foundations hit human remains. Eighteen boxes of bones were taken to another cemetery. In 1927, crews found sixty five graves under the south wing. Souvenir hunters stole some of the skulls.",
+   "shots": [
+    {
+     "img": "cmh/f09.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "cmh/f16.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "cmh/f21.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "In 1988, an elevator shaft brought up more than two hundred pounds of bones. In 2016, workers found more, this time right under the orchestra pit. And then, six graves, with wooden coffins.",
+   "shots": [
+    {
+     "img": "cmh/f15.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "cmh/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "cmh/f17.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "d4",
+   "text": "Back in 1875, a night watchman in the hall that stood here before told a newspaper about the spirits. They never touch me, he said, but I always know when they are around. Today there are ghost tours, and they sell out.",
+   "shots": [
+    {
+     "img": "cmh/f10.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "cmh/f19.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "cmh/f22.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Four places. A theater, a lighthouse, a family home, and a concert hall with a graveyard underneath. Which one would you visit after dark? Tell me in the comments.",
+   "shots": [
+    {
+     "img": "bct/f04.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "hec/f05.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "cmh/f03.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
