@@ -1,0 +1,51 @@
+{
+ "name": "bct",
+ "ritual": "Comment 'LAST CALL'",
+ "slides": [
+  {
+   "text": "THEY SAY 26 GHOSTS ARE STILL PARTYING IN THIS THEATER.",
+   "img": "bct/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "Tombstone, Arizona, December 1881. Two months after the gunfight at the O.K. Corral, Billy and Lottie Hutchinson open the Bird Cage Theatre.",
+   "img": "bct/f20.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "One history says the bar stayed open twenty-four hours a day.",
+   "img": "bct/f07.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Curtained boxes hung above the floor, where women entertained the customers. Those boxes are said to be the 'bird cages'.",
+   "img": "bct/f15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The bullet holes are still in the walls and the ceiling.",
+   "img": "bct/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "There's a poker room in the basement. Local lore says the last game ended abruptly, and the room was sealed for decades.",
+   "img": "bct/f10.jpg",
+   "tint": null
+  },
+  {
+   "text": "By the mid-1890s the show was over. The building spent years as storage, until tourists came back in the 1930s.",
+   "img": "bct/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "At night, the operators say, there's shouting and loud music with nobody inside. Visitors report cigar smoke and whiskey.",
+   "img": "bct/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A 'Lady in White' is said to walk one hallway. Ghost Hunters and Ghost Adventures both filmed here, and you can take a ghost tour at night.",
+   "img": "bct/f12.jpg",
+   "tint": "dark"
+  }
+ ]
+}
