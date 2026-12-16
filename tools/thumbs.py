@@ -11,7 +11,8 @@ JOBS=[("lf_dark11","v_win2","win2/f16.jpg","THE HOUSE|OF 13s"),
 ("lf_dark17","v_kwc","kwc/f25.jpg","\"I TOLD YOU|I WAS SICK\""),
 ("lf_dark18","v_joli","joli/f13.jpg","THE ANGEL|OF JOLIET")]
 if len(sys.argv)>=4: JOBS=[(sys.argv[1],sys.argv[4] if len(sys.argv)>4 else "",sys.argv[2],sys.argv[3])]
-# usage: python3 tools/thumbs.py lf_darkNN folder/fNN.jpg "LINE ONE|LINE TWO" [spec_dir_for_credits]
+# usage: python3 tools/thumbs.py lf_darkNN folder/fNN.jpg "LINE ONE|LINE TWO" [spec_dir_for_credits] [RED LABEL TEXT]
+LABEL=sys.argv[5] if len(sys.argv)>5 else "4 DARK PLACES YOU CAN VISIT"
 A=lambda s: ImageFont.truetype(F+"Anton-Regular.ttf",s)
 for lf,v,img,txt in JOBS:
     p=WK+img
@@ -29,8 +30,8 @@ for lf,v,img,txt in JOBS:
     for x in range(W): gd.line([(x,0),(x,H)],fill=int(220*max(0,1-x/(W*0.75))))
     im=Image.composite(Image.new("RGB",(W,H),(0,0,0)),im,grad)
     d=ImageDraw.Draw(im)
-    d.rectangle((50,48,50+d.textlength("4 DARK PLACES YOU CAN VISIT",font=A(40))+24,48+58),fill=(190,20,20))
-    d.text((62,52),"4 DARK PLACES YOU CAN VISIT",font=A(40),fill=(255,255,255))
+    d.rectangle((50,48,50+d.textlength(LABEL,font=A(40))+24,48+58),fill=(190,20,20))
+    d.text((62,52),LABEL,font=A(40),fill=(255,255,255))
     l1,l2=txt.split('|'); size=150
     while max(d.textlength(l1,font=A(size)),d.textlength(l2,font=A(size)))>760: size-=6
     for i,(l,col) in enumerate([(l1,(255,255,255)),(l2,(255,214,0))]):

@@ -1,0 +1,14 @@
+{"id":"ItalianHall","title_top":"CHRISTMAS EVE, 1913","speed":0.88,
+"cover":{"img":"cal/f02.jpg","title":"Who yelled 'Fire!' on Christmas Eve?","focus_y":0.45},
+"comment":"COMMENT 'FOR THE 73'",
+"lines":[
+{"id":"hook","text":"On Christmas Eve, 1913, somebody shouted one word in this building. Seventy three people died.","shots":[{"img":"cal/f02.jpg","mode":"in","tint":"grey"}]},
+{"id":"l1","text":"Calumet, Michigan. Copper country. The miners had been on strike since July, and the strike fund was running low.","shots":[{"img":"cal2/f05.jpg","mode":"in","tint":"grey"},{"img":"cal2/f01.jpg","mode":"out","tint":"grey"}]},
+{"id":"l2","text":"So the women's auxiliary threw a Christmas party for the strikers' children. Hundreds of people climbed the stairs to the second floor of the Italian Hall.","shots":[{"img":"cal/f22.jpg","mode":"in","tint":"grey"},{"img":"cal/f02.jpg","mode":"up","tint":"night"}]},
+{"id":"l3","text":"The children were lining up for their presents, when someone yelled: Fire!","hit":true,"shots":[{"img":"cal/f02.jpg","mode":"face","focus":0.45,"tint":"night"}]},
+{"id":"l4","text":"Everyone ran for the stairs. People fell, and more people fell on top of them. Most of the dead were children.","shots":[{"img":"cal/f05.jpg","mode":"in","tint":"grey"}]},
+{"id":"l5","text":"There was no fire. There never was.","hit":true,"pause":0.6,"shots":[{"img":"cal/f10.jpg","mode":"in","tint":"night"}]},
+{"id":"l6","text":"There was an inquest, and a hearing in Congress. Nobody ever found out who yelled.","shots":[{"img":"cal/f00.jpg","mode":"pan","tint":"grey"}]},
+{"id":"l7","text":"The hall was torn down in 1984. Its stone doorway was saved, and every Christmas Eve, people gather there to remember.","shots":[{"img":"cal/f15.jpg","mode":"in","tint":"night"},{"img":"cal/f20.jpg","mode":"out","tint":"dark"}]},
+{"id":"end","text":"More than a century later, one question is left. Who yelled fire? Comment, for the seventy three.","shots":[{"img":"cal/f03.jpg","mode":"in","tint":"grey"}]}
+]}

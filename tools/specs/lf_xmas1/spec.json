@@ -1,0 +1,394 @@
+{
+ "id": "Xmas1",
+ "title_top": "4 CHRISTMAS MYSTERIES",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Four true stories, and all of them happened at Christmas. A light in the trees, beside an Air Force base. Three lighthouse keepers, gone. Five children who vanished from a burning house. And one word, that killed seventy three people.",
+   "shots": [
+    {
+     "img": "ren/f03.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "geo/g06.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "fay/f08.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "cal/f02.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Suffolk, England. The small hours, right after Christmas Day, 1980. Two bases used by the U.S. Air Force sat on either side of this forest. Security patrolmen see lights outside the back gate, and three of them go in on foot.",
+   "shots": [
+    {
+     "img": "wdb/f02.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ren/f20.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ren/f02.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ],
+   "chapter": "NUMBER FOUR|RENDLESHAM FOREST, 1980"
+  },
+  {
+   "id": "a2",
+   "text": "The deputy base commander later put it in a memo. A triangular object, two to three meters across, with a red light on top, and blue lights underneath. It was hovering, he wrote, or on legs. Then it moved off through the trees, and disappeared.",
+   "shots": [
+    {
+     "img": "ren/f00.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ren/f09.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "wdb/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "a3",
+   "text": "Three marks were found in the ground. A couple of nights later, that same officer, Lieutenant Colonel Charles Halt, went into the forest himself, with a tape recorder running. He saw lights too.",
+   "shots": [
+    {
+     "img": "ren/f11.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "ren/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "wdb/f06.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Skeptics have an answer. A brilliant fireball was seen in the sky over southern England, and the beam of the Orfordness lighthouse was flashing through the trees. The Ministry of Defence said it was never a threat. The forest got its own U F O trail. So you can walk it, and decide.",
+   "shots": [
+    {
+     "img": "orf/f11.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ren/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ren/f14.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "wdb/f15.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "text": "The Flannan Isles, far off the west coast of Scotland. December 26, 1900. The supply ship Hesperus reaches the lighthouse. She sounds her horn. She fires a rocket. Nobody answers.",
+   "shots": [
+    {
+     "img": "fln/f01.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "fln/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "geo/g07.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ],
+   "chapter": "NUMBER THREE|THE FLANNAN ISLES, 1900"
+  },
+  {
+   "id": "b2",
+   "text": "A keeper named Joseph Moore goes ashore, and finds the station deserted. The lamp is trimmed, and ready to light. The kitchen is tidy. James Ducat, Thomas Marshall, and Donald McArthur are gone.",
+   "shots": [
+    {
+     "img": "geo/g04.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "geo/g01.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "geo/g03.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "b3",
+   "text": "You may have heard about an untouched meal, and a fallen chair. Both are in a famous poem. The archive that holds the official report says everything was in order. Except at the landing. High above the sea, railings were twisted, and a stone weighing about a ton had been moved.",
+   "shots": [
+    {
+     "img": "geo/g05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "geo/g02.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "geo/g00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Their last notes were from the morning of December 15. That same night, a passing steamer saw no light. The official answer is that a huge wave took all three men. Their bodies were never found.",
+   "shots": [
+    {
+     "img": "fln/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "geo/g06.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "fln/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "text": "Fayette County, West Virginia. Christmas Eve, 1945. George and Jennie Sodder are asleep, with nine of their ten children at home. Around one in the morning, the house is on fire.",
+   "shots": [
+    {
+     "img": "fay/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "thu/f02.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "thu/f09.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ],
+   "chapter": "NUMBER TWO|THE SODDER CHILDREN, 1945"
+  },
+  {
+   "id": "c2",
+   "text": "George, Jennie, and four of the children get out. Five do not. Maurice, Martha, Louis, Jennie, and Betty. George runs for his ladder. It's missing. He tries both of his trucks. They ran fine the day before. Now, neither one will start.",
+   "shots": [
+    {
+     "img": "thu/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "thu/f12.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "thu/f06.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "c3",
+   "text": "The fire department arrives about seven hours later. The state police blame bad wiring, and death certificates are issued for all five. But the family never sees any bodies, and they never believe it.",
+   "shots": [
+    {
+     "img": "fay/f19.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "thu/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "fay/f11.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "They put up a billboard, with five faces, and a reward. It stood for decades. More than twenty years after the fire, a photo came in the mail. A young man, and a note with the name Louis Sodder. Nobody ever proved who he was. Fire experts believe the children died that night. The family never stopped asking.",
+   "shots": [
+    {
+     "img": "thu/f05c.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "thu/f09.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "fay/f08.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "text": "Calumet, Michigan. Christmas Eve, 1913. The copper miners have been on strike since July. The women's auxiliary throws a party for the strikers' children, upstairs in the Italian Hall. Hundreds of people come.",
+   "shots": [
+    {
+     "img": "cal2/f05.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "cal2/f01.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "cal/f22.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ],
+   "chapter": "NUMBER ONE|THE ITALIAN HALL, 1913"
+  },
+  {
+   "id": "d2",
+   "text": "The children are lining up for presents, when someone yells: Fire! Everyone runs for the stairs. People fall, and more people fall on top of them. Seventy three people die. Most of them are children.",
+   "shots": [
+    {
+     "img": "cal/f02.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "cal/f02.jpg",
+     "mode": "face",
+     "tint": "night"
+    },
+    {
+     "img": "cal/f05.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "d3",
+   "text": "There was no fire. There was an inquest, and a hearing in Congress. Nobody ever learned who yelled it, or why.",
+   "shots": [
+    {
+     "img": "cal/f00.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "cal/f03.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "text": "The hall was torn down in 1984. Its stone doorway was saved. And every Christmas Eve, people gather there, and remember the seventy three.",
+   "shots": [
+    {
+     "img": "cal/f15.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "cal/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Four Christmases. A light in a forest, an empty lighthouse, five missing children, and one word that nobody ever admitted to. Which one do you think could still be solved? Tell me in the comments. And tonight, hold your people close.",
+   "shots": [
+    {
+     "img": "ren/f08.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "fln/f02.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "cal/f05.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  }
+ ]
+}
