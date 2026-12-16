@@ -1,0 +1,50 @@
+{
+ "name": "hco",
+ "ritual": "Comment 'BUTTER KNIFE'",
+ "slides": [
+  {
+   "text": "A FIRE IN THIS HOTEL GOT JOHN DILLINGER CAUGHT.",
+   "img": "hco/f21.jpg",
+   "cover": true
+  },
+  {
+   "text": "Hotel Congress, downtown Tucson, Arizona. It's more than a hundred years old.",
+   "img": "hco/f09.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "January 1934. A fire starts near the basement furnace and reaches the third floor. About 100 guests get out. Nobody is hurt.",
+   "img": "hco/f20.jpg"
+  },
+  {
+   "text": "Two guests tip the firemen $12 for saving their luggage. Both men are using fake names.",
+   "img": "hco/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Then the firemen see those same faces in a detective magazine. They're part of John Dillinger's gang.",
+   "img": "hco/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Within days, Tucson police had Dillinger and three of his men. He'd been calling himself Frank Sullivan.",
+   "img": "hco/f04.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "But one guest really never left. A manager said he got off the train in 1950 and lived in the hotel until he died in 2001.",
+   "img": "hco/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He used the hotel's butter knives as screwdrivers. Years after his death, she said: 'We still find butter knives all over the hotel.'",
+   "img": "hco/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Guests also tell of a man in the lobby and a woman on the stairs. The hotel even lists its own 'Haunted Rooms'.",
+   "img": "hco/f17.jpg",
+   "tint": "dark"
+  }
+ ]
+}

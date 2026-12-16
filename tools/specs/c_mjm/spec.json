@@ -1,0 +1,49 @@
+{
+ "name": "mjm",
+ "ritual": "Comment 'SORRY, ELIZA'",
+ "slides": [
+  {
+   "text": "SCHOOLKIDS SAID A DEAD WOMAN TOLD THEM TO SHUT UP.",
+   "img": "mjm/f08.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Morris-Jumel Mansion, New York City. Built in 1765, it's the oldest house in Manhattan.",
+   "img": "mjm/f00.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "During the Revolutionary War, George Washington made it his headquarters.",
+   "img": "mjm/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1810 Stephen Jumel bought it. The story goes that his wife Eliza got $2,000 off the price by saying it was haunted.",
+   "img": "mjm/f02.jpg"
+  },
+  {
+   "text": "Eliza was born poor and became one of the richest women in New York. In 1832 her husband died in a strange accident. Accounts don't agree on how.",
+   "img": "mjm/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The next year, inside this house, she married Aaron Burr, the man who killed Alexander Hamilton. She died in 1865.",
+   "img": "mjm/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Then came 1964. Schoolchildren outside the house said a woman stepped onto the balcony and told them to shut up.",
+   "img": "mjm/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The house was searched. Nobody was there. Some accounts say the kids later picked her out of a painting: Eliza Jumel, dead for 99 years.",
+   "img": "mjm/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "It's a museum, closed for tours right now while the outside is restored. The grounds are still open. Keep your voice down on the lawn.",
+   "img": "mjm/f07.jpg"
+  }
+ ]
+}
