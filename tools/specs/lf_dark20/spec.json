@@ -1,0 +1,397 @@
+{
+ "id": "Dark20",
+ "title_top": "4 DARK PLACES\nYOU CAN STILL VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A hotel where the front desk keeps a photo of a ghost cat. A little girl made of marble, who still gets Christmas presents. A lighthouse that watched a giant airship fall into the sea. And a ghost who hated the wallpaper. Four real places.",
+   "shots": [
+    {
+     "img": "jtown/f01.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "grc/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ptsur/f07c.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "hcol/f19c.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Glenwood Springs, Colorado. Walter Devereux made his fortune in silver, and in 1893 he opened the Hotel Colorado. In World War Two, the Navy turned it into a hospital. The hotel counts more than six thousand five hundred patients. It says the basement even served as the morgue.",
+   "shots": [
+    {
+     "img": "hcol/f21c.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "hcol/f18.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "hcol/f17.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "hcol/f02.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ],
+   "chapter": "NUMBER FOUR|HOTEL COLORADO"
+  },
+  {
+   "id": "a2",
+   "text": "Smoking isn't allowed inside. But people keep smelling cigar smoke in the lobby. Some say it's Walter Devereux himself. Others think it's an old manager, who died in 1927.",
+   "shots": [
+    {
+     "img": "hcol/f01.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "hcol/f03.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "hcol/f23c.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Then there's the wallpaper. The story goes that in 1982, workers hung new paper in one of the rooms. By morning it was off the wall, rolled neatly on the floor. They tried again. The same thing happened. So they left samples on the bed overnight. All but one ended up on the floor. They used the one that was left. It stayed up.",
+   "shots": [
+    {
+     "img": "hcol/f24.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "hcol/f10c.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "hcol/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "hcol/f07.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "a4",
+   "text": "Guests also report an elevator that moves from floor to floor with nobody inside, mostly between two and four in the morning. At Christmas, they fill this place with lights. And you can still book a room.",
+   "shots": [
+    {
+     "img": "hcol/f24.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "hcol/f09.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "hcol/f19c.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "text": "Big Sur, California. Point Sur Lighthouse clings to a volcanic rock, three hundred and sixty one feet high. It was first lit on August 1, 1889. In the early years, a doctor was four hours away, on horseback.",
+   "shots": [
+    {
+     "img": "ptsur/f26.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ptsur/f24.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "ptsur/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ptsur/f04.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ],
+   "chapter": "NUMBER THREE|POINT SUR LIGHTHOUSE"
+  },
+  {
+   "id": "b2",
+   "text": "February 12, 1935. The U.S.S. Macon, a giant airship, seven hundred and eighty five feet long, flies into a squall just off the point. The lighthouse keeper watches it happen. The front part rose up, he testified, then crumbled up swiftly. The Macon went into the sea. Two men died.",
+   "shots": [
+    {
+     "img": "psl/f04.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "psl/f07.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "psl/f12.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "psl/f19c.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "b3",
+   "text": "Today, volunteers look after the station, and some of them say they're not alone. One of them always knocks before she enters the kitchen, and says hello, to a ghost named Ruth. Another volunteer says she used to be a skeptic. Then she saw a woman on the stairs of the head keeper's house. And then, she was gone.",
+   "shots": [
+    {
+     "img": "ptsur/f21.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ptsur/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ptsur/f22.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ptsur/f25c.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Other volunteers don't believe a word of it. But you can judge for yourself. The only way in is a guided walking tour, about three hours long.",
+   "shots": [
+    {
+     "img": "ptsur/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ptsur/f15.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "text": "Savannah, Georgia. Bonaventure was a plantation, and then, in 1846, a cemetery. Behind one iron gate sits a little girl named Gracie Watson.",
+   "shots": [
+    {
+     "img": "bon/f16.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bon/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "grc/f00.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ],
+   "chapter": "NUMBER TWO|BONAVENTURE CEMETERY"
+  },
+  {
+   "id": "c2",
+   "text": "Her father managed the Pulaski, one of the grandest hotels in the city. In April, 1889, she came down with pneumonia. She was six years old. A sculptor named John Walz carved her in marble, working from a photograph.",
+   "shots": [
+    {
+     "img": "bon/f06.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "bon/f11.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "grc/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "People began to leave her gifts. Mostly at Christmas, and often, from other children. The legend says that if you take one away, the statue will cry tears of blood. And some say they've seen a little girl in a white dress, playing in the square, near where the hotel used to be.",
+   "shots": [
+    {
+     "img": "grc/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "bon/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bon/f21.jpg",
+     "mode": "up",
+     "tint": "night"
+    },
+    {
+     "img": "bon/f07.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "d1",
+   "text": "Jerome, Arizona. High above this copper mining town stands a building that opened in 1927, as a hospital. It closed in 1950, and sat empty for more than forty years. Today, it's the Jerome Grand Hotel. Its general manager has called it, the most haunted building in the state.",
+   "shots": [
+    {
+     "img": "jer2/f08.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "jer/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "jer2/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "jer/f05.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ],
+   "chapter": "NUMBER ONE|JEROME GRAND HOTEL"
+  },
+  {
+   "id": "d2",
+   "text": "At night, guests on the upper floors report a squeaking sound, like the wheels of an old hospital gurney. Nobody finds a gurney. The front desk gets calls from rooms that are empty. Low voices, far away. And in the gift shop, which used to be the emergency room, things are said to fly off the wall.",
+   "shots": [
+    {
+     "img": "jtown/f02.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "jer/f06c.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "jer/f02d.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "jer/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "d3",
+   "text": "And then, there's the cat. Guests say they can hear it purring. Something rubs against their legs. Something scratches at the door. In 2008, somebody took a picture that's said to show it. The hotel keeps that photo at the front desk.",
+   "shots": [
+    {
+     "img": "jtown/f01.jpg",
+     "mode": "pan",
+     "tint": null
+    },
+    {
+     "img": "jgh/f13.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "jer2/f12.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "A cat, a lighthouse, a little girl, and a ghost with good taste. Which one would you visit first? Tell me in the comments.",
+   "shots": [
+    {
+     "img": "jtown/f01.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ptsur/f25c.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "grc/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "hcol/f19c.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  }
+ ]
+}

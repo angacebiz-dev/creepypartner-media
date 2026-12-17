@@ -1,0 +1,13 @@
+{"id":"Rendlesham","title_top":"THE FOREST, DECEMBER 1980","speed":0.88,
+"cover":{"img":"ren/f03.jpg","title":"The Air Force memo about this forest","focus_y":0.4},
+"comment":"COMMENT 'UFO' OR 'LIGHTHOUSE'",
+"lines":[
+{"id":"hook","text":"An American Air Force officer put this in an official memo. There was something glowing in these woods.","shots":[{"img":"ren/f03.jpg","mode":"in","tint":"night"}]},
+{"id":"l1","text":"Rendlesham Forest, England. Right after Christmas, 1980. Around three in the morning, patrolmen from an American air base see strange lights in the trees.","shots":[{"img":"ren/f20.jpg","mode":"in","tint":"night"},{"img":"ren/f00.jpg","mode":"in","tint":"night"}]},
+{"id":"l2","text":"The memo says they found a glowing object. It looked metallic, and triangular. Two to three meters wide. A red light on top, blue lights underneath. It was hovering, or on legs.","hit":true,"shots":[{"img":"ren/f02.jpg","mode":"in","tint":"night"},{"img":"ren/f12.jpg","mode":"in","tint":"dark"}]},
+{"id":"l3","text":"It lit up the entire forest. And on a nearby farm, the animals went into a frenzy.","shots":[{"img":"ren/f16.jpg","mode":"pan","tint":"night"}]},
+{"id":"l4","text":"The next day, they found three marks, pressed into the ground.","pause":0.5,"shots":[{"img":"ren/f09.jpg","mode":"in","tint":"dark"}]},
+{"id":"l5","text":"Now the other side. A brilliant fireball crossed the sky that same night. A lighthouse was flashing through the trees. And police and foresters said the marks were rabbit diggings.","shots":[{"img":"orf/f10.jpg","mode":"in","tint":"night"},{"img":"ren/f11.jpg","mode":"pan","tint":"dark"}]},
+{"id":"l6","text":"The memo is real. You can read it. And the forest even got its own U F O trail.","shots":[{"img":"ren/f14.jpg","mode":"in","tint":null},{"img":"ren/f22.jpg","mode":"in","tint":"dark"}]},
+{"id":"end","text":"So what was in those trees? Comment U F O, or lighthouse.","shots":[{"img":"ren/f01.jpg","mode":"in","tint":"night"}]}
+]}
