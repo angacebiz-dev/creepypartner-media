@@ -1,0 +1,26 @@
+{
+ "f00.jpg": {
+  "artist": "daveynin",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/44124370018@N01/51168090397",
+  "pid": "51168090397",
+  "title": "Gracie Watson"
+ },
+ "f01.jpg": {
+  "artist": "Quinn Daedal",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53326337@N00/3389141799",
+  "pid": "3389141799",
+  "title": "Gracie"
+ },
+ "f02.jpg": {
+  "artist": "Garden State Hiker",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/42693172@N05/20239418033",
+  "pid": "20239418033",
+  "title": "Little Glowing Gracie.jpg"
+ }
+}

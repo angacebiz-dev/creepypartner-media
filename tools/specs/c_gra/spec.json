@@ -1,0 +1,51 @@
+{
+ "name": "gra",
+ "ritual": "Comment 'MERRY CHRISTMAS, GRACIE'",
+ "slides": [
+  {
+   "text": "SHE DIED IN 1889. CHILDREN STILL BRING HER CHRISTMAS PRESENTS.",
+   "img": "grc/f01.jpg",
+   "cover": true
+  },
+  {
+   "text": "Bonaventure Cemetery, Savannah, Georgia. Once it was a plantation. In 1846 it became a cemetery.",
+   "img": "bon/f16.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Gracie Watson's father managed the Pulaski, one of the grandest hotels in Savannah.",
+   "img": "bon/f06.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "In April 1889, pneumonia took her. She was six years old.",
+   "img": "bon/f11.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Sculptor John Walz carved her in marble from a photograph. One writer calls it accurate 'all the way down to the shape of her mouth.'",
+   "img": "grc/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "People started leaving her toys and gifts. Most of all around Christmas.",
+   "img": "bon/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The legend: take one of her gifts away, and the statue will cry tears of blood.",
+   "img": "bon/f17.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Others say they've seen a little girl in a white dress, playing in Johnson Square, or skipping through these graves until she vanishes.",
+   "img": "bon/f07.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "A fence protects her now. But you can still visit, and look through the gate.",
+   "img": "grc/f00.jpg",
+   "tint": "dark"
+  }
+ ]
+}

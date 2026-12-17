@@ -1,0 +1,49 @@
+{
+ "name": "jgh3",
+ "ritual": "Comment 'HERE, KITTY'",
+ "slides": [
+  {
+   "text": "THIS HOTEL KEEPS A PHOTO OF ITS GHOST CAT AT THE FRONT DESK.",
+   "img": "jer/f05.jpg",
+   "cover": true
+  },
+  {
+   "text": "Jerome, Arizona. From 1927 to 1950, this was the hospital for a copper-mining town.",
+   "img": "jer2/f08.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Today it's the Jerome Grand Hotel. Its general manager has called it 'the most haunted building in the state.'",
+   "img": "jer2/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Guests say they hear purring. Something rubs against their legs. Something scratches at the door.",
+   "img": "jtown/f02.jpg"
+  },
+  {
+   "text": "A photo from 2008 is said to show the cat. The hotel keeps it at the front desk.",
+   "img": "jer/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "On the upper floors, people report squeaky wheels at night, like an old hospital gurney. Nobody has found a gurney.",
+   "img": "jer/f06c.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The front desk is said to get phone calls from empty rooms. Low voices, far away.",
+   "img": "jer/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In the gift shop, things are said to fly off the wall hooks. That room used to be the emergency room.",
+   "img": "jer/f02d.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "You can still book a room here. And if something rubs against your leg in the dark... be polite.",
+   "img": "jtown/f01.jpg"
+  }
+ ]
+}

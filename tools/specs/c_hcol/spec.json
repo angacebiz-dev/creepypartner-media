@@ -1,0 +1,49 @@
+{
+ "name": "hcol",
+ "ritual": "Comment 'NOT THAT WALLPAPER'",
+ "slides": [
+  {
+   "text": "THE GHOST IN THIS HOTEL HATED THE NEW WALLPAPER.",
+   "img": "hcol/f19c.jpg",
+   "cover": true
+  },
+  {
+   "text": "Hotel Colorado, Glenwood Springs, Colorado. Silver baron Walter Devereux opened it in 1893.",
+   "img": "hcol/f21c.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "In World War II the U.S. Navy turned it into a hospital. The hotel counts more than 6,500 patients from 1943 to 1946.",
+   "img": "hcol/f17.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "The hotel's own blog says the basement 'even served as the morgue.'",
+   "img": "hcol/f02.jpg"
+  },
+  {
+   "text": "Smoking isn't allowed. But people keep smelling cigar smoke in the lobby. They call him Walter.",
+   "img": "hcol/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The story goes that in 1982, workers hung new wallpaper in one room. By morning it was rolled up neatly on the floor. They tried again. Same thing.",
+   "img": "hcol/f24.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "So they left wallpaper samples on the bed overnight. In the morning, all but one were on the floor.",
+   "img": "hcol/f03.jpg"
+  },
+  {
+   "text": "They hung the one that was still on the bed. It stayed up.",
+   "img": "hcol/f00.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Guests also report the elevator moving between floors with nobody inside, mostly from 2 to 4 a.m. And yes, you can book a room.",
+   "img": "hcol/f09.jpg",
+   "tint": "dark"
+  }
+ ]
+}
