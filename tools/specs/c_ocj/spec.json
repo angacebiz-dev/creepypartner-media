@@ -1,0 +1,51 @@
+{
+"name": "ocj",
+"ritual": "Comment 'LEGEND' or 'KILLER'",
+"slides": [
+{
+"text": "THEY CALL HER AMERICA'S FIRST FEMALE SERIAL KILLER. THE RECORD SAYS SOMETHING ELSE.",
+"img": "ocj/f02.jpg",
+"cover": true
+},
+{
+"text": "The Old Jail, Charleston, South Carolina. Built in 1802, it held prisoners until 1939.",
+"img": "ocj/f00.jpg",
+"tint": "dark"
+},
+{
+"text": "Some of the last high-seas pirates of the 1800s were locked up here.",
+"img": "ocj/f13.jpg",
+"tint": "dark"
+},
+{
+"text": "Its most famous prisoner: Lavinia Fisher. Legend says she and her husband John served guests poisoned tea at their inn, then dropped them through a collapsing bed.",
+"img": "ocj/f16.jpg",
+"tint": "dark"
+},
+{
+"text": "Here is what the record says: the Fishers were convicted of highway robbery. Not murder.",
+"img": "ocj/f12.jpg",
+"tint": "dark"
+},
+{
+"text": "Highway robbery was a capital crime back then. Both were hanged in February 1820.",
+"img": "ocj/f19.jpg",
+"tint": "dark"
+},
+{
+"text": "Some historians now question whether Lavinia Fisher ever killed anyone at all.",
+"img": "ocj/f17.jpg",
+"tint": "dark"
+},
+{
+"text": "Visitors say they hear strange noises, see figures move, and feel something touch them. Some claim a woman in a wedding dress.",
+"img": "ocj/f23.jpg",
+"tint": "dark"
+},
+{
+"text": "Ghost tours have been taking people inside since 2003. Today the building is also an event venue.",
+"img": "ocj/f22.jpg",
+"tint": "dark"
+}
+]
+}
