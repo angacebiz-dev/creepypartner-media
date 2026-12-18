@@ -1,0 +1,34 @@
+{
+ "f00.jpg": {
+  "artist": "Dr Mary Gillham Archive Project",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/139791896@N06/31490607252",
+  "pid": "31490607252",
+  "title": "Flannan Island and lighthouse"
+ },
+ "f01.jpg": {
+  "artist": "Dr Mary Gillham Archive Project",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/139791896@N06/30827143113",
+  "pid": "30827143113",
+  "title": "Flannan Island"
+ },
+ "f02.jpg": {
+  "artist": "Dr Mary Gillham Archive Project",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/139791896@N06/31264993090",
+  "pid": "31264993090",
+  "title": "Flannan Island lighthouse"
+ },
+ "f12.jpg": {
+  "artist": "far closer",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/81624096@N00/6049697194",
+  "pid": "6049697194",
+  "title": "Flannan Isles in the distance"
+ }
+}
