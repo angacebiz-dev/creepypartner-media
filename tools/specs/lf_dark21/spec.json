@@ -1,0 +1,394 @@
+{
+"id": "Dark21",
+"title_top": "4 DARK TRUE STORIES",
+"speed": 0.86,
+"comment": "WHICH ONE?",
+"lines": [
+{
+"id": "hook",
+"text": "A jail that held a woman they call a serial killer. A prison camp where a spring burst out of the ground. A cemetery that was locked for seven years. And a man who touched a U F O. Four true stories.",
+"shots": [
+{
+"img": "ocj/f02.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "and2/f05.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "laf2/f04.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "fal/f10.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "a1",
+"chapter": "NUMBER FOUR|THE OLD CHARLESTON JAIL",
+"text": "Charleston, South Carolina. The Old Jail went up in 1802, and it held prisoners until 1939. Some of the last high seas pirates of the eighteen hundreds were locked up inside these walls.",
+"shots": [
+{
+"img": "ocj/f00.jpg",
+"mode": "in",
+"tint": null
+},
+{
+"img": "ocj/f01.jpg",
+"mode": "pan",
+"tint": "grey"
+},
+{
+"img": "ocj/f24.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "a2",
+"text": "Its most famous prisoner is Lavinia Fisher. The legend says she and her husband John kept an inn outside the city, served travelers poisoned tea, and dropped them through a collapsing bed. Tour guides call her America's first female serial killer.",
+"shots": [
+{
+"img": "ocj/f03.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "ocj/f12.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "ocj/f16.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "a3",
+"hit": true,
+"text": "But the record tells a different story. The Fishers were convicted of highway robbery, not murder. Back then, that was enough to hang for. Both were executed in February 1820. And some historians now doubt she ever killed anyone at all.",
+"shots": [
+{
+"img": "ocj/f19.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "ocj/f17.jpg",
+"mode": "up",
+"tint": "dark"
+},
+{
+"img": "ocj/f08.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "a4",
+"text": "Visitors still report strange noises, figures that move, and a touch when nobody is there. Ghost tours have been taking people inside since 2003.",
+"shots": [
+{
+"img": "ocj/f23.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "ocj/f06.jpg",
+"mode": "pan",
+"tint": "night"
+}
+]
+},
+{
+"id": "b1",
+"chapter": "NUMBER THREE|ANDERSONVILLE",
+"text": "Andersonville, Georgia. In February 1864, the Confederacy opened a prison camp here, officially called Camp Sumter. It was built for ten thousand Union prisoners.",
+"shots": [
+{
+"img": "and2/f02.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "and2/f16.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "and2/f24.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "b2",
+"text": "By that summer, more than thirty thousand men were packed inside the prison walls. A line called the deadline ran about nineteen feet inside the wall. Cross it, and the guards could shoot.",
+"shots": [
+{
+"img": "and2/f15.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "and2/f22.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "b3",
+"text": "In fourteen months, about forty five thousand men were held here. Nearly thirteen thousand of them died, of disease, hunger, filth and exposure.",
+"shots": [
+{
+"img": "and2/f04.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "and2/f11.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "and2/f21.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "b4",
+"hit": true,
+"text": "Then, in August 1864, during a heavy summer rainstorm, a spring burst out of the ground near the western wall. Fresh water, in a camp where men were dying by the thousands. Many prisoners believed it was a miracle. They called it Providence Spring.",
+"shots": [
+{
+"img": "and2/f24.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "and2/f22.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "and2/f13.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "b5",
+"text": "The camp's commander, Captain Henry Wirz, was tried by a military tribunal and hanged in November 1865. Today, Andersonville is a National Historic Site, with a national cemetery full of white headstones.",
+"shots": [
+{
+"img": "and2/f09.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "and2/f06.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "and2/f01.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c1",
+"chapter": "NUMBER TWO|LAFAYETTE CEMETERY NO. 1",
+"text": "New Orleans, the Garden District. Lafayette Cemetery Number One was founded in 1833. About seven thousand people rest here, above the ground, in family tombs and wall vaults.",
+"shots": [
+{
+"img": "laf2/f22.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "laf2/f02.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "laf2/f13.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c2",
+"text": "In 2019, the city locked the gates. Vandalism, repairs that couldn't wait, and crowds from huge tour groups. For seven years, only families of the dead could get in.",
+"shots": [
+{
+"img": "laf2/f03.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "laf2/f21.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "laf2/f14.jpg",
+"mode": "up",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c3",
+"hit": true,
+"text": "Behind the walls, the walkways were rebuilt, and an old society tomb from 1866, with twenty vaults, was restored. It will be used again, for burials of people in need.",
+"shots": [
+{
+"img": "laf2/f23.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "laf2/f14.jpg",
+"mode": "up",
+"tint": "dark"
+},
+{
+"img": "laf2/f03.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "c4",
+"text": "On October first, 2026, the gates finally opened again. Small guided tours only: six a day, sixteen people or fewer.",
+"shots": [
+{
+"img": "laf2/f08.jpg",
+"mode": "in",
+"tint": "grey"
+},
+{
+"img": "laf2/f04.jpg",
+"mode": "in",
+"tint": null
+},
+{
+"img": "laf2/f19.jpg",
+"mode": "pan",
+"tint": "dark"
+}
+]
+},
+{
+"id": "d1",
+"chapter": "NUMBER ONE|THE FALCON LAKE UFO",
+"text": "May twentieth, 1967. Falcon Lake, Manitoba. A mechanic and amateur geologist named Stefan Michalak is out prospecting in the woods.",
+"shots": [
+{
+"img": "fal/f01.jpg",
+"mode": "pan",
+"tint": "night"
+},
+{
+"img": "fal/f03.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "d2",
+"hit": true,
+"text": "He said two objects came down from the sky. One landed on a flat rock, about a hundred and sixty feet away. He said it glowed like hot stainless steel. He touched it, and it burned through his glove. Then a blast of hot gas set his shirt on fire.",
+"shots": [
+{
+"img": "fal/f05.jpg",
+"mode": "pan",
+"tint": "night"
+},
+{
+"img": "fal/f04.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "fal/f09.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "fal/f07.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "d3",
+"text": "He was treated for burns in Winnipeg. The Mounties and the Canadian air force investigated, and the Mounties called some of what they found unexplainable. Skeptics say hoax, or a secret aircraft. The files are kept by Library and Archives Canada.",
+"shots": [
+{
+"img": "fal/f06.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "fal/f21.jpg",
+"mode": "pan",
+"tint": "night"
+},
+{
+"img": "fal/f12.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "end",
+"text": "A legend in a jail, a spring in a prison camp, a cemetery that opened its gates, and a burn nobody could explain. Which one would you look into first? Tell me in the comments.",
+"shots": [
+{
+"img": "ocj/f21.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "and2/f05.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "laf2/f12.jpg",
+"mode": "in",
+"tint": "dark"
+},
+{
+"img": "fal/f02.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+}
+]
+}
