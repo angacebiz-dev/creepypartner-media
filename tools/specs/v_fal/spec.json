@@ -1,0 +1,139 @@
+{
+"id": "FalconLake",
+"title_top": "FALCON LAKE, 1967",
+"speed": 0.88,
+"cover": {
+"img": "fal/f10.jpg",
+"title": "He touched a UFO. It set his shirt on fire",
+"focus_y": 0.45
+},
+"comment": "COMMENT 'HOT STEEL' OR 'HOAX'",
+"lines": [
+{
+"id": "hook",
+"text": "A man said he touched a U F O in the Canadian woods. It set his shirt on fire. And Canada kept the file.",
+"shots": [
+{
+"img": "fal/f10.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "l1",
+"text": "May twentieth, nineteen sixty seven. Falcon Lake, Manitoba, about a hundred and fifty kilometers east of Winnipeg. A mechanic and amateur geologist named Stefan Michalak is out prospecting.",
+"shots": [
+{
+"img": "fal/f01.jpg",
+"mode": "pan",
+"tint": "night"
+},
+{
+"img": "fal/f03.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "l2",
+"text": "He said two objects came down out of the sky. One hovered for about three minutes, then flew away. The other landed on a flat rock, about a hundred and sixty feet from him.",
+"hit": true,
+"shots": [
+{
+"img": "fal/f05.jpg",
+"mode": "pan",
+"tint": "night"
+},
+{
+"img": "fal/f04.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "l3",
+"text": "He said its color changed from red, to the look of hot stainless steel. He walked up, and touched it. It burned right through his glove.",
+"shots": [
+{
+"img": "fal/f09.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "fal/f16.jpg",
+"mode": "in",
+"tint": "dark"
+}
+]
+},
+{
+"id": "l4",
+"text": "Then a blast of hot gas hit him, and set his shirt on fire.",
+"pause": 0.5,
+"shots": [
+{
+"img": "fal/f07.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "l5",
+"text": "He was treated for burns at a hospital in Winnipeg. The Mounties and the Canadian air force investigated. The Mounties called some of what they found, like a circle left at the site, unexplainable.",
+"shots": [
+{
+"img": "fal/f06.jpg",
+"mode": "in",
+"tint": "night"
+},
+{
+"img": "fal/f21.jpg",
+"mode": "pan",
+"tint": "night"
+}
+]
+},
+{
+"id": "l6",
+"text": "Now the other side. One investigator's first idea was that he'd been drinking, which his family disputes. Others say hoax, or a secret aircraft. One researcher says nobody can prove either way.",
+"shots": [
+{
+"img": "fal/f20.jpg",
+"mode": "pan",
+"tint": "dark"
+},
+{
+"img": "fal/f13.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "l7",
+"text": "The files are kept by Library and Archives Canada.",
+"shots": [
+{
+"img": "fal/f12.jpg",
+"mode": "in",
+"tint": "night"
+}
+]
+},
+{
+"id": "end",
+"text": "What do you think burned him? Comment hot steel, or hoax.",
+"shots": [
+{
+"img": "fal/f02.jpg",
+"mode": "up",
+"tint": "night"
+}
+]
+}
+]
+}
