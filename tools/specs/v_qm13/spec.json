@@ -1,0 +1,128 @@
+{
+ "id": "QueenMaryDoor13",
+ "title_top": "THE QUEEN MARY",
+ "speed": 0.88,
+ "cover": {
+  "img": "qm2/f17.jpg",
+  "title": "A ghost story behind Door 13",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'DOOR 13'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Deep inside this ship is a watertight door, called Door thirteen. And the story goes, a young engineer never left it.",
+   "shots": [
+    {
+     "img": "qm2/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "The Queen Mary. She crossed the Atlantic about a thousand times. In World War Two, she carried thousands of soldiers at once.",
+   "shots": [
+    {
+     "img": "qm2/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "qm2/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "The story goes that in nineteen sixty six, during a drill, a watertight door in the engine area closed on an eighteen year old crew member. He's named as John Pedder.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "qm3/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "qm3/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "The next year, she sailed to Long Beach, California, and never left. Today she's a hotel.",
+   "shots": [
+    {
+     "img": "qm2/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "qm2/f20.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Guides and guests describe a man with a beard, in blue overalls, walking the length of Shaft Alley, and vanishing by Door thirteen.",
+   "pause": 0.4,
+   "shots": [
+    {
+     "img": "qm3/f14.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "qm3/f18.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "We found no record that proves the story. It's told as legend, on a ship full of them.",
+   "shots": [
+    {
+     "img": "qm3/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "qm3/f16.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "The city of Long Beach owns her now, and runs tours on board.",
+   "shots": [
+    {
+     "img": "qm2/f11.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Would you walk past Door thirteen? Comment, door thirteen.",
+   "shots": [
+    {
+     "img": "qm2/f17.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}

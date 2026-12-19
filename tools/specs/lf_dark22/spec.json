@@ -1,0 +1,359 @@
+{
+ "id": "Dark22",
+ "title_top": "4 DARK PLACES\nYOU CAN STILL VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A castle where a beheaded queen is said to come home for Christmas. An aircraft carrier with a tour guide who doesn't exist. A cave mapped from memory by an enslaved man. And a door on an ocean liner with a ghost story. Four real places.",
+   "shots": [
+    {
+     "img": "hev/f14.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "lex/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mamb/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "qm2/f17.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "chapter": "NUMBER FOUR|HEVER CASTLE",
+   "text": "Kent, England. Hever Castle. Parts of it go back to around twelve seventy. In the fourteen hundreds, the Boleyn family made it their home, and this is where Anne Boleyn grew up.",
+   "shots": [
+    {
+     "img": "hev/f10.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "hev/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "hev/f05.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Anne Boleyn became Henry the Eighth's second queen. On May nineteenth, fifteen thirty six, she was beheaded at the Tower of London.",
+   "shots": [
+    {
+     "img": "hev/f15.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "hev/f03.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "The legend says that every Christmas Eve, she comes back. People say they've seen her drift across the bridge over the River Eden.",
+   "shots": [
+    {
+     "img": "hev/f14.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "hev/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "The castle itself tells of a visitor in nineteen seventy six, who said he felt her presence. The owner back then was not impressed. Today, the castle and its gardens are open to visitors.",
+   "shots": [
+    {
+     "img": "hev/f20.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "hev/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "hev/f12.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "chapter": "NUMBER THREE|THE USS LEXINGTON",
+   "text": "Corpus Christi, Texas. The USS Lexington, an aircraft carrier launched in nineteen forty two. Japanese reports said she'd been sunk. She kept coming back. They called her the Blue Ghost.",
+   "shots": [
+    {
+     "img": "lex/f02.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "lex/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "lex/f05.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "Texas Monthly reported that two hundred and sixty five men died aboard her during the war. She was retired in nineteen ninety one, and came to Texas as a museum.",
+   "shots": [
+    {
+     "img": "lex/f14.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "lex/f12.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "Visitors tell of Charlie, a guide in a Navy uniform near the stern, who gave them a great talk. No such guide works there. Below deck, one couple said they saw a man in dungarees jump to the deck below.",
+   "shots": [
+    {
+     "img": "lex/f16.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "lex/f22.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "lex/f23.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "A museum historian put it simply: I don't believe in ghosts. The ship still runs overnight paranormal investigations anyway.",
+   "shots": [
+    {
+     "img": "lex/f25.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "lex/f06.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "chapter": "NUMBER TWO|MAMMOTH CAVE",
+   "text": "Mammoth Cave, Kentucky, the longest known cave on Earth. In eighteen thirty eight, an enslaved seventeen year old named Stephen Bishop was put to work here, guiding visitors underground.",
+   "shots": [
+    {
+     "img": "mamb/f17.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "mamb/f21.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "mamb/f22.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "The next year, a doctor named John Croghan bought the cave for ten thousand dollars, and Stephen with it. Stephen crossed a chasm called the Bottomless Pit. The story goes he did it on a ladder, with his lantern in his teeth.",
+   "shots": [
+    {
+     "img": "mamb/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mamb/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "mamb/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "In eighteen forty two, he drew a map of the cave from memory. In eighteen fifty six, he and his wife Charlotte were freed. He died the next year.",
+   "shots": [
+    {
+     "img": "mamb/f16.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mamb/f24.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Decades later, a millionaire sent a stone for his grave: a used Civil War headstone, with the old name scratched out. And the year of his death on it is wrong, by two years. He lies in the Old Guide's Cemetery, by a trail near the visitor center.",
+   "shots": [
+    {
+     "img": "mamb/f20.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "mamb/f23.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "mamb/f18.jpg",
+     "mode": "pan",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "chapter": "NUMBER ONE|THE QUEEN MARY",
+   "text": "Long Beach, California. The Queen Mary crossed the Atlantic about a thousand times, and carried thousands of soldiers in World War Two. In nineteen sixty seven, she sailed here, and never left.",
+   "shots": [
+    {
+     "img": "qm2/f00.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "qm2/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "qm2/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "Deep inside is a watertight door called Door thirteen. The story goes that in nineteen sixty six, during a drill, it closed on an eighteen year old crew member, named as John Pedder.",
+   "shots": [
+    {
+     "img": "qm3/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "qm3/f04.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "qm3/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "People describe a man with a beard, in blue overalls, walking the length of Shaft Alley, and vanishing by Door thirteen. We found no record that proves it. It's told as legend. The city of Long Beach owns the ship now, and runs tours on board.",
+   "shots": [
+    {
+     "img": "qm3/f14.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "qm3/f18.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "qm3/f16.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "qm2/f11.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "A castle, a carrier, a cave, and an ocean liner. Four real places you can still visit. Which one would you go to first? Tell me in the comments.",
+   "shots": [
+    {
+     "img": "hev/f09.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "lex/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mamb/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "qm2/f17.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  }
+ ]
+}
