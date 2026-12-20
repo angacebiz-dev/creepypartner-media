@@ -1,0 +1,17 @@
+{
+ "id": "HotelMonteVista",
+ "title_top": "HOTEL MONTE VISTA",
+ "speed": 0.88,
+ "cover": {"img": "hmv/f16.jpg", "title": "Room service. Nobody is there.", "focus_y": 0.45},
+ "comment": "COMMENT 'GOOD MORNING'",
+ "lines": [
+  {"id": "hook", "text": "A knock on the door. A voice says, room service. You open it, and the hallway is empty.", "shots": [{"img": "hmv/f06.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l1", "text": "Flagstaff, Arizona. Hotel Monte Vista opened on New Year's Day, nineteen twenty seven, built with money raised by the town.", "shots": [{"img": "hmv/f04.jpg", "mode": "pan", "tint": "grey"}, {"img": "hmv/f12.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l2", "text": "John Wayne stayed here. The story goes he heard that knock too, and found nobody there. Staff call it the phantom bellboy.", "hit": true, "shots": [{"img": "hmv/f08.jpg", "mode": "in", "tint": "dark"}, {"img": "hmv/f03.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l3", "text": "In room three oh five, guests describe an old woman in the rocking chair by the window. Staff move the chair. The next day, it's back by the window.", "pause": 0.3, "shots": [{"img": "hmv/f02.jpg", "mode": "up", "tint": "night"}, {"img": "hmv/f10.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l4", "text": "And the legend of the lounge: in nineteen seventy, three men robbed a bank. One had been shot, and he is said to have died right here, after one last drink.", "hit": true, "shots": [{"img": "hmv/f00.jpg", "mode": "in", "tint": "night"}, {"img": "hmv/f15.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l5", "text": "Bartenders say a voice still greets them in the morning. Good morning.", "pause": 0.4, "shots": [{"img": "hmv/f09.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l6", "text": "One investigator spent a night in three oh five and caught nothing. The hotel still advertises its haunted rooms, and you can book one.", "shots": [{"img": "hmv/f19.jpg", "mode": "up", "tint": "dark"}, {"img": "hmv/f05.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "end", "text": "If the bellboy knocks, what do you say? Comment, good morning.", "shots": [{"img": "hmv/f16.jpg", "mode": "in", "tint": "night"}]}
+ ]
+}
