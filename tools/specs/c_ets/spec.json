@@ -1,0 +1,51 @@
+{
+ "name": "ets",
+ "ritual": "Comment 'I LOOKED'",
+ "slides": [
+  {
+   "text": "THEY SAY IF YOU LOOK INTO ITS EYES, YOU SEE YOUR OWN DEATH",
+   "img": "ets/f08.jpg",
+   "cover": true
+  },
+  {
+   "text": "Graceland Cemetery, Chicago. A hooded bronze figure in front of black granite. It's called Eternal Silence. People also call it the Statue of Death.",
+   "img": "ets/f16.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "It stands over the grave of a man named Dexter Graves. Yes, that was his real name.",
+   "img": "ets/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1831 he brought 13 families here on a schooner, two years before Chicago became a town. He died in 1844.",
+   "img": "ets/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "His son Henry left money in his will for a monument. In 1909 sculptor Lorado Taft made this.",
+   "img": "ets/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "It was dark once. The weather turned the bronze a ghostly green. Everywhere but the face inside the hood.",
+   "img": "ets/f14.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The legend: look straight into its eyes, and you will see your own death.",
+   "img": "ets/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "People also said its arm moves up and down, and that it could never be photographed.",
+   "img": "ets/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "You're looking at the photos, so that one is busted. The part about the eyes? You'd have to go and look.",
+   "img": "ets/f09.jpg",
+   "tint": "dark"
+  }
+ ]
+}

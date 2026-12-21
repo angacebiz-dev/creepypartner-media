@@ -1,0 +1,51 @@
+{
+ "name": "jwh",
+ "ritual": "Comment 'RING FINGER'",
+ "slides": [
+  {
+   "text": "SHE WAS BAKING BREAD WHEN THE BULLET CAME THROUGH",
+   "img": "jwh/f13.jpg",
+   "cover": true
+  },
+  {
+   "text": "Gettysburg, July 3, 1863. Jennie Wade was 20, kneading dough in her sister's kitchen. Her sister had a baby one week old.",
+   "img": "jwh/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A battle was raging outside, and there were hungry soldiers to feed. More than 150 bullets hit the house.",
+   "img": "jwh/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "One of them went through two doors and killed her instantly. She was the only civilian killed by gunfire in the battle.",
+   "img": "jwh/f17.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The next day, her mother baked the dough Jennie had been kneading. 15 loaves, for the soldiers.",
+   "img": "jwh/f23.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Soldier Jack Skelly may have been her fiancé. He was dying of his own wounds. He died 9 days after her. He never knew.",
+   "img": "jwh/f22.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "An American flag flies over her grave, day and night.",
+   "img": "jwh/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The house is a museum now. Visitors talk about footsteps, and the smell of fresh bread.",
+   "img": "jwh/f14.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "And the legend: if an unmarried woman puts her ring finger through the bullet hole, she'll get a proposal within a year.",
+   "img": "jwh/f12.jpg",
+   "tint": "dark"
+  }
+ ]
+}

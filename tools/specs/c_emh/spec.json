@@ -1,0 +1,51 @@
+{
+ "name": "emh",
+ "ritual": "Comment 'CALL THE NURSE'",
+ "slides": [
+  {
+   "text": "THIS HOTEL USED TO BE A HOSPITAL WITH ITS OWN MORGUE",
+   "img": "emh/f25.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Emily Morgan Hotel, San Antonio, Texas, right by the Alamo. It opened in 1926 as the Medical Arts Building.",
+   "img": "emh/f15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Doctors, dentists, operating rooms. The hotel's own history says it had a morgue and a crematorium too.",
+   "img": "emh/f00.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Look up. The stone figures on the walls are in pain. Some hold their teeth. Others hold their stomachs.",
+   "img": "emh/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "It became a hotel in the 1980s. Guests say the hospital never quite left.",
+   "img": "emh/f21.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The general manager says guests open their door and see a hospital scene. Then it's a normal hallway again.",
+   "img": "emh/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Others describe a nurse pushing a rickety gurney down the corridor. Then she vanishes.",
+   "img": "emh/f20.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A sales manager came back from dinner to a bathtub full of blue water. The lock showed only one key had been used: hers.",
+   "img": "emh/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Is it haunted? The hotel's own website says 'Probably not.' You can book a room and find out.",
+   "img": "emh/f07.jpg",
+   "tint": "dark"
+  }
+ ]
+}

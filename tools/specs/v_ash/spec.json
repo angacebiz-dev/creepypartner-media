@@ -1,0 +1,140 @@
+{
+ "id": "AshtabulaBridge1876",
+ "title_top": "ASHTABULA, 1876",
+ "speed": 0.88,
+ "cover": {
+  "img": "ash/f01.jpg",
+  "title": "150 years ago today, this bridge let go",
+  "focus_y": 0.45
+ },
+ "comment": "COMMENT 'NOT FORGOTTEN'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "One hundred and fifty years ago today, a train full of people crossed this bridge in a blizzard. The bridge let go.",
+   "shots": [
+    {
+     "img": "ash/f02c.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ash/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "Ashtabula, Ohio. December twenty ninth, eighteen seventy six. The Pacific Express, about a hundred and sixty people on board, and snow so thick the crew could barely see ahead.",
+   "shots": [
+    {
+     "img": "ash/f05.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "ash/f08.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "The engineer in front heard a crack, and felt his engine sink. He opened the throttle. The coupling snapped behind him. His engine made it across.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "ash/f08.jpg",
+     "mode": "face",
+     "tint": "dark"
+    },
+    {
+     "img": "ash/f02.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Nothing else did. The cars fell some seventy feet into the frozen river. Then the stoves and the oil lamps set them on fire.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "ash/f12.jpg",
+     "mode": "up",
+     "tint": null
+    },
+    {
+     "img": "ash/f11.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Ninety two people died. Thieves moved among the dead and the wounded, taking money and valuables.",
+   "shots": [
+    {
+     "img": "ash/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ash/f01.jpg",
+     "mode": "face",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Many could never be identified. They lie together in Chestnut Grove Cemetery, under a stone for the unrecognized dead.",
+   "pause": 0.4,
+   "shots": [
+    {
+     "img": "ash/f03.jpg",
+     "mode": "up",
+     "tint": null
+    },
+    {
+     "img": "ash2/f04.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "And the legend says, every year, on the anniversary, they return to the bottom of the bridge. That's tonight.",
+   "pause": 0.4,
+   "shots": [
+    {
+     "img": "ash2/f22.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "ash/f02c.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Somebody should tell them they're remembered. Comment, not forgotten.",
+   "shots": [
+    {
+     "img": "ash/f10.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
