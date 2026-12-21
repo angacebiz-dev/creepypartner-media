@@ -1,0 +1,426 @@
+{
+ "id": "Dark24",
+ "title_top": "4 DARK\nTRUE STORIES",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A hotel that used to have a morgue. A house with a bullet hole in the door. A statue that shows you your own death. And a bridge that let go, one hundred and fifty years ago. Four true stories.",
+   "shots": [
+    {
+     "img": "emh/f25.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "jwh/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ash/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "chapter": "NUMBER FOUR|THE EMILY MORGAN HOTEL",
+   "text": "San Antonio, Texas, right by the Alamo. The Emily Morgan opened in nineteen twenty six, but not as a hotel. It was the Medical Arts Building. Doctors, dentists, a hospital with operating rooms. And according to the hotel's own history, a morgue, and a crematorium.",
+   "shots": [
+    {
+     "img": "emh/f03.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "emh/f15.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "emh/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "emh/f09.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Look up, and the walls tell you. The stone figures on the outside are in pain. Some of them hold their teeth. Others hold their stomachs.",
+   "shots": [
+    {
+     "img": "emh/f18.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "emh/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "It became a hotel in the nineteen eighties. The general manager says guests open their doors and see a hospital scene. Then, it's an ordinary hallway again. Others describe a nurse, pushing a rickety gurney down the corridor, before she vanishes.",
+   "shots": [
+    {
+     "img": "emh/f21.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "emh/f12.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "emh/f20.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "One sales manager came back from dinner and found her bathtub full of blue water. The lock showed only one key had been used. Hers. The hotel's website asks if all this means it's haunted, and answers, probably not. You can book a room, and decide.",
+   "shots": [
+    {
+     "img": "emh/f13.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "emh/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "emh/f25.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "chapter": "NUMBER THREE|THE JENNIE WADE HOUSE",
+   "text": "Gettysburg, Pennsylvania. July third, eighteen sixty three. Jennie Wade was twenty years old, kneading bread dough in her sister's kitchen, with a battle raging outside. Her sister had a baby one week old, and there were hungry soldiers to feed.",
+   "shots": [
+    {
+     "img": "jwh/f03.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "jwh/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "jwh/f23.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "More than a hundred and fifty bullets hit that house. One of them came through two doors, and killed her instantly. She was the only civilian killed by gunfire in the whole battle. The next day, her mother baked the dough. Fifteen loaves, for the soldiers.",
+   "shots": [
+    {
+     "img": "jwh/f18.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "jwh/f13.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "jwh/f17.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "jwh/f00.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "A soldier named Jack Skelly may have been her fiancé. He was dying of his own wounds. He died nine days after her, and he never knew. An American flag flies over her grave, day and night.",
+   "shots": [
+    {
+     "img": "jwh/f22.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "jwh/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "jwh/f05.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "The house is a museum now. Visitors talk about footsteps, and the smell of fresh bread. And there's a legend about the bullet hole. If an unmarried woman puts her ring finger through it, she'll get a proposal within a year.",
+   "shots": [
+    {
+     "img": "jwh/f14.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "jwh/f15.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "jwh/f12.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "chapter": "NUMBER TWO|ETERNAL SILENCE",
+   "text": "Chicago. Graceland Cemetery. A hooded figure in green bronze, with one arm raised across its face. It's called Eternal Silence. People also call it the Statue of Death.",
+   "shots": [
+    {
+     "img": "ets/f16.jpg",
+     "mode": "up",
+     "tint": "grey"
+    },
+    {
+     "img": "ets/f13.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "It stands over the grave of a man named Dexter Graves. That was his real name. In eighteen thirty one he brought thirteen families here by ship, two years before Chicago became a town. His son left the money for a monument, and in nineteen oh nine, the sculptor Lorado Taft made this.",
+   "shots": [
+    {
+     "img": "ets/f17.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ets/f02.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f03.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f11.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "The statue was dark once. The weather turned it green, everywhere but the face, deep inside the hood. And the legend says, if you look into its eyes, you will see your own death. People used to say it couldn't be photographed. That part, as you can see, isn't true.",
+   "shots": [
+    {
+     "img": "ets/f14.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f09.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "And there's one more thing on that grave. A plaque says where Dexter Graves and his thirteen families came from. Ashtabula, Ohio. Remember that name.",
+   "shots": [
+    {
+     "img": "ets/f04.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ets/f01.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "chapter": "NUMBER ONE|THE ASHTABULA BRIDGE",
+   "text": "Ashtabula, Ohio. December twenty ninth, eighteen seventy six. The Pacific Express was carrying about a hundred and sixty people through a blizzard. Two engines in front, and snow so thick the crew could only see a car length or two ahead.",
+   "shots": [
+    {
+     "img": "ash/f05.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "ash/f08.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ash3/f16.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "The iron bridge over the river was eleven years old. As the first engine reached the far side, its engineer heard a crack, and felt his engine sink. He opened the throttle. The coupling snapped behind him. His engine made it across. Nothing else did.",
+   "shots": [
+    {
+     "img": "ash/f02.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ash/f08.jpg",
+     "mode": "face",
+     "tint": "dark"
+    },
+    {
+     "img": "ash/f12.jpg",
+     "mode": "up",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "The cars fell some seventy feet, into the frozen river. Then the stoves and the oil lamps set them on fire. Ninety two people died. Thieves moved among the dead and the wounded, taking money and valuables.",
+   "shots": [
+    {
+     "img": "ash/f11.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "ash/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ash/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "text": "Many of the dead could never be identified. They were buried together in Chestnut Grove Cemetery, under a tall stone, to the memory of the unrecognized dead. And the legend says, every year, on the anniversary, they return to the bottom of the bridge.",
+   "shots": [
+    {
+     "img": "ash/f03.jpg",
+     "mode": "up",
+     "tint": null
+    },
+    {
+     "img": "ash2/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ash2/f22.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "ash2/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "text": "December twenty ninth, twenty twenty six, makes it one hundred and fifty years.",
+   "shots": [
+    {
+     "img": "ash/f10.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "A hotel with a morgue, a bullet hole in a door, a statue that shows you your death, and a bridge that let go. Which one stays with you? Tell me in the comments.",
+   "shots": [
+    {
+     "img": "emh/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "jwh/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ets/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ash/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  }
+ ]
+}
