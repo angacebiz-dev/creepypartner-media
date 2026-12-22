@@ -1,0 +1,51 @@
+{
+ "name": "soi",
+ "ritual": "Comment 'GOODNIGHT, JOHN'",
+ "slides": [
+  {
+   "text": "A STOWAWAY FELL FROM THIS SHIP'S MAST. SOME SAY HE NEVER LEFT",
+   "img": "soi/f09.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Star of India, San Diego Bay. She was built in 1863, under another name: Euterpe.",
+   "img": "soi/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1884 a boy named John Campbell stowed away on board. Accounts give his age as 14 or 15.",
+   "img": "soi/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "On June 26, 1884, he fell from the rigging to the deck. He died three days later.",
+   "img": "soi/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1909, a crewman died in the chain locker, buried under the anchor chain.",
+   "img": "soi/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A museum worker, Jim Davis, told NBC San Diego an alarm went off on board, 14 nights in a row.",
+   "img": "soi/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "So he talked to the boy. He told John he'd just have to get used to it.",
+   "img": "soi/f15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Another account says visitors feel a finger tracing the letter S on their backs.",
+   "img": "soi/f17.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Today she floats at the Maritime Museum of San Diego.",
+   "img": "soi/f25.jpg",
+   "tint": "dark"
+  }
+ ]
+}
