@@ -1,0 +1,405 @@
+{
+ "id": "Dark25",
+ "title_top": "4 DARK PLACES\nYOU CAN VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A hotel built like a maze. An aircraft carrier where something whispers. A ship with a boy who never got off. And an alley in Chicago the newspapers named the Alley of Death. Four real dark places you can visit.",
+   "shots": [
+    {
+     "img": "mis/f15.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "yor/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "soi/f09.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "chapter": "NUMBER FOUR|THE MISSION INN",
+   "text": "Riverside, California. In eighteen seventy six it was a small boarding house called the Glenwood. Then Frank Miller bought it from his father, and from nineteen oh three he never stopped building, wing after wing, until it took up a whole block.",
+   "shots": [
+    {
+     "img": "mis/f12.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "mis/f11.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f16.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f22.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "He filled it with things he brought home from Europe and Asia. More than eight hundred bells. A chapel with Tiffany mosaics. Hidden spiral staircases.",
+   "shots": [
+    {
+     "img": "mis/f19.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f05.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f15.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Several presidents stayed here. Richard and Pat Nixon got married here. Ronald and Nancy Reagan spent their wedding night here. Frank Miller died in nineteen thirty five, and local legend says he still walks the halls, with his sister Alice.",
+   "shots": [
+    {
+     "img": "mis/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "On the fourth floor, people talk about cold spots, and the touch of a hand. And the story goes that in nineteen ninety three, a couple ran out of the honeymoon suite, saying something pushed them on the stairs. You can still book a room.",
+   "shots": [
+    {
+     "img": "mis/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f24.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "mis/f25.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "chapter": "NUMBER THREE|THE USS YORKTOWN",
+   "text": "Patriots Point, South Carolina. The aircraft carrier Yorktown, the Fighting Lady, went to sea in nineteen forty three and fought through the Second World War. She came here in nineteen seventy five, and became a museum.",
+   "shots": [
+    {
+     "img": "yor/f01.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "yor/f03.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "The people who work on her choose their words carefully. A volunteer told a local news station, we always use the word unexplained. He heard a door slam, then watched a shadow cross a passageway, while security was far up the ship.",
+   "shots": [
+    {
+     "img": "yor/f21.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f16.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f05.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "On the bow, a girl of about thirteen screamed. Somebody had just whispered in her ear, happy birthday. It was her birthday. A tour guide says a voice from the engine room yelled at his group to get out. They did.",
+   "shots": [
+    {
+     "img": "yor/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f09.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f20.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Another guide, a former homicide detective, chased a man he took for security. He says, I've never had a person vaporize at twenty feet. You can sleep on board, in the sailors' old bunks.",
+   "shots": [
+    {
+     "img": "yor/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f24.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "chapter": "NUMBER TWO|THE STAR OF INDIA",
+   "text": "San Diego Bay. She was built in eighteen sixty three, under another name, Euterpe. In eighteen eighty four, a boy named John Campbell stowed away on board. He was fourteen, or fifteen.",
+   "shots": [
+    {
+     "img": "soi/f03.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "soi/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "soi/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "On June twenty sixth, he fell from the rigging to the deck. He died three days later. Years after, in nineteen oh nine, a crewman died in the chain locker, buried under the anchor chain.",
+   "shots": [
+    {
+     "img": "soi/f04.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "soi/f15.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "soi/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "A museum worker, Jim Davis, told NBC San Diego that an alarm went off on board fourteen nights in a row. So he talked to the boy. He told John he'd just have to get used to it. Another account says visitors feel a finger, tracing the letter S on their backs.",
+   "shots": [
+    {
+     "img": "soi/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "soi/f17.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "soi/f12.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Today she floats at the Maritime Museum of San Diego.",
+   "shots": [
+    {
+     "img": "soi/f25.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "chapter": "NUMBER ONE|THE ALLEY OF DEATH",
+   "text": "Chicago, December thirtieth, nineteen oh three. The Iroquois Theater had been open about five weeks, and its ads said absolutely fireproof. The holiday matinee was packed far past capacity, mostly women and children.",
+   "shots": [
+    {
+     "img": "iro/h01c.jpg",
+     "mode": "up",
+     "tint": "grey"
+    },
+    {
+     "img": "iro/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f12.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "In the second act, a stage light set a curtain on fire. The safety curtain jammed partway down. The exits had no signs. Doors were locked, or opened inward against the crowd. Someone opened the stage door, and the fire became a fireball.",
+   "shots": [
+    {
+     "img": "iro/h00l.jpg",
+     "mode": "pan",
+     "tint": null
+    },
+    {
+     "img": "iro/h00c.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f14.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "The fire escapes were unfinished, and iced over. People fell into the alley behind the theater. From the building across the way, people pushed out ladders and planks. More than six hundred people died. The newspapers called it the Alley of Death.",
+   "shots": [
+    {
+     "img": "iro/f16.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f11.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f06.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "text": "After the fire, exit doors had to be marked, and open outward. The alley is still there, behind what's now the Nederlander Theatre. A local guide says casts see shadow figures in the balcony, and people in old fashioned clothes on the back stairs.",
+   "shots": [
+    {
+     "img": "iro/h02c.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "iro/f25.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "iro/f10.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "A hotel built like a maze, a carrier that whispers, a boy on a mast, and the Alley of Death. Which one would you walk into? Tell me in the comments.",
+   "shots": [
+    {
+     "img": "mis/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "yor/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "soi/f09.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  }
+ ]
+}
