@@ -1,0 +1,51 @@
+{
+ "name": "mis",
+ "ritual": "Comment 'GOODNIGHT, MR. MILLER'",
+ "slides": [
+  {
+   "text": "HE BUILT A HOTEL LIKE A MAZE. THEY SAY HE NEVER CHECKED OUT",
+   "img": "mis/f13.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Mission Inn, Riverside, California. It began in 1876 as a small boarding house, the Glenwood.",
+   "img": "mis/f12.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Frank Miller bought it from his father in 1880. From 1903 he kept building, until it filled a whole city block.",
+   "img": "mis/f11.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He filled it with treasures: more than 800 bells, a chapel with Tiffany mosaics, hidden spiral stairs.",
+   "img": "mis/f19.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Presidents stayed here. Richard and Pat Nixon got married here. Ronald and Nancy Reagan spent their wedding night here.",
+   "img": "mis/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Frank Miller died in 1935. Local legend says he still walks the halls, with his sister Alice.",
+   "img": "mis/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "On the fourth floor, people report cold spots, and the touch of a hand.",
+   "img": "mis/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The story goes that in 1993 a couple fled the honeymoon suite after something pushed them on the stairs.",
+   "img": "mis/f24.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "You can still book a room here, and decide for yourself.",
+   "img": "mis/f25.jpg",
+   "tint": "dark"
+  }
+ ]
+}
