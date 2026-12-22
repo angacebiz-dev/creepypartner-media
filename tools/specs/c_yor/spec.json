@@ -1,0 +1,51 @@
+{
+ "name": "yor",
+ "ritual": "Comment 'HAPPY BIRTHDAY'",
+ "slides": [
+  {
+   "text": "SOMEONE WHISPERED 'HAPPY BIRTHDAY' TO A GIRL ON THIS SHIP",
+   "img": "yor/f02.jpg",
+   "cover": true
+  },
+  {
+   "text": "USS Yorktown, 'The Fighting Lady'. She went to sea in 1943 and fought through World War II.",
+   "img": "yor/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Decommissioned in 1970, she came to Patriots Point, South Carolina, in 1975. Now she's a museum.",
+   "img": "yor/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A volunteer told ABC News 4: 'We always use the word unexplained.'",
+   "img": "yor/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He heard a door slam, then saw a shadow cross a passageway, with security far up the ship.",
+   "img": "yor/f21.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "On the bow, a girl of about 13 screamed. Somebody had just whispered in her ear: 'Happy Birthday.' It was her birthday.",
+   "img": "yor/f00.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A tour guide says a voice from the engine room yelled at his group to get out. They left.",
+   "img": "yor/f20.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A former homicide detective who guides tours says he chased a man he took for security. 'I've never had a person vaporize at 20 feet.'",
+   "img": "yor/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Patriots Point runs overnight stays. You sleep where the sailors slept.",
+   "img": "yor/f16.jpg",
+   "tint": "dark"
+  }
+ ]
+}
