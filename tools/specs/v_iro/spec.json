@@ -1,0 +1,140 @@
+{
+ "id": "IroquoisTheater1903",
+ "title_top": "CHICAGO, 1903",
+ "speed": 0.88,
+ "cover": {
+  "img": "iro/h00c.jpg",
+  "title": "Sold as absolutely fireproof",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'WE REMEMBER'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A hundred and twenty three years ago today, more than six hundred people died in a Chicago theater sold as absolutely fireproof.",
+   "shots": [
+    {
+     "img": "iro/h00c.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "iro/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "The Iroquois Theater. December thirtieth, nineteen oh three. A holiday matinee, packed far past capacity, mostly women and children.",
+   "shots": [
+    {
+     "img": "iro/h01c.jpg",
+     "mode": "up",
+     "tint": "grey"
+    },
+    {
+     "img": "iro/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "In the second act, a stage light set a curtain on fire. The safety curtain jammed partway down.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "iro/h00l.jpg",
+     "mode": "pan",
+     "tint": null
+    },
+    {
+     "img": "iro/h00c.jpg",
+     "mode": "face",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "The exits had no signs. Doors were locked, or opened inward against the crowd. Someone opened the stage door, and the fire became a fireball.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "iro/f08.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "iro/f14.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "The fire escapes were unfinished, and iced over. People fell into the alley. From the building across the way, people pushed out ladders and planks.",
+   "shots": [
+    {
+     "img": "iro/f16.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "iro/f11.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Newspapers called it the Alley of Death. After the fire, exit doors had to be marked, and open outward.",
+   "pause": 0.4,
+   "shots": [
+    {
+     "img": "iro/f06.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "iro/h02c.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "That alley is still behind the theater. A local guide says casts see shadow figures in the balcony, and people in old fashioned clothes on the back stairs.",
+   "pause": 0.4,
+   "shots": [
+    {
+     "img": "iro/f25.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "iro/f10.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "They were never meant to be trapped in there. Comment, we remember.",
+   "shots": [
+    {
+     "img": "iro/h00t.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}

@@ -75,3 +75,5 @@ def say(text):
 if __name__ == "__main__":
     for s in ["1965", "In the late 1960s, a killer", "1905", "1900s", "2007", "2020", "1817.", "1735,", "the '60s", "7 BC", "1200 feet"]:
         print(s, "->", say(s))
+PHONFIX.update({"ɹˈɑːnəld": "ɹˈɒnəld", "hˈɑːmɪsˌaɪd": "hˈɒmɪsˌaɪd"})  # Dec 22 PM
+PRON.update({"Euterpe": "You turpee"})  # Dec 22 PM (Star of India's first name)
