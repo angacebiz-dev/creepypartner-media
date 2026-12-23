@@ -1,0 +1,439 @@
+{
+ "id": "Dark26",
+ "title_top": "4 DARK PLACES\nYOU CAN VISIT",
+ "speed": 0.86,
+ "comment": "WHICH ONE?",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A prison where the men could hear the New Year's party. A hotel with a thirteenth floor nobody forgets. A hotel that was a hospital three times. And a prison a man rode out of in a bread box. Four real dark places you can visit.",
+   "shots": [
+    {
+     "img": "alc2/f16.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "bil/f22.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f10.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Jefferson City, Missouri. The Missouri State Penitentiary. Its tour company calls it the oldest operating prison west of the Mississippi, right up until it was decommissioned in two thousand four.",
+   "shots": [
+    {
+     "img": "msp4/f02.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "msp4/f15.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f06.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "NUMBER FOUR|MISSOURI STATE PENITENTIARY"
+  },
+  {
+   "id": "a2",
+   "text": "Men never stopped trying to leave. In nineteen twenty four, Walter Holub crawled out through a sixteen inch sewer pipe. In January nineteen twenty six, two men went over the wall and tried to cross the frozen Missouri River. Both were pulled back, with frostbite.",
+   "shots": [
+    {
+     "img": "msp4/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f03.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f00.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "In nineteen fifty nine, James Earl Ray held up a grocery store in St. Louis and got twenty years here. On a Sunday morning in April nineteen sixty seven, he was helped into a box used to ship bread out of the prison, and rode out on a farm truck.",
+   "shots": [
+    {
+     "img": "msp4/f22.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f04.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f09.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f11.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Less than a year later, Doctor Martin Luther King Junior was shot in Memphis. Ray pleaded guilty, took it back three days later, and died in nineteen ninety eight. Today the old prison runs history tours and ghost tours, from March to November.",
+   "shots": [
+    {
+     "img": "msp4/f18.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f05.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f21.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f23.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "b1",
+   "text": "Savannah, Georgia. Mary Marshall built this hotel in eighteen fifty one. After the Civil War, the writer Joel Chandler Harris lived here.",
+   "shots": [
+    {
+     "img": "msh/f00.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "msh/f10.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f07.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "NUMBER THREE|THE MARSHALL HOUSE"
+  },
+  {
+   "id": "b2",
+   "text": "It was a hospital three times. Twice during yellow fever epidemics, and once for the Union army in the last months of the war. It closed in nineteen fifty seven, and the upper floors sat empty for decades.",
+   "shots": [
+    {
+     "img": "msh/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f02.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f04.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "The story goes that when the hotel was restored in the late nineteen nineties, workers replacing floorboards found human remains. Some believe they were amputated limbs, from the days the building was a hospital.",
+   "shots": [
+    {
+     "img": "msh/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f09.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Guests report children running down the halls late at night, and water that turns on by itself in the bathrooms. The hotel itself calls it rumored haunted, and you can still book a room.",
+   "shots": [
+    {
+     "img": "msh/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f06.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "msh/f00.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "Coral Gables, Florida. George Merrick built the Biltmore in nineteen twenty six, with what was then called the largest pool in the world.",
+   "shots": [
+    {
+     "img": "bil/f15.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "bil/f09.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f18.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "NUMBER TWO|THE BILTMORE HOTEL"
+  },
+  {
+   "id": "c2",
+   "text": "In nineteen twenty nine, a New York gangster named Thomas Walsh, known as Fatty, was shot dead at a party on the thirteenth floor. The accounts still don't agree on exactly what happened that night.",
+   "shots": [
+    {
+     "img": "bil/f25.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f06.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "In World War Two it became a military hospital, and veterans were treated here until nineteen sixty eight. Then it stood empty for nearly twenty years. Kids from the neighborhood sneaked in, and the city hired a guard to keep them out.",
+   "shots": [
+    {
+     "img": "bil/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f16.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f12.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f14.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "It reopened as a hotel in nineteen eighty seven. Staff and guests say something on the thirteenth floor flicks the lights and opens doors, and that the elevator acts strange on the way to thirteen.",
+   "shots": [
+    {
+     "img": "bil/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f13.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f10.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "bil/f24.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "d1",
+   "text": "San Francisco Bay. Alcatraz. A federal prison from nineteen thirty four to nineteen sixty three. Thirty six men tried to escape it, in fourteen attempts.",
+   "shots": [
+    {
+     "img": "alc2/f00.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "alc2/f05.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f02.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "NUMBER ONE|ALCATRAZ"
+  },
+  {
+   "id": "d2",
+   "text": "Jim Quillen arrived in nineteen forty two, and stayed about ten years. On the prison's own audio tour, he remembers the yacht club across the water, and the big party it threw every New Year's Eve.",
+   "shots": [
+    {
+     "img": "alc2/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f17.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f06.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f09.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "If the wind blew toward the Rock, he said, you could hear people laughing. You could hear music. And New Year's was always the night they heard it.",
+   "shots": [
+    {
+     "img": "alc2/f08.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f20.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f21.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "text": "Today it's part of a national park, and visitors walk the cellhouse. Ghost tour companies say people still hear cries in the empty cell blocks.",
+   "shots": [
+    {
+     "img": "alc2/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f22.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f13.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "alc2/f14.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "end",
+   "text": "Four real places, and you can visit every one. Which one would you spend New Year's Eve in? Tell me in the comments.",
+   "shots": [
+    {
+     "img": "alc2/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "msp4/f19.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  }
+ ]
+}

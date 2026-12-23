@@ -1,0 +1,51 @@
+{
+ "name": "bil",
+ "ritual": "Comment '13' if you'd stay",
+ "slides": [
+  {
+   "text": "A GANGSTER WAS SHOT DEAD ON THE 13TH FLOOR OF THIS HOTEL",
+   "img": "bil/f22.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Biltmore Hotel, Coral Gables, Florida. George Merrick built it in 1926, with what was then called the largest pool in the world.",
+   "img": "bil/f15.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "In 1929, New York gangster Thomas 'Fatty' Walsh was shot dead at a party on the 13th floor.",
+   "img": "bil/f25.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In World War II the government turned the hotel into a military hospital. Veterans were treated here until 1968.",
+   "img": "bil/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Then it stood empty for nearly 20 years. Local kids sneaked in, and the city hired a guard to keep them out.",
+   "img": "bil/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "It reopened as a hotel in 1987.",
+   "img": "bil/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Staff and guests say something on the 13th floor flicks the lights and opens doors. Some say the elevator acts strange on the way to 13.",
+   "img": "bil/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "For about ten years, a storyteller named Linda Spitzer told ghost stories in the lobby every Thursday.",
+   "img": "bil/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "You can still book a room here. Would you ask for the 13th floor?",
+   "img": "bil/f24.jpg",
+   "tint": "dark"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "AlcatrazNewYearsEve",
+ "title_top": "ALCATRAZ, NEW YEAR'S EVE",
+ "speed": 0.88,
+ "cover": {"img": "alc2/f16.jpg", "title": "They could hear the party", "focus_y": 0.5},
+ "comment": "COMMENT 'HAPPY NEW YEAR, JIM'",
+ "lines": [
+  {"id": "hook", "text": "On New Year's Eve, the men locked up on Alcatraz could hear the party.",
+   "shots": [{"img": "alc2/f16.jpg", "mode": "in", "tint": null}, {"img": "alc2/f02.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l1", "text": "Alcatraz. A federal prison from nineteen thirty four to nineteen sixty three, about a mile and a quarter from San Francisco.",
+   "shots": [{"img": "alc2/f00.jpg", "mode": "pan", "tint": "grey"}, {"img": "alc2/f05.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l2", "text": "Jim Quillen arrived in nineteen forty two, and spent about ten years inside.",
+   "shots": [{"img": "alc2/f01.jpg", "mode": "in", "tint": "dark"}, {"img": "alc2/f17.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l3", "text": "On the prison's own audio tour, he remembers the yacht club across the water. It always threw a big New Year's party.",
+   "shots": [{"img": "alc2/f06.jpg", "mode": "up", "tint": "dark"}, {"img": "alc2/f09.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l4", "text": "If the wind blew toward the Rock, he said, you could hear people laughing. You could hear music.",
+   "hit": true,
+   "shots": [{"img": "alc2/f08.jpg", "mode": "in", "tint": "dark"}, {"img": "alc2/f20.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l5", "text": "And New Year's was always the night they heard it. The city was right there, and he couldn't get to it.",
+   "pause": 0.4,
+   "shots": [{"img": "alc2/f21.jpg", "mode": "in", "tint": "night"}, {"img": "alc2/f18.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l6", "text": "Today the cells are empty, and visitors tour them. Ghost tour companies say people still hear cries in the cell blocks.",
+   "pause": 0.4,
+   "shots": [{"img": "alc2/f03.jpg", "mode": "in", "tint": "night"}, {"img": "alc2/f22.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "end", "text": "Happy New Year from the Rock. Comment, happy New Year, Jim.",
+   "shots": [{"img": "alc2/f04.jpg", "mode": "up", "tint": "night"}]}
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "name": "msh",
+ "ritual": "Comment '414' if you'd stay",
+ "slides": [
+  {
+   "text": "THE STORY GOES THEY FOUND BONES UNDER THE FLOORS OF THIS HOTEL",
+   "img": "msh/f10.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Marshall House, Savannah, Georgia. Mary Marshall built it in 1851. Today it calls itself Savannah's oldest hotel.",
+   "img": "msh/f00.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "It was used as a hospital three times: twice during yellow fever epidemics in the 1800s...",
+   "img": "msh/f07.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "...and once by the Union army, in the last months of the Civil War.",
+   "img": "msh/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "It closed in 1957. For decades the upper floors sat empty.",
+   "img": "msh/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The story goes that when it was restored in the late 1990s, workers replacing floorboards found human remains.",
+   "img": "msh/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Some believe they were amputated limbs, from the days the hotel was a hospital.",
+   "img": "msh/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Guests report children running down the halls late at night, faucets turning on by themselves, and a smell nobody can explain in room 414.",
+   "img": "msh/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The hotel calls itself 'rumored haunted'. You can still book a room.",
+   "img": "msh/f09.jpg",
+   "tint": "dark"
+  }
+ ]
+}

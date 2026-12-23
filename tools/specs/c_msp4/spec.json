@@ -1,0 +1,51 @@
+{
+ "name": "msp4",
+ "ritual": "Comment 'BREAD BOX'",
+ "slides": [
+  {
+   "text": "HE ESCAPED THIS PRISON IN A BREAD BOX. A YEAR LATER, THE WORLD KNEW HIS NAME",
+   "img": "msp4/f10.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Missouri State Penitentiary, Jefferson City. In 1959, James Earl Ray held up a Kroger store in St. Louis. He got 20 years here.",
+   "img": "msp4/f02.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "A few months in, he tried to go over the wall on a homemade ladder. It collapsed.",
+   "img": "msp4/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Years later he made it onto a roof before the guards spotted him.",
+   "img": "msp4/f15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Sunday morning, April 23, 1967: he was helped into one of the big boxes used to ship bread out of the prison.",
+   "img": "msp4/f22.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A farm truck picked up the bread and drove out. Somewhere on the road, he climbed out of the box.",
+   "img": "msp4/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Less than a year later, on April 4, 1968, Dr. Martin Luther King Jr. was shot in Memphis.",
+   "img": "msp4/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Ray was caught at London's Heathrow Airport that June. He pleaded guilty, took it back three days later, and died in 1998.",
+   "img": "msp4/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The prison closed in 2004. Today you can tour it, ghost tours included, from March to November.",
+   "img": "msp4/f23.jpg",
+   "tint": "dark"
+  }
+ ]
+}
