@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "Haydn Blackey",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/54549113@N00/9443548756",
+  "pid": "9443548756",
+  "title": "National Archives Building, Washington"
+ },
+ "f01.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/2838143127",
+  "pid": "2838143127",
+  "title": "National Archives, Washington, D.C."
+ },
+ "f02.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/2838976318",
+  "pid": "2838976318",
+  "title": "Department of Justice Building, Washington, D.C."
+ },
+ "f03.jpg": {
+  "artist": "Chris Amelung",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/20086101@N00/386602675",
+  "pid": "386602675",
+  "title": "National Archives Building"
+ },
+ "f04.jpg": {
+  "artist": "Steve Knight",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/58415659@N00/16326461489",
+  "pid": "16326461489",
+  "title": "US National Archives, Washington"
+ },
+ "f05.jpg": {
+  "artist": "Greg Palmer",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/59232060@N00/107415464",
+  "pid": "107415464",
+  "title": "National Archives"
+ },
+ "f06.jpg": {
+  "artist": "Tim Evanson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23165290@N00/8348282333",
+  "pid": "8348282333",
+  "title": "Kogod Courtyard - looking up - Smithsonian American Art Museum - 2013-01-04"
+ },
+ "f07.jpg": {
+  "artist": "Eden, Janine and Jim",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/10485077@N06/26696022874",
+  "pid": "26696022874",
+  "title": "National Archives"
+ }
+}

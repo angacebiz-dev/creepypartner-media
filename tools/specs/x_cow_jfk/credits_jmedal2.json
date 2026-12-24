@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "Turbo Jams, esq.",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/52155277@N08/5076786329",
+  "pid": "5076786329",
+  "title": "Antique bicycle medals"
+ },
+ "f01.jpg": {
+  "artist": "Thomas Quine",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/91994044@N00/48710229042",
+  "pid": "48710229042",
+  "title": "Antique Canadian medals"
+ },
+ "f02.jpg": {
+  "artist": "Thomas Quine",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/91994044@N00/49313686727",
+  "pid": "49313686727",
+  "title": "Antique civic medals"
+ },
+ "f03.jpg": {
+  "artist": "Thomas Quine",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/91994044@N00/49149652106",
+  "pid": "49149652106",
+  "title": "Selection of antique medals"
+ },
+ "f04.jpg": {
+  "artist": "zeevveez",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/29001414@N00/2557808591",
+  "pid": "2557808591",
+  "title": "Medals"
+ },
+ "f05.jpg": {
+  "artist": "Thomas Quine",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/91994044@N00/34399627045",
+  "pid": "34399627045",
+  "title": "Danish medals"
+ },
+ "f06.jpg": {
+  "artist": "Thomas Quine",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/91994044@N00/34181938010",
+  "pid": "34181938010",
+  "title": "Arabic medal"
+ },
+ "f07.jpg": {
+  "artist": "Thomas Quine",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/91994044@N00/33618908914",
+  "pid": "33618908914",
+  "title": "Islamic medal"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "f00.jpg": {
+  "artist": "Kathleen Franklin",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/37832355@N00/3741787820",
+  "pid": "3741787820",
+  "title": "Warning Label"
+ },
+ "f01.jpg": {
+  "artist": "RestrictedData",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/69537337@N02/6322465061",
+  "pid": "6322465061",
+  "title": "Visible downgrading"
+ },
+ "f02.jpg": {
+  "artist": "Chic Bee",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/80454089@N00/51214820407",
+  "pid": "51214820407",
+  "title": "The Lithuanian & Israeli Year Of Chiune Sugihara \u6749\u539f \u5343\u755d"
+ },
+ "f03.jpg": {
+  "artist": "Chic Bee",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/80454089@N00/52710340845",
+  "pid": "52710340845",
+  "title": "The Lithuanian & Israeli Year Of Chiune Sugihara \u6749\u539f \u5343\u755d"
+ },
+ "f04.jpg": {
+  "artist": "theirhistory",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22326055@N06/45235939362",
+  "pid": "45235939362",
+  "title": "The Care Files Part 11"
+ },
+ "f05.jpg": {
+  "artist": "Steve Jurvetson",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/44124348109@N01/4705455692",
+  "pid": "4705455692",
+  "title": "Apollo 17 Lunar Surface Checklist"
+ },
+ "f06.jpg": {
+  "artist": "Alan Levine",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/37996646802@N01/14174490025",
+  "pid": "14174490025",
+  "title": "The Elegance of a Type Written Thank You Letter"
+ },
+ "f07.jpg": {
+  "artist": "Nelson Pavlosky",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41894169422@N01/396948625",
+  "pid": "396948625",
+  "title": "Strange and ancient flyer in a Scripps bathroom"
+ },
+ "f08.jpg": {
+  "artist": "Quinn Daedal",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53326337@N00/5012097182",
+  "pid": "5012097182",
+  "title": "Aristotle's Politics"
+ }
+}

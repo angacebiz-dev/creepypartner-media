@@ -1,0 +1,74 @@
+{
+ "f00.jpg": {
+  "artist": "Night Photo",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/187543158@N07/50687481422",
+  "pid": "50687481422",
+  "title": "JFK Memorial Plaza. Dallas, Texas"
+ },
+ "f01.jpg": {
+  "artist": "Alan Wilson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65001151@N03/50895066561",
+  "pid": "50895066561",
+  "title": "North American SNJ-4 Texan \u20189450 / 101\u2019 (N101X)"
+ },
+ "f02.jpg": {
+  "artist": "Alan Wilson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65001151@N03/50899225142",
+  "pid": "50899225142",
+  "title": "Douglas EA-1E Skyraider \u201835152 / GE-703\u2019 (N65164)"
+ },
+ "f03.jpg": {
+  "artist": "Chris Friese",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/34407077@N00/48709652697",
+  "pid": "48709652697",
+  "title": "John and Jacqueline"
+ },
+ "f04.jpg": {
+  "artist": "IoSonoUnaFotoCamera",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83057948@N07/8743214333",
+  "pid": "8743214333",
+  "title": "JFK Motorcade Dallas November 22 1963"
+ },
+ "f05.jpg": {
+  "artist": "Infrogmation of New Orleans",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/29350288@N06/49982458196",
+  "pid": "49982458196",
+  "title": "Dealey Plaza"
+ },
+ "f06.jpg": {
+  "artist": "Infrogmation of New Orleans",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/29350288@N06/49982458586",
+  "pid": "49982458586",
+  "title": "Dealey Plaza"
+ },
+ "f07.jpg": {
+  "artist": "Alan Wilson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65001151@N03/50846302152",
+  "pid": "50846302152",
+  "title": "Grumman  OV-1B Mohawk \u201825889\u2019 (N134GM)"
+ },
+ "f08.jpg": {
+  "artist": "Infrogmation of New Orleans",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/29350288@N06/49982459256",
+  "pid": "49982459256",
+  "title": "Dealey Plaza"
+ }
+}

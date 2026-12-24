@@ -1,0 +1,342 @@
+{
+ "id": "COW_JFK",
+ "cover": {
+  "img": "jspy/f02.jpg",
+  "title": "What the CIA hid about Oswald",
+  "focus_y": 0.5,
+  "sub": "CREEPY PARTNER"
+ },
+ "comment": "Comment: guilty, embarrassed or typical?",
+ "shots": [
+  {
+   "at": 0,
+   "img": "jcap2/f00.jpg",
+   "mode": "in",
+   "label": "U.S. Capitol, Washington",
+   "x": 0.5,
+   "y": 0.45,
+   "soft": true
+  },
+  {
+   "at": 2.6,
+   "img": "jcap2/f03.jpg",
+   "mode": "in",
+   "label": "U.S. Capitol, Washington",
+   "x": 0.55,
+   "y": 0.45
+  },
+  {
+   "at": 5.3,
+   "img": "jfile/f00.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.33,
+   "y": 0.5
+  },
+  {
+   "at": 7.38,
+   "img": "jspy/f04.jpg",
+   "mode": "in",
+   "label": "File photo, not him",
+   "x": 0.47,
+   "y": 0.5
+  },
+  {
+   "at": 9.72,
+   "img": "jspy/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.55
+  },
+  {
+   "at": 11.95,
+   "img": "jfile/f01.jpg",
+   "mode": "in",
+   "label": "Old secret file, not from this case",
+   "x": 0.6,
+   "y": 0.35
+  },
+  {
+   "at": 14.55,
+   "img": "jnola/f03.jpg",
+   "mode": "in",
+   "label": "A 1963 Rambler, New Orleans",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.25,
+   "tint": "grey"
+  },
+  {
+   "at": 17.3,
+   "img": "jmia/f04.jpg",
+   "mode": "left",
+   "label": "Old Miami postcard",
+   "x": 0.35,
+   "y": 0.75,
+   "z": 1.3
+  },
+  {
+   "at": 19.88,
+   "img": "jspy/f06.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 21.0,
+   "img": "jcuba/f00.jpg",
+   "mode": "right",
+   "label": "Old Havana, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 23.1,
+   "img": "jnola2/f01.jpg",
+   "mode": "in",
+   "label": "Canal Street, New Orleans, today",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 26.0,
+   "img": "jnola2/f06.jpg",
+   "mode": "in",
+   "label": "French Quarter, New Orleans, today",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 28.68,
+   "img": "jspy/f03.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.5,
+   "y": 0.45
+  },
+  {
+   "at": 31.65,
+   "img": "jflame/f03.jpg",
+   "mode": "in",
+   "label": "JFK's eternal flame, Arlington",
+   "x": 0.5,
+   "y": 0.4,
+   "tint": "dark"
+  },
+  {
+   "at": 34.5,
+   "img": "jcap2/f01.jpg",
+   "mode": "in",
+   "label": "U.S. Capitol, Washington",
+   "x": 0.5,
+   "y": 0.4
+  },
+  {
+   "at": 37.5,
+   "img": "jphone/f03.jpg",
+   "mode": "in",
+   "label": "File photo, not him",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 41.0,
+   "img": "jtype/f01.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.45,
+   "y": 0.2,
+   "z": 1.3
+  },
+  {
+   "at": 41.74,
+   "img": "jcap2/f06.jpg",
+   "mode": "in",
+   "label": "U.S. Capitol, Washington",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 43.35,
+   "img": "kbox/f06.jpg",
+   "mode": "in",
+   "label": "Archive, file photo"
+  },
+  {
+   "at": 45.6,
+   "img": "jtype/f03.jpg",
+   "mode": "left",
+   "label": "File photo",
+   "x": 0.65,
+   "y": 0.6
+  },
+  {
+   "at": 48.28,
+   "img": "jfile/f01.jpg",
+   "mode": "out",
+   "label": "Old secret file, not from this case",
+   "x": 0.7,
+   "y": 0.25,
+   "z": 1.35
+  },
+  {
+   "at": 50.65,
+   "img": "jshred/f00.jpg",
+   "mode": "in",
+   "label": "File photo"
+  },
+  {
+   "at": 52.0,
+   "img": "jspy/f03.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.5,
+   "y": 0.45
+  },
+  {
+   "at": 53.0,
+   "img": "jarch/f03.jpg",
+   "mode": "in",
+   "label": "National Archives, Washington",
+   "x": 0.5,
+   "y": 0.6
+  },
+  {
+   "at": 56.45,
+   "img": "kbox/f02.jpg",
+   "mode": "in",
+   "label": "Archive, file photo"
+  },
+  {
+   "at": 58.35,
+   "img": "jspy/f02.jpg",
+   "mode": "in",
+   "label": "File photo, not him",
+   "x": 0.6,
+   "y": 0.6,
+   "z": 2.1
+  },
+  {
+   "at": 59.66,
+   "img": "jmedal2/f05.jpg",
+   "mode": "in",
+   "label": "Medals, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 62.36,
+   "img": "jcap2/f03.jpg",
+   "mode": "left",
+   "label": "U.S. Capitol, Washington",
+   "x": 0.6,
+   "y": 0.4,
+   "z": 1.15
+  },
+  {
+   "at": 65.2,
+   "img": "jflame/f01.jpg",
+   "mode": "in",
+   "label": "JFK's eternal flame, Arlington",
+   "x": 0.5,
+   "y": 0.4
+  },
+  {
+   "at": 66.94,
+   "img": "jspy/f02.jpg",
+   "mode": "out",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.55,
+   "z": 1.25
+  },
+  {
+   "at": 68.9,
+   "img": "jarch/f04.jpg",
+   "mode": "in",
+   "label": "National Archives, Washington",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 71.4,
+   "img": "jdal/f00.jpg",
+   "mode": "in",
+   "label": "JFK Memorial, Dallas",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 72.4,
+   "img": "jfile/f01.jpg",
+   "mode": "in",
+   "label": "Old secret file, not from this case",
+   "x": 0.45,
+   "y": 0.4
+  },
+  {
+   "at": 74.6,
+   "img": "jtype/f00.jpg",
+   "mode": "in",
+   "label": "File photo"
+  },
+  {
+   "at": 75.28,
+   "img": "jspy/f06.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 77.2,
+   "img": "jspy/f04.jpg",
+   "mode": "in",
+   "label": "File photo, not him",
+   "x": 0.47,
+   "y": 0.5,
+   "z": 1.3
+  }
+ ],
+ "text": [
+  {
+   "at": 43.4,
+   "to": 45.55,
+   "head": "House report, Nov 30, 2026",
+   "body": "180+ pages on Oswald before Dallas"
+  },
+  {
+   "at": 56.5,
+   "to": 58.3,
+   "head": "What he told Congress",
+   "body": "No record of that officer"
+  }
+ ],
+ "hits": [
+  12.0,
+  30.0,
+  33.2,
+  43.4,
+  50.7,
+  58.4,
+  61.2,
+  71.4
+ ],
+ "punch": [
+  [
+   41.0,
+   41.7
+  ],
+  [
+   58.4,
+   59.4
+  ],
+  [
+   73.6,
+   76.8
+  ]
+ ],
+ "outro_shot": 4
+}

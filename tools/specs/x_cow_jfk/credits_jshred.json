@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "ajay_suresh",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83136374@N05/49818912403",
+  "pid": "49818912403",
+  "title": "Shredded Paper"
+ },
+ "f01.jpg": {
+  "artist": "liz west",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53133240@N00/104632616",
+  "pid": "104632616",
+  "title": "trashed"
+ },
+ "f02.jpg": {
+  "artist": "Communications Office",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32370233@N05/29654650024",
+  "pid": "29654650024",
+  "title": "Paper Shredding October 201620161007_0014"
+ },
+ "f03.jpg": {
+  "artist": "Dru Bloomfield",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/14544437@N07/5151388272",
+  "pid": "5151388272",
+  "title": "Mobile Shredding Unit - Ready in Scottsdale"
+ },
+ "f04.jpg": {
+  "artist": "Dru Bloomfield",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/14544437@N07/5151388016",
+  "pid": "5151388016",
+  "title": "Mobile Shredding Unit - In action"
+ },
+ "f05.jpg": {
+  "artist": "Communications Office",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32370233@N05/16965961726",
+  "pid": "16965961726",
+  "title": "Paper Shredding and Shoe Donation March 2015 03272015 004"
+ },
+ "f06.jpg": {
+  "artist": "Dru Bloomfield",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/14544437@N07/5150779037",
+  "pid": "5150779037",
+  "title": "Mobile Shredding Units - Two Trucks on Standy"
+ }
+}
