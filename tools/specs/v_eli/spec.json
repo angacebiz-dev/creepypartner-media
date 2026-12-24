@@ -1,0 +1,28 @@
+{
+ "id": "EllisIslandHospital",
+ "title_top": "ELLIS ISLAND, 1892",
+ "speed": 0.88,
+ "cover": {"img": "eli/f00.jpg", "title": "More than 3,000 died in this hospital", "focus_y": 0.5},
+ "comment": "COMMENT 'ISLAND OF HOPE' OR 'ISLAND OF TEARS'",
+ "lines": [
+  {"id": "hook", "text": "A hundred and thirty five years ago today, Ellis Island opened. Its hospital is still standing. Empty.",
+   "shots": [{"img": "eli/f03.jpg", "mode": "in", "tint": "grey"}, {"img": "eli2/f07.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l1", "text": "January first, eighteen ninety two. The first person through was Annie Moore, a seventeen year old girl from Ireland, with her two little brothers. She was handed a ten dollar gold piece.",
+   "shots": [{"img": "eli2/f08.jpg", "mode": "up", "tint": "grey"}, {"img": "eli2/f00.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l2", "text": "More than twelve million people would follow her. But not everyone walked straight into America.",
+   "shots": [{"img": "eli2/f25.jpg", "mode": "pan", "tint": "dark"}, {"img": "eli2/f14.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l3", "text": "The sick were sent to the hospital on the island's south side. Wards for measles, scarlet fever, tuberculosis.",
+   "shots": [{"img": "eli/f09.jpg", "mode": "pan", "tint": "grey"}, {"img": "eli/f07.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l4", "text": "About three hundred and fifty babies were born there. More than three thousand patients died there. The hospital had its own morgue, and an autopsy room.",
+   "hit": true,
+   "shots": [{"img": "eli/f10.jpg", "mode": "in", "tint": "dark"}, {"img": "eli/f22.jpg", "mode": "up", "tint": "night"}]},
+  {"id": "l5", "text": "One tour guide put it this way. The patients were so close to America, but so far.",
+   "pause": 0.4,
+   "shots": [{"img": "eli/f02.jpg", "mode": "up", "tint": "dark"}, {"img": "eli2/f11.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l6", "text": "The island closed in nineteen fifty four, and the hospital was left to rot. In twenty fourteen, the artist J R pasted life size photos of its old patients and doctors on the walls. Visitors on hard hat tours find them staring back.",
+   "pause": 0.3,
+   "shots": [{"img": "eli/f05.jpg", "mode": "in", "tint": "dark"}, {"img": "eli/f13.jpg", "mode": "pan", "tint": "dark"}, {"img": "eli/f11.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "end", "text": "They called it the island of hope, and the island of tears. Comment which one.",
+   "shots": [{"img": "eli/f21.jpg", "mode": "in", "tint": "night"}]}
+ ]
+}

@@ -77,3 +77,4 @@ if __name__ == "__main__":
         print(s, "->", say(s))
 PHONFIX.update({"ɹˈɑːnəld": "ɹˈɒnəld", "hˈɑːmɪsˌaɪd": "hˈɒmɪsˌaɪd"})  # Dec 22 PM
 PRON.update({"Euterpe": "You turpee"})  # Dec 22 PM (Star of India's first name)
+PHONFIX.update({"ˈɔːtɑːpsi": "ˈɔːtɒpsi", "fˈɑːloʊ": "fˈɒloʊ", "ɹˈɑːt": "ɹˈɒt"})  # Dec 24 PM (autopsy, follow, rot)
