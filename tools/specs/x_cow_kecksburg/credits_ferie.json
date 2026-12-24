@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "Erik Drost",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62091376@N03/41856506980",
+  "pid": "41856506980",
+  "title": "Cleveland Storm"
+ },
+ "f01.jpg": {
+  "artist": "Erik Drost",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62091376@N03/29794679648",
+  "pid": "29794679648",
+  "title": "Cleveland Storm"
+ },
+ "f02.jpg": {
+  "artist": "Erik Drost",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62091376@N03/28355659418",
+  "pid": "28355659418",
+  "title": "Edgewater Park"
+ },
+ "f03.jpg": {
+  "artist": "Erik Drost",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62091376@N03/43618204172",
+  "pid": "43618204172",
+  "title": "Cleveland Storm"
+ },
+ "f04.jpg": {
+  "artist": "Erik Drost",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62091376@N03/29794683838",
+  "pid": "29794683838",
+  "title": "Cleveland Storm"
+ },
+ "f05.jpg": {
+  "artist": "Erik Drost",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62091376@N03/42761658155",
+  "pid": "42761658155",
+  "title": "Cleveland Storm"
+ },
+ "f06.jpg": {
+  "artist": "Erik Drost",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62091376@N03/8017694093",
+  "pid": "8017694093",
+  "title": "Storm Clouds over Lake Erie"
+ },
+ "f07.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/32540520367",
+  "pid": "32540520367",
+  "title": "Long Point, Ontario, Canada"
+ }
+}

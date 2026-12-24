@@ -1,0 +1,74 @@
+{
+ "f00.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/26127248635",
+  "pid": "26127248635",
+  "title": "Old Fisherman's Wharf, Monterey, California"
+ },
+ "f01.jpg": {
+  "artist": "David Gobbitt",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/13396689@N02/52372768655",
+  "pid": "52372768655",
+  "title": "Ipswich: North-east view from the Town Hall, 1868: note by B. P. Grimsey, c.1890"
+ },
+ "f02.jpg": {
+  "artist": "University of Illinois Library",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/45214447@N07/8702153719",
+  "pid": "8702153719",
+  "title": "HPNL_Jan2013_001"
+ },
+ "f03.jpg": {
+  "artist": "Dushan Hanuska",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/97304820@N00/26894884230",
+  "pid": "26894884230",
+  "title": "It's a hardware problem"
+ },
+ "f04.jpg": {
+  "artist": "Dushan Hanuska",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/97304820@N00/27169080875",
+  "pid": "27169080875",
+  "title": "It's a hardware problem"
+ },
+ "f05.jpg": {
+  "artist": "photosteve101",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/42931449@N07/5422430436",
+  "pid": "5422430436",
+  "title": "Stack / pile / batch of old used car and tractor tires / tyres / tire"
+ },
+ "f06.jpg": {
+  "artist": "Dominic Alves",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/64097751@N00/2997407140",
+  "pid": "2997407140",
+  "title": "Smoke Stack"
+ },
+ "f07.jpg": {
+  "artist": "Trevor Manternach",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/77671916@N00/233096212",
+  "pid": "233096212",
+  "title": "Panel to push for Nixon tapes"
+ },
+ "f08.jpg": {
+  "artist": "Harold Litwiler",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/116337886@N07/53331232302",
+  "pid": "53331232302",
+  "title": "The Alamo, San Antonio, Texas"
+ }
+}

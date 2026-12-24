@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "Alan Wilson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65001151@N03/52653442598",
+  "pid": "52653442598",
+  "title": "Replica of Sputnik 1 at the Swiss Museum of Transport"
+ },
+ "f01.jpg": {
+  "artist": "Tim Evanson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23165290@N00/7275639890",
+  "pid": "7275639890",
+  "title": "Sputnik 1 - Smithsonian Air and Space Museum - 2012-05-15"
+ },
+ "f02.jpg": {
+  "artist": "Tim Evanson",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23165290@N00/7275640706",
+  "pid": "7275640706",
+  "title": "Sputnik1 a - Smithsonian Air and Space Museum - 2012-05-15"
+ },
+ "f03.jpg": {
+  "artist": "Gary Todd",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/101561334@N08/10437199454",
+  "pid": "10437199454",
+  "title": "USSR Sputnik I, 1957, 1st Man-made Satellite (Replica)"
+ },
+ "f04.jpg": {
+  "artist": "Ryan Somma",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/14405058@N08/3732049103",
+  "pid": "3732049103",
+  "title": "Vega Solar System Probe Bus and Landing Apparatus"
+ },
+ "f05.jpg": {
+  "artist": "Ryan Somma",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/14405058@N08/3732823890",
+  "pid": "3732823890",
+  "title": "Vega Solar System Probe Bus and Landing Apparatus"
+ },
+ "f06.jpg": {
+  "artist": "Mike W.",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/37804160@N00/6743869493",
+  "pid": "6743869493",
+  "title": "Powerhouse Museum 06"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "COW_Kecksburg",
+ "cover": {
+  "img": "kek/f02.jpg",
+  "title": "The Army roped off these woods",
+  "focus_y": 0.45,
+  "sub": "CREEPY PARTNER"
+ },
+ "comment": "Comment: meteor, Russian or acorn?",
+ "shots": [
+  {
+   "at": 0,
+   "img": "kfire/f06.jpg",
+   "mode": "in",
+   "z": 1.5,
+   "x": 0.36,
+   "y": 0.72,
+   "label": "Fireball, file photo"
+  },
+  {
+   "at": 2.6,
+   "img": "kfire/f12.jpg",
+   "mode": "in",
+   "z": 1.15,
+   "x": 0.43,
+   "y": 0.45,
+   "label": "Fireball, file photo"
+  },
+  {
+   "at": 7.05,
+   "img": "kek/f00.jpg",
+   "mode": "in",
+   "tint": "greydark",
+   "label": "Reported crash site, Kecksburg (2011 photo)"
+  },
+  {
+   "at": 11.05,
+   "img": "kpaper/f02.jpg",
+   "mode": "in",
+   "z": 1.1,
+   "x": 0.6,
+   "y": 0.7
+  },
+  {
+   "at": 13.35,
+   "img": "kpaper/f02.jpg",
+   "mode": "left",
+   "z": 1.5,
+   "x": 0.6,
+   "y": 0.75,
+   "tint": "dark"
+  },
+  {
+   "at": 18.2,
+   "img": "kpaper/f02.jpg",
+   "mode": "right",
+   "z": 1.9,
+   "x": 0.5,
+   "y": 0.8,
+   "tint": "greydark"
+  },
+  {
+   "at": 22.55,
+   "img": "kwood/f11.jpg",
+   "mode": "in",
+   "x": 0.7,
+   "label": "Winter woods, file photo"
+  },
+  {
+   "at": 25.2,
+   "img": "kek/f03.jpg",
+   "mode": "out",
+   "x": 0.35,
+   "y": 0.5,
+   "label": "Replica in Kecksburg, built for TV"
+  },
+  {
+   "at": 28.3,
+   "img": "kek/f02.jpg",
+   "mode": "in",
+   "z": 2.0,
+   "x": 0.53,
+   "y": 0.6,
+   "label": "Replica in Kecksburg, built for TV"
+  },
+  {
+   "at": 30.8,
+   "img": "ktruck/f00.jpg",
+   "mode": "left",
+   "x": 0.6,
+   "y": 0.5,
+   "tint": "night",
+   "label": "Flatbed, file photo"
+  },
+  {
+   "at": 33.0,
+   "img": "kwood/f05.jpg",
+   "mode": "in",
+   "z": 1.2,
+   "x": 0.4,
+   "y": 0.45,
+   "label": "File photo"
+  },
+  {
+   "at": 34.45,
+   "img": "kfire/f10.jpg",
+   "mode": "in",
+   "z": 1.5,
+   "x": 0.12,
+   "y": 0.75,
+   "label": "Meteor, file photo"
+  },
+  {
+   "at": 36.95,
+   "img": "nhq/f05.jpg",
+   "mode": "in",
+   "x": 0.5,
+   "y": 0.4
+  },
+  {
+   "at": 40.85,
+   "img": "fsov/f04.jpg",
+   "mode": "in",
+   "x": 0.62,
+   "y": 0.4,
+   "label": "A later Soviet Venus probe (Vega)"
+  },
+  {
+   "at": 42.6,
+   "img": "kfile/f05.jpg",
+   "mode": "in",
+   "x": 0.4,
+   "y": 0.4,
+   "label": "Old secret file, not from this case"
+  },
+  {
+   "at": 44.9,
+   "img": "kbox/f06.jpg",
+   "mode": "in",
+   "tint": "dark",
+   "label": "Archive, file photo"
+  },
+  {
+   "at": 46.65,
+   "img": "fcourt/f03.jpg",
+   "mode": "right",
+   "x": 0.5,
+   "y": 0.32,
+   "label": "The federal courthouse in Washington, D.C.",
+   "z": 1.12
+  },
+  {
+   "at": 49.9,
+   "img": "kbox/f07.jpg",
+   "mode": "in",
+   "y": 0.6,
+   "label": "Archive, file photo"
+  },
+  {
+   "at": 53.05,
+   "img": "kbox/f03.jpg",
+   "mode": "in",
+   "x": 0.62,
+   "y": 0.5,
+   "label": "Archive, file photo"
+  },
+  {
+   "at": 54.5,
+   "img": "ferie/f00.jpg",
+   "mode": "left",
+   "x": 0.5,
+   "y": 0.5,
+   "label": "Storm over Lake Erie"
+  },
+  {
+   "at": 58.85,
+   "img": "kek/f00.jpg",
+   "mode": "left",
+   "z": 1.35,
+   "x": 0.5,
+   "y": 0.45,
+   "tint": "grey",
+   "label": "Reported crash site, Kecksburg (2011 photo)"
+  },
+  {
+   "at": 62.0,
+   "img": "kfire/f12.jpg",
+   "mode": "in",
+   "z": 1.7,
+   "x": 0.42,
+   "y": 0.4,
+   "label": "Fireball, file photo"
+  },
+  {
+   "at": 63.85,
+   "img": "fsov/f05.jpg",
+   "mode": "in",
+   "x": 0.6,
+   "y": 0.35,
+   "label": "A later Soviet Venus probe (Vega)"
+  },
+  {
+   "at": 65.1,
+   "img": "kek/f01.jpg",
+   "mode": "in",
+   "z": 1,
+   "x": 0.42,
+   "y": 0.55,
+   "label": "Replica in Kecksburg, built for TV"
+  },
+  {
+   "at": 67.6,
+   "img": "kbox/f06.jpg",
+   "mode": "out",
+   "tint": "dark",
+   "label": "Archive, file photo"
+  }
+ ],
+ "text": [
+  {
+   "at": 13.4,
+   "to": 18.2,
+   "head": "Headline, December 1965",
+   "body": "Unidentified flying object falls near Kecksburg. Army ropes off area"
+  },
+  {
+   "at": 20.2,
+   "to": 22.5,
+   "head": "Later edition",
+   "body": "Searchers fail to find object"
+  }
+ ],
+ "hits": [
+  7.1,
+  20.2,
+  25.2,
+  40.9,
+  45.1,
+  53.1,
+  65.2
+ ],
+ "punch": [
+  [
+   22.7,
+   25.1
+  ],
+  [
+   42.7,
+   46.4
+  ],
+  [
+   53.1,
+   54.2
+  ],
+  [
+   66.9,
+   69.8
+  ]
+ ],
+ "outro_shot": 7
+}
