@@ -14,7 +14,8 @@ from cover import make_cover
 WK = "/home/claude/partner/wk/"; FONTS = "/home/claude/partner/fonts/"
 W, H, FPS = 1080, 1920, 30
 LEAD, OUTRO = 0.5, 3.4
-PH = 1190                      # photo area height
+PH = H                         # photos fill the whole screen (Lodo, Dec 23)
+LUFS = -20                     # Lodo: the voice was far too loud at -14/-15
 spec = json.load(open(sys.argv[1])); os.chdir(os.path.dirname(os.path.abspath(sys.argv[1])))
 va, SR = sf.read("narr.wav"); assert SR == 44100 and va.ndim == 1
 WORDS = json.load(open("words.json"))
@@ -22,10 +23,10 @@ TALK = len(va) / SR
 TOTAL = LEAD + TALK + 0.25 + OUTRO
 N = int(TOTAL * FPS)
 A = lambda s: ImageFont.truetype(FONTS + "Anton-Regular.ttf", s)
-DJ = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 24)
+DJ = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 26)
 
 # ---------- cowboy ----------
-SC = 0.36
+SC = 0.235
 SP = cowboy.build(SC); sh, sw = SP[0][0][0].shape[:2]
 hop = SR / FPS
 env = np.zeros(N); cen = np.zeros(N)
@@ -52,18 +53,24 @@ for a, b in spec.get("punch", []):
 PUNCH = np.convolve(PUNCH, np.ones(5) / 5, "same")
 
 
+PADX, PADY = 60, 60
+sil = cv2.copyMakeBorder(SP[0][1][0][..., 3], PADY, PADY, PADX, PADX, cv2.BORDER_CONSTANT, value=0)
+SHADOW = cv2.convertScaleAbs(cv2.GaussianBlur(cv2.dilate(sil, np.ones((9, 9), np.uint8)), (0, 0), 13), alpha=0.8)
+
+
 def put_cowboy(fr, i):
+    """whole figure, small, bottom-left corner, soft dark halo so he reads on any photo"""
     t = i / FPS; s = SP[BL[i]][WI[i]][LV[i]]
-    z = 1 + 0.10 * PUNCH[i] + 0.006 * math.sin(t * 2.1); ang = 1.0 * math.sin(t * 1.3) + 1.6 * (slow[i] - 0.35)
+    z = 1 + 0.09 * PUNCH[i] + 0.005 * math.sin(t * 2.1); ang = 0.8 * math.sin(t * 1.3) + 1.3 * (slow[i] - 0.35)
     intro = min(max((t - 0.42) / 0.22, 0), 1); intro = 1 - (1 - intro) ** 3
-    M = cv2.getRotationMatrix2D((sw * 0.5, sh), ang, z)
-    M[0, 2] += -14; M[1, 2] += (H - sh + 6) - 7 * slow[i] + (1 - intro) * 700
-    y0 = H - sh - 130
-    M[1, 2] -= y0
-    o = cv2.warpAffine(s, M, (sw + 90, H - y0), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0))
-    roi = fr[y0:, :sw + 90]
-    inv = cv2.cvtColor(255 - o[..., 3], cv2.COLOR_GRAY2BGR)
-    fr[y0:, :sw + 90] = cv2.add(cv2.multiply(roi, inv, scale=1 / 255.0), o[..., :3])
+    x_, y_ = 6, H - sh + 4
+    y0 = y_ - 110; bw, bh = sw + 110, H - y0
+    M = cv2.getRotationMatrix2D((sw * 0.5, sh), ang, z); M[0, 2] += x_ - (1 - intro) * 650; M[1, 2] += y_ - y0 - 5 * slow[i]
+    roi = fr[y0:, :bw]
+    Ms = M.copy(); Ms[:, 2] -= M[:, :2] @ np.array([PADX, PADY]); 
+    shd = cv2.warpAffine(SHADOW, Ms, (bw, bh)); roi[:] = cv2.multiply(roi, cv2.cvtColor(255 - shd, cv2.COLOR_GRAY2BGR), scale=1 / 255.0)
+    o = cv2.warpAffine(s, M, (bw, bh), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0))
+    roi[:] = cv2.add(cv2.multiply(roi, cv2.cvtColor(255 - o[..., 3], cv2.COLOR_GRAY2BGR), scale=1 / 255.0), o[..., :3])
 
 
 # ---------- photos ----------
@@ -80,7 +87,11 @@ BASE = {}
 def base(s):
     k = (s["img"], s.get("tint"))
     if k not in BASE:
-        im = cv2.imread(WK + s["img"]); tint = s.get("tint")
+        im = cv2.imread(WK + s["img"])
+        if im.shape[1] < 1500:   # clean 2x upscale + light sharpen for full screen
+            im = cv2.fastNlMeansDenoisingColored(im, None, 9 if s.get('soft') else 3, 9 if s.get('soft') else 4, 5, 15)
+            im = cv2.resize(im, None, fx=2, fy=2, interpolation=cv2.INTER_LANCZOS4); im = im if s.get('soft') else cv2.addWeighted(im, 1.4, cv2.GaussianBlur(im, (0, 0), 2.2), -0.4, 0)
+        tint = s.get("tint")
         if tint in ("grey", "greydark"):
             g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY); im = cv2.cvtColor(g, cv2.COLOR_GRAY2BGR)
         if tint == "night":
@@ -89,14 +100,9 @@ def base(s):
         BASE[k] = im
     return BASE[k]
 
-fade = np.ones((PH, 1), np.float32); fade[-230:, 0] = np.linspace(1, 0, 230) ** 0.9
-FADE = np.repeat(np.repeat((fade * 255).astype(np.uint8), W, 1)[..., None], 3, 2)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 v = 1.0 - 0.55 * np.clip((((xx - W / 2) / W) ** 2 + ((yy - H * .42) / H) ** 2) * 1.7, 0, 1)
 VIG = np.repeat((v * 255).astype(np.uint8)[..., None], 3, 2)
-floor = np.zeros((H, W, 3), np.uint8)
-g = np.linspace(0, 1, H)[:, None]; floor[:] = np.stack([18 + 10 * g, 15 + 5 * g, 14 + 4 * g], -1).astype(np.uint8)
-glow = np.exp(-(((xx - 380) / 420) ** 2 + ((yy - 1500) / 380) ** 2)); floor = cv2.add(floor, (glow[..., None] * np.array([30, 62, 46])).astype(np.uint8))
 GR = [cv2.cvtColor(np.clip(rng.normal(9, 5, (H, W)), 0, 255).astype(np.uint8), cv2.COLOR_GRAY2BGR) for _ in range(5)]
 SH = spec["shots"]
 
@@ -112,7 +118,7 @@ def photo(fr, s, p):
     cx = min(max(fx * iw, vw / 2), iw - vw / 2); cy = min(max(fy * ih, vh / 2), ih - vh / 2)
     M = np.float32([[z, 0, W / 2 - cx * z], [0, z, PH / 2 - cy * z]])
     o = cv2.warpAffine(im, M, (W, PH), flags=cv2.INTER_CUBIC if z > 1.2 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
-    fr[:PH] = cv2.add(cv2.multiply(o, FADE, scale=1 / 255.0), cv2.multiply(fr[:PH], 255 - FADE, scale=1 / 255.0))
+    fr[:] = o
 
 
 LAY = {}
@@ -175,7 +181,7 @@ def outro(d):
 
 def frame(i):
     t = i / FPS; n = t - LEAD; end = LEAD + TALK + 0.25
-    fr = floor.copy()
+    fr = np.zeros((H, W, 3), np.uint8)
     j = max([k for k, s in enumerate(SH) if s["at"] <= max(n, SH[0]["at"])]); s = SH[j]
     t0 = s["at"]; t1 = SH[j + 1]["at"] if j + 1 < len(SH) else TALK + 0.25
     if t < end:
@@ -189,7 +195,7 @@ def frame(i):
         for x in spec.get("text", []):
             if x["at"] <= n < x["to"]: blit(fr, "h" + str(x["at"]), headline(x))
         c = credit(s["img"], s.get("label"))
-        blit(fr, "c" + c, lambda d: d.multiline_text((34, 188), c, font=DJ, fill=(240, 240, 240, 220), stroke_width=2, stroke_fill=(0, 0, 0, 220), spacing=6))
+        blit(fr, "c" + c, lambda d: d.multiline_text((34, 188), c, font=DJ, fill=(240, 240, 240, 220), stroke_width=3, stroke_fill=(0, 0, 0, 235), spacing=6))
         hd = any(x["at"] <= n < x["to"] for x in spec.get("text", []))
         for ci, ch in enumerate(CH):
             e = CH[ci + 1][0][1] if ci + 1 < len(CH) else ch[-1][2] + 0.3
@@ -233,7 +239,7 @@ make_cover(WK + spec["cover"]["img"], spec["cover"]["title"], "cover.jpg", sub=s
 cov = cv2.resize(cv2.imread("cover.jpg"), (W, H))
 if os.path.exists("frames.mp4"): os.remove("frames.mp4")
 P = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "voice.wav", "-i", "bed.wav",
-                      "-filter_complex", "[2:a]volume=0.5[b];[1:a][b]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]", "-map", "0:v", "-map", "[a]",
+                      "-filter_complex", "[2:a]volume=0.8[b];[1:a][b]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=" + str(LUFS) + ":TP=-3:LRA=11[a]", "-map", "0:v", "-map", "[a]",
                       "-c:v", "libx264", "-preset", "veryfast", "-b:v", "6M", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                       "-movflags", "+faststart", "frames.mp4"], stdin=subprocess.PIPE)
 for i in range(N):

@@ -12,10 +12,11 @@
    "at": 0,
    "img": "kfire/f06.jpg",
    "mode": "in",
-   "z": 1.5,
-   "x": 0.36,
-   "y": 0.72,
-   "label": "Fireball, file photo"
+   "z": 2.3,
+   "x": 0.33,
+   "y": 0.82,
+   "label": "Fireball, file photo",
+   "soft": true
   },
   {
    "at": 2.6,
@@ -24,7 +25,8 @@
    "z": 1.15,
    "x": 0.43,
    "y": 0.45,
-   "label": "Fireball, file photo"
+   "label": "Fireball, file photo",
+   "soft": true
   },
   {
    "at": 7.05,
@@ -86,8 +88,8 @@
   {
    "at": 30.8,
    "img": "ktruck/f00.jpg",
-   "mode": "left",
-   "x": 0.6,
+   "mode": "in",
+   "x": 0.76,
    "y": 0.5,
    "tint": "night",
    "label": "Flatbed, file photo"
@@ -103,18 +105,19 @@
   },
   {
    "at": 34.45,
-   "img": "kfire/f10.jpg",
+   "img": "kfire/f08.jpg",
    "mode": "in",
-   "z": 1.5,
-   "x": 0.12,
-   "y": 0.75,
-   "label": "Meteor, file photo"
+   "z": 1.25,
+   "x": 0.34,
+   "y": 0.42,
+   "label": "Meteor, file photo",
+   "soft": true
   },
   {
    "at": 36.95,
    "img": "nhq/f05.jpg",
    "mode": "in",
-   "x": 0.5,
+   "x": 0.42,
    "y": 0.4
   },
   {
@@ -129,7 +132,7 @@
    "at": 42.6,
    "img": "kfile/f05.jpg",
    "mode": "in",
-   "x": 0.4,
+   "x": 0.7,
    "y": 0.4,
    "label": "Old secret file, not from this case"
   },
@@ -189,7 +192,8 @@
    "z": 1.7,
    "x": 0.42,
    "y": 0.4,
-   "label": "Fireball, file photo"
+   "label": "Fireball, file photo",
+   "soft": true
   },
   {
    "at": 63.85,

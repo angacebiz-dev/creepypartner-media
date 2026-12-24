@@ -1,13 +1,13 @@
 """Tinfoil cowboy corner puppet (original character, Lodo Dec 23 2026: Canva media MAHemC8AXA4).
 build() -> (sprites, meta): sprites[blink][width_i][open_i] = premultiplied RGBA uint8, mouth 0..8 open levels.
-Source: assets/cowboy_full.png (2250x2550, stitched). Run directly to write a test sheet."""
+Source: assets/cowboy_full.png (2250x3375, stitched). Run directly to write a test sheet."""
 import os, sys
 import cv2, numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = next(p for p in (HERE + "/assets/cowboy_full.png", HERE + "/cowboy_full.png", "/home/claude/cow/cow_full.png") if os.path.exists(p))
 FX, FY = 760, 380            # face crop offset inside the full drawing
-CUT = 2500                   # keep a little of the jeans
+CUT = 3375                   # whole figure, hat to boots
 LEVELS, WIDTHS = 9, (0.72, 0.9, 1.08)
 MAXD = 58
 
@@ -17,7 +17,7 @@ def cutout():
     h, w = im.shape[:2]
     big = cv2.copyMakeBorder(im, 4, 4, 4, 4, cv2.BORDER_CONSTANT, value=(231, 231, 231))
     m = np.zeros((h + 10, w + 10), np.uint8)
-    for seed in [(1, 1), (w + 6, 1), (1, h // 2), (w + 6, h // 2), (1, h), (w + 6, h), (1680, 1700), (1160, h + 1), (1160, h - 40)]:
+    for seed in [(1, 1), (w + 6, 1), (1, h // 2), (w + 6, h // 2), (1, h), (w + 6, h), (1680, 1700), (1160, 2700), (1160, 2900)]:
         if m[seed[1] + 1, seed[0] + 1] == 0:
             px = big[seed[1], seed[0]].astype(int)
             if px.min() > 205:
