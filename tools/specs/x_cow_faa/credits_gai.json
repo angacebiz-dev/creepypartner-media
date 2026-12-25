@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "Nathans Overflow",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/138466381@N07/24134178832",
+  "pid": "24134178832",
+  "title": "Not sure who painted this"
+ },
+ "f01.jpg": {
+  "artist": "Rutger van der Maar",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83468718@N06/52376248924",
+  "pid": "52376248924",
+  "title": "Nancy - Arc H\u00e9r\u00e9"
+ },
+ "f02.jpg": {
+  "artist": "Jon_Callow_Images",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62195404@N07/5672965125",
+  "pid": "5672965125",
+  "title": "Face"
+ },
+ "f03.jpg": {
+  "artist": "Rutger van der Maar",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83468718@N06/52375282213",
+  "pid": "52375282213",
+  "title": "Nancy - Place Stanislas"
+ },
+ "f04.jpg": {
+  "artist": "Rutger van der Maar",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83468718@N06/52374112302",
+  "pid": "52374112302",
+  "title": "Nancy - Porte d'Or (northeast)"
+ },
+ "f05.jpg": {
+  "artist": "Rutger van der Maar",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83468718@N06/52376528740",
+  "pid": "52376528740",
+  "title": "Nancy - H\u00f4tel de Ville"
+ },
+ "f06.jpg": {
+  "artist": "Rutger van der Maar",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83468718@N06/52376593404",
+  "pid": "52376593404",
+  "title": "Nancy - Place Stanislas"
+ },
+ "f07.jpg": {
+  "artist": "Rutger van der Maar",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/83468718@N06/52375161432",
+  "pid": "52375161432",
+  "title": "Nancy - Place Stanislas"
+ }
+}

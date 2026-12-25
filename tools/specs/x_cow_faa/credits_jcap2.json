@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "Harris Walker",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/36121865@N03/3567661121",
+  "pid": "3567661121",
+  "title": "Capitol at Night"
+ },
+ "f01.jpg": {
+  "artist": "Chad Kainz",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75264768@N00/5255652899",
+  "pid": "5255652899",
+  "title": "The Rotunda, US Capitol"
+ },
+ "f02.jpg": {
+  "artist": "Kurtis Garbutt",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/25187937@N05/5292416377",
+  "pid": "5292416377",
+  "title": "Abe"
+ },
+ "f03.jpg": {
+  "artist": "Levon Avdoyan",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/190288309@N08/50856040291",
+  "pid": "50856040291",
+  "title": "Hope"
+ },
+ "f04.jpg": {
+  "artist": "Nicolas Raymond",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/82955120@N05/15953126535",
+  "pid": "15953126535",
+  "title": "Acrylic Capitol - Red White & Blue"
+ },
+ "f05.jpg": {
+  "artist": "Kevin Dooley",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12836528@N00/2901009189",
+  "pid": "2901009189",
+  "title": "The White House sleeps"
+ },
+ "f06.jpg": {
+  "artist": "Romain Pontida",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/105106606@N05/43224908782",
+  "pid": "43224908782",
+  "title": "The United States Capitol Building, Washington DC, USA"
+ },
+ "f07.jpg": {
+  "artist": "Vinoth Chandar",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/44345361@N06/4762595621",
+  "pid": "4762595621",
+  "title": "Washington Monument - Washington, DC. (Explored!)"
+ }
+}

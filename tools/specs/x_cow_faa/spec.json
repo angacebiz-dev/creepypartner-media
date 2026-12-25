@@ -1,0 +1,358 @@
+{
+ "id": "COW_FAA",
+ "cover": {
+  "img": "gtow/f03.jpg",
+  "title": "The day America quit flying",
+  "focus_y": 0.5,
+  "sub": "CREEPY PARTNER"
+ },
+ "comment": "Comment: hackers, robots or router?",
+ "shots": [
+  {
+   "at": 0,
+   "img": "gcal/f02.jpg",
+   "mode": "in",
+   "label": "File photo, January 2006",
+   "x": 0.7,
+   "y": 0.2,
+   "z": 1.15
+  },
+  {
+   "at": 2.38,
+   "img": "gtow/f03.jpg",
+   "mode": "in",
+   "label": "Atlanta control tower, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 4.36,
+   "img": "gair/f03.jpg",
+   "mode": "in",
+   "label": "Departures board, file photo",
+   "x": 0.3,
+   "y": 0.5
+  },
+  {
+   "at": 6.6,
+   "img": "gtar/f00.jpg",
+   "mode": "left",
+   "label": "Parked planes, file photo",
+   "x": 0.75,
+   "y": 0.6,
+   "z": 1.15
+  },
+  {
+   "at": 8.08,
+   "img": "gair/f00.jpg",
+   "mode": "in",
+   "label": "Pittsburgh airport, file photo"
+  },
+  {
+   "at": 9.75,
+   "img": "gterm/f00.jpg",
+   "mode": "in",
+   "label": "File photo"
+  },
+  {
+   "at": 12.0,
+   "img": "gplane/f05.jpg",
+   "mode": "right",
+   "label": "LaGuardia landings, long exposure, 2015",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 13.8,
+   "img": "gtar/f06.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 15.1,
+   "img": "gcal/f02.jpg",
+   "mode": "out",
+   "label": "File photo, January 2006",
+   "x": 0.55,
+   "y": 0.45
+  },
+  {
+   "at": 17.0,
+   "img": "gtow/f01.jpg",
+   "mode": "in",
+   "label": "Washington, D.C. control tower, file photo"
+  },
+  {
+   "at": 18.95,
+   "img": "gradar/f06.jpg",
+   "mode": "in",
+   "label": "Radar display, file photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 20.95,
+   "img": "gradar/f00.jpg",
+   "mode": "in",
+   "label": "Radar display, file photo",
+   "x": 0.52,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "at": 22.7,
+   "img": "gblue/f00.jpg",
+   "mode": "in",
+   "label": "Old crash screen, file photo",
+   "x": 0.4,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "at": 24.5,
+   "img": "gblue/f02.jpg",
+   "mode": "in",
+   "label": "Old crash screen, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 25.9,
+   "img": "gtow/f06.jpg",
+   "mode": "in",
+   "label": "Control tower, file photo",
+   "x": 0.75,
+   "y": 0.5
+  },
+  {
+   "at": 27.6,
+   "img": "gterm/f02.jpg",
+   "mode": "in",
+   "label": "Atlanta airport, file photo"
+  },
+  {
+   "at": 30.2,
+   "img": "grout/f05.jpg",
+   "mode": "in",
+   "label": "Network gear, file photo",
+   "x": 0.5
+  },
+  {
+   "at": 31.2,
+   "img": "gai/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.38,
+   "y": 0.4
+  },
+  {
+   "at": 32.95,
+   "img": "grout/f01.jpg",
+   "mode": "in",
+   "label": "Network gear, file photo",
+   "x": 0.6
+  },
+  {
+   "at": 34.65,
+   "img": "gark/f00.jpg",
+   "mode": "in",
+   "label": "Water tower, file photo",
+   "y": 0.4
+  },
+  {
+   "at": 36.85,
+   "img": "jcap2/f06.jpg",
+   "mode": "in",
+   "label": "U.S. Capitol, Washington"
+  },
+  {
+   "at": 38.55,
+   "img": "grout/f00.jpg",
+   "mode": "in",
+   "label": "Network gear, file photo"
+  },
+  {
+   "at": 41.0,
+   "img": "jspy/f04.jpg",
+   "mode": "in",
+   "label": "File photo, not him",
+   "x": 0.47
+  },
+  {
+   "at": 43.1,
+   "img": "grout/f02.jpg",
+   "mode": "in",
+   "label": "Network gear, file photo",
+   "x": 0.5
+  },
+  {
+   "at": 45.7,
+   "img": "grout/f04.jpg",
+   "mode": "left",
+   "label": "Network gear, file photo",
+   "x": 0.5
+  },
+  {
+   "at": 49.1,
+   "img": "gtow/f04.jpg",
+   "mode": "in",
+   "label": "Atlanta airport, file photo",
+   "x": 0.3,
+   "y": 0.6
+  },
+  {
+   "at": 50.8,
+   "img": "gradar/f06.jpg",
+   "mode": "out",
+   "label": "Radar display, file photo",
+   "x": 0.4,
+   "y": 0.6,
+   "z": 1.4
+  },
+  {
+   "at": 53.05,
+   "img": "gterm/f01.jpg",
+   "mode": "in",
+   "label": "Airport, file photo",
+   "x": 0.4
+  },
+  {
+   "at": 55.6,
+   "img": "gblue/f03.jpg",
+   "mode": "in",
+   "label": "Old crash screen, file photo",
+   "x": 0.3,
+   "y": 0.45
+  },
+  {
+   "at": 58.2,
+   "img": "gplane/f03.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.5
+  },
+  {
+   "at": 59.3,
+   "img": "jspy/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.55
+  },
+  {
+   "at": 61.05,
+   "img": "jspy/f04.jpg",
+   "mode": "in",
+   "label": "File photo, not him",
+   "x": 0.47,
+   "z": 1.3
+  },
+  {
+   "at": 62.0,
+   "img": "grout/f00.jpg",
+   "mode": "in",
+   "label": "Network gear, file photo",
+   "x": 0.4,
+   "z": 1.35
+  },
+  {
+   "at": 62.85,
+   "img": "gark/f00.jpg",
+   "mode": "out",
+   "label": "Water tower, file photo",
+   "y": 0.45,
+   "z": 1.25
+  },
+  {
+   "at": 64.7,
+   "img": "gsky/f06.jpg",
+   "mode": "in",
+   "label": "Empty sky, file photo",
+   "x": 0.4
+  },
+  {
+   "at": 66.65,
+   "img": "gtow/f03.jpg",
+   "mode": "in",
+   "label": "Atlanta control tower, file photo",
+   "z": 1.2
+  },
+  {
+   "at": 67.9,
+   "img": "gai/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.38,
+   "y": 0.4,
+   "z": 1.15
+  },
+  {
+   "at": 69.3,
+   "img": "grout/f01.jpg",
+   "mode": "in",
+   "label": "Network gear, file photo",
+   "x": 0.6,
+   "z": 1.3
+  },
+  {
+   "at": 71.0,
+   "img": "gair/f00.jpg",
+   "mode": "in",
+   "label": "Pittsburgh airport, file photo",
+   "z": 1.2
+  }
+ ],
+ "text": [
+  {
+   "at": 17.0,
+   "to": 20.9,
+   "head": "Tuesday, Nov 10",
+   "body": "AI tool goes to all 22 centers"
+  },
+  {
+   "at": 22.7,
+   "to": 25.85,
+   "head": "Thursday, Nov 12",
+   "body": "Microsoft goes down"
+  },
+  {
+   "at": 25.9,
+   "to": 27.55,
+   "head": "Friday, Nov 13",
+   "body": "The planes stop"
+  },
+  {
+   "at": 43.1,
+   "to": 44.9,
+   "head": "FAA chief, to Congress",
+   "body": "\u201cHe ultimately forced it through\u201d"
+  }
+ ],
+ "hits": [
+  0.42,
+  6.7,
+  17.0,
+  22.7,
+  25.9,
+  34.7,
+  43.1,
+  65.3
+ ],
+ "punch": [
+  [
+   27.6,
+   29.6
+  ],
+  [
+   44.9,
+   45.6
+  ],
+  [
+   69.4,
+   70.7
+  ]
+ ],
+ "outro_shot": 4
+}

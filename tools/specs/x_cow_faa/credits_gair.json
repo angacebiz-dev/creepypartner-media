@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "John Marino",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41024343@N00/5938345393",
+  "pid": "5938345393",
+  "title": "Pittsburgh Airport"
+ },
+ "f01.jpg": {
+  "artist": "shankar s.",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/77742560@N06/7121137697",
+  "pid": "7121137697",
+  "title": "Bangkok Suvarnabhumi airport arrivals concourse"
+ },
+ "f02.jpg": {
+  "artist": "Anthony Ador\u00e9",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/204415310@N04/55188844504",
+  "pid": "55188844504",
+  "title": "Confessions to the Empty Chair \u2014 The World Did Not Arrive Untouched"
+ },
+ "f03.jpg": {
+  "artist": "Stuart Geiger",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/61256072@N00/4337157503",
+  "pid": "4337157503",
+  "title": "Departures Board"
+ },
+ "f04.jpg": {
+  "artist": "Robert Sullivan",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/47430793@N08/5432048085",
+  "pid": "5432048085",
+  "title": "Dassault \"Mirage\" IV-01 prototype"
+ },
+ "f05.jpg": {
+  "artist": "Tom Page",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/73422480@N00/5798020582",
+  "pid": "5798020582",
+  "title": "Waiting for the BX/OZ8105..."
+ },
+ "f06.jpg": {
+  "artist": "Robert Sullivan",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/47430793@N08/5430574082",
+  "pid": "5430574082",
+  "title": "Dassault \"Mirage\" IV-01 prototype"
+ }
+}

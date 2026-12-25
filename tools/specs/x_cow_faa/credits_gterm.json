@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "Sergei Gussev",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/133200397@N03/49400217767",
+  "pid": "49400217767",
+  "title": "Long tunnel with moving walkways and illuminated walls in Frankfurt Airport, Hes"
+ },
+ "f01.jpg": {
+  "artist": "Becky Stern",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23243094@N00/2670903416",
+  "pid": "2670903416",
+  "title": "Taipei airport"
+ },
+ "f02.jpg": {
+  "artist": "Quinn Daedal",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53326337@N00/3368220220",
+  "pid": "3368220220",
+  "title": "Atlanta airport"
+ },
+ "f03.jpg": {
+  "artist": "Bradley Gordon",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/13951072@N00/2185063355",
+  "pid": "2185063355",
+  "title": "busy"
+ },
+ "f04.jpg": {
+  "artist": "Warren LeMay",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/59081381@N03/48589311657",
+  "pid": "48589311657",
+  "title": "Hallway, Saarinen Wing, TWA Hotel, John F. Kennedy International Airport, Jamaic"
+ },
+ "f05.jpg": {
+  "artist": "Warren LeMay",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/59081381@N03/48589179661",
+  "pid": "48589179661",
+  "title": "Hallway, Saarinen Wing, TWA Hotel, John F. Kennedy International Airport, Jamaic"
+ },
+ "f06.jpg": {
+  "artist": "Warren LeMay",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/59081381@N03/48589309837",
+  "pid": "48589309837",
+  "title": "Hallway, Saarinen Wing, TWA Hotel, John F. Kennedy International Airport, Jamaic"
+ },
+ "f07.jpg": {
+  "artist": "Warren LeMay",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/59081381@N03/48589168361",
+  "pid": "48589168361",
+  "title": "Hallway, Saarinen Wing, TWA Hotel, John F. Kennedy International Airport, Jamaic"
+ }
+}
