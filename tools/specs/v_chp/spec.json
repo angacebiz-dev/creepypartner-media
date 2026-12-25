@@ -1,0 +1,30 @@
+{
+ "id": "CheesmanPark",
+ "title_top": "CHEESMAN PARK, DENVER",
+ "speed": 0.88,
+ "cover": {"img": "chp/f04.jpg", "title": "This park is still full of graves", "focus_y": 0.5},
+ "comment": "COMMENT 'REST EASY'",
+ "lines": [
+  {"id": "hook", "text": "Denver built this park on top of a cemetery. And they never finished moving the bodies.",
+   "shots": [{"img": "chp/f15.jpg", "mode": "in", "tint": "dark"}, {"img": "chp/f02.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l1", "text": "This is Cheesman Park. In the eighteen fifties, it was the city cemetery. Many of the graves held the poor, and people nobody ever came to claim.",
+   "shots": [{"img": "chp/f00.jpg", "mode": "in", "tint": "grey"}, {"img": "chp/f06.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l2", "text": "In eighteen ninety, Congress let Denver turn it into a park. In March eighteen ninety three, an undertaker named E. P. McGovern got the job of moving the dead, at a dollar ninety for every coffin.",
+   "shots": [{"img": "chp/f01.jpg", "mode": "pan", "tint": "dark"}, {"img": "chp/f13.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l3", "text": "The new boxes were tiny. One foot by three and a half feet. The Denver Republican reported bodies hacked apart to fit, and called it the work of ghouls.",
+   "hit": true,
+   "shots": [{"img": "chp/f03.jpg", "mode": "in", "tint": "dark"}, {"img": "chp/f05.jpg", "mode": "pan", "tint": "night"}]},
+  {"id": "l4", "text": "Open graves lined the edge of the cemetery. The paper said the remains were trampled into the ground, like rejected junk.",
+   "shots": [{"img": "chp/f15.jpg", "mode": "pan", "tint": "night"}, {"img": "chp/f19.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l5", "text": "Within a week, the mayor fired him. Nobody was hired to finish. The city leveled the land, and planted grass.",
+   "pause": 0.3,
+   "shots": [{"img": "chp/f12.jpg", "mode": "pan", "tint": "dark"}, {"img": "chp/f00.jpg", "mode": "up", "tint": "dark"}]},
+  {"id": "l6", "text": "The Denver Public Library estimates two to five thousand graves were never moved. In two thousand eight, workers at the Botanic Gardens next door dug up bones, and pieces of coffins.",
+   "shots": [{"img": "chp/f06.jpg", "mode": "in", "tint": "night"}, {"img": "chp/f01.jpg", "mode": "in", "tint": "grey"}]},
+  {"id": "l7", "text": "People who picnic here say they feel a strange sadness. Some say they see children playing at dusk, who vanish.",
+   "pause": 0.3,
+   "shots": [{"img": "chp/f13.jpg", "mode": "in", "tint": "night"}, {"img": "chp/f04.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "end", "text": "They're still under the grass. Comment rest easy, for the ones Denver left behind.",
+   "shots": [{"img": "chp/f02.jpg", "mode": "in", "tint": "night"}]}
+ ]
+}
