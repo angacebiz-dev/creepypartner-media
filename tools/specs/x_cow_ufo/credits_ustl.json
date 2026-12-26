@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "Michael Gaylard",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/16564965@N04/53880515471",
+  "pid": "53880515471",
+  "title": "F-117 Nighthawk"
+ },
+ "f01.jpg": {
+  "artist": "Bill McMannis",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/98154849@N02/53194947051",
+  "pid": "53194947051",
+  "title": "Lockheed F-117 Nighthawk Stealth Fighter Bomber"
+ },
+ "f02.jpg": {
+  "artist": "C Thomas",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/39850030@N04/4870206699",
+  "pid": "4870206699",
+  "title": "img014"
+ },
+ "f03.jpg": {
+  "artist": "Michael Gaylard",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/16564965@N04/53880515631",
+  "pid": "53880515631",
+  "title": "F-117 Nighthawk"
+ },
+ "f04.jpg": {
+  "artist": "Robert Sullivan",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/47430793@N08/15400918696",
+  "pid": "15400918696",
+  "title": "Lockheed F-117 \"Nighthawks\" during a sortie over the Antelope Valley"
+ },
+ "f05.jpg": {
+  "artist": "Robert Sullivan",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/47430793@N08/45675386195",
+  "pid": "45675386195",
+  "title": "Lockheed F-117 \"Nighthawk\""
+ },
+ "f06.jpg": {
+  "artist": "Michael Gaylard",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/16564965@N04/54276811781",
+  "pid": "54276811781",
+  "title": "F-117 Nighthawk"
+ }
+}

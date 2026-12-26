@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/423497823",
+  "pid": "423497823",
+  "title": "Nevada State Route 305 Between Battle Mountain and Austin, Nevada"
+ },
+ "f01.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/2378740765",
+  "pid": "2378740765",
+  "title": "Elko Sunset, Interstate 80, Elko, Nevada"
+ },
+ "f02.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/423497631",
+  "pid": "423497631",
+  "title": "Nevada State Route 305 Between Battle Mountain and Austin, Nevada"
+ },
+ "f03.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/487188237",
+  "pid": "487188237",
+  "title": "Interstate 80 Near Mill City, Nevada"
+ },
+ "f04.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/2378610093",
+  "pid": "2378610093",
+  "title": "Exit 360 Moor, Interstate 80, Nevada"
+ },
+ "f05.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/1937018170",
+  "pid": "1937018170",
+  "title": "Interstate 80, Eureka County, Nevada"
+ },
+ "f06.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/2378565825",
+  "pid": "2378565825",
+  "title": "Exit 333, Deeth Star Valley, Interstate 80, Nevada"
+ }
+}

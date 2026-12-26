@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "Photo Cindy",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/13631562@N00/5937912123",
+  "pid": "5937912123",
+  "title": "The Nugget"
+ },
+ "f01.jpg": {
+  "artist": "Jason Kuffer",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/44072707@N00/2296889279",
+  "pid": "2296889279",
+  "title": "Smith's"
+ },
+ "f02.jpg": {
+  "artist": "Michael Beaton",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65822993@N05/26407033981",
+  "pid": "26407033981",
+  "title": "LOS ANGELES, CALIFORNIA 31"
+ },
+ "f03.jpg": {
+  "artist": "Sarah Stierch",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/7633518@N08/53209324453",
+  "pid": "53209324453",
+  "title": "Elmer's"
+ },
+ "f04.jpg": {
+  "artist": "Eden, Janine and Jim",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/10485077@N06/26146860319",
+  "pid": "26146860319",
+  "title": "Vazac Neon"
+ },
+ "f05.jpg": {
+  "artist": "Calgary Reviews",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/51930963@N02/8597246970",
+  "pid": "8597246970",
+  "title": "20130327-027-of-365"
+ },
+ "f06.jpg": {
+  "artist": "Eden, Janine and Jim",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/10485077@N06/51941891372",
+  "pid": "51941891372",
+  "title": "The Hard Swallow"
+ }
+}

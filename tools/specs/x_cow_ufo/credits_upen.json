@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "La Citta Vita",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/49539505@N04/6040339754",
+  "pid": "6040339754",
+  "title": "Pentagon, aerial"
+ },
+ "f01.jpg": {
+  "artist": "Wiyre Media",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/135095744@N04/44579666601",
+  "pid": "44579666601",
+  "title": "The Pentagon"
+ },
+ "f02.jpg": {
+  "artist": "Bart Everson",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/11018968@N00/32141130942",
+  "pid": "32141130942",
+  "title": "Pentagon"
+ },
+ "f03.jpg": {
+  "artist": "Wiyre Media",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/135095744@N04/30709239768",
+  "pid": "30709239768",
+  "title": "The Pentagon"
+ },
+ "f04.jpg": {
+  "artist": "Arlington County",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/38511994@N07/29319815695",
+  "pid": "29319815695",
+  "title": "Arlington County, as seen from the air"
+ },
+ "f05.jpg": {
+  "artist": "Arlington County",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/38511994@N07/29319814575",
+  "pid": "29319814575",
+  "title": "Arlington County, as seen from the air"
+ },
+ "f06.jpg": {
+  "artist": "La Citta Vita",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/49539505@N04/6046048684",
+  "pid": "6046048684",
+  "title": "Aerial, Washinton DC"
+ }
+}

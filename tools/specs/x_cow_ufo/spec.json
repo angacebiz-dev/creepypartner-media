@@ -1,0 +1,344 @@
+{
+ "id": "COW_UFO",
+ "cover": {
+  "img": "ustl/f05.jpg",
+  "title": "They faked UFOs to hide this",
+  "focus_y": 0.5,
+  "sub": "CREEPY PARTNER"
+ },
+ "comment": "Comment: then, now or both?",
+ "shots": [
+  {
+   "at": 0,
+   "img": "ubar/f04.jpg",
+   "mode": "in",
+   "label": "File photo, not the bar in the story",
+   "x": 0.15,
+   "y": 0.5
+  },
+  {
+   "at": 2.5,
+   "img": "uwarn/f00.jpg",
+   "mode": "in",
+   "label": "Restricted area sign, file photo",
+   "x": 0.33,
+   "y": 0.5
+  },
+  {
+   "at": 4.6,
+   "img": "uinn/f04.jpg",
+   "mode": "in",
+   "label": "Rachel, Nevada, near Area 51",
+   "x": 0.72,
+   "y": 0.5
+  },
+  {
+   "at": 6.6,
+   "img": "uinn/f05.jpg",
+   "mode": "right",
+   "label": "A bar in Rachel, Nevada, file photo",
+   "x": 0.3,
+   "y": 0.5
+  },
+  {
+   "at": 9.2,
+   "img": "usau/f06.jpg",
+   "mode": "in",
+   "label": "Flying saucer photo, not the colonel's",
+   "x": 0.62,
+   "y": 0.5,
+   "z": 1.3
+  },
+  {
+   "at": 11.5,
+   "img": "uinn/f06.jpg",
+   "mode": "in",
+   "label": "A bar in Rachel, Nevada, file photo",
+   "x": 0.35,
+   "y": 0.5
+  },
+  {
+   "at": 13.2,
+   "img": "usign/f05.jpg",
+   "mode": "in",
+   "label": "Extraterrestrial Highway, Nevada",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 14.85,
+   "img": "uufo/f00.jpg",
+   "mode": "in",
+   "label": "Altered photo, not the colonel's",
+   "x": 0.6,
+   "y": 0.4
+  },
+  {
+   "at": 17.1,
+   "img": "jspy/f04.jpg",
+   "mode": "in",
+   "label": "File photo, not him",
+   "x": 0.47
+  },
+  {
+   "at": 18.9,
+   "img": "upen/f03.jpg",
+   "mode": "in",
+   "label": "The Pentagon",
+   "x": 0.5,
+   "y": 0.55
+  },
+  {
+   "at": 21.9,
+   "img": "jfile/f01.jpg",
+   "mode": "in",
+   "label": "Old secret file, not from this case",
+   "x": 0.6,
+   "y": 0.35
+  },
+  {
+   "at": 24.0,
+   "img": "ustl/f01.jpg",
+   "mode": "in",
+   "label": "F-117 stealth fighter",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 26.9,
+   "img": "usign/f04.jpg",
+   "mode": "in",
+   "label": "Rachel, Nevada, near Area 51",
+   "x": 0.7,
+   "y": 0.5
+  },
+  {
+   "at": 29.2,
+   "img": "udes/f03.jpg",
+   "mode": "in",
+   "label": "Night sky, file photo",
+   "soft": true
+  },
+  {
+   "at": 30.7,
+   "img": "ustl/f05.jpg",
+   "mode": "in",
+   "label": "F-117 stealth fighter",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 32.5,
+   "img": "jspy/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.55
+  },
+  {
+   "at": 34.4,
+   "img": "jfile/f00.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.33,
+   "y": 0.5
+  },
+  {
+   "at": 36.0,
+   "img": "usau/f05.jpg",
+   "mode": "in",
+   "label": "Flying saucer photo, not the colonel's",
+   "x": 0.68,
+   "y": 0.35,
+   "z": 1.25
+  },
+  {
+   "at": 38.3,
+   "img": "uinn/f00.jpg",
+   "mode": "in",
+   "label": "Rachel, Nevada, near Area 51",
+   "x": 0.62,
+   "y": 0.5,
+   "z": 1.25
+  },
+  {
+   "at": 40.4,
+   "img": "udes/f02.jpg",
+   "mode": "in",
+   "label": "Night sky, file photo",
+   "x": 0.6,
+   "soft": true
+  },
+  {
+   "at": 42.3,
+   "img": "jspy/f03.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.5,
+   "y": 0.45
+  },
+  {
+   "at": 44.2,
+   "img": "usau/f06.jpg",
+   "mode": "out",
+   "label": "Flying saucer photo, not the colonel's",
+   "x": 0.62,
+   "y": 0.5,
+   "z": 1.7
+  },
+  {
+   "at": 45.5,
+   "img": "jspy/f02.jpg",
+   "mode": "out",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.55,
+   "z": 1.3
+  },
+  {
+   "at": 48.4,
+   "img": "upen/f01.jpg",
+   "mode": "in",
+   "label": "The Pentagon",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 50.15,
+   "img": "kbox/f06.jpg",
+   "mode": "in",
+   "label": "Archive, file photo"
+  },
+  {
+   "at": 52.0,
+   "img": "kbox/f02.jpg",
+   "mode": "in",
+   "label": "Archive, file photo"
+  },
+  {
+   "at": 54.3,
+   "img": "usign/f02.jpg",
+   "mode": "in",
+   "label": "Extraterrestrial Highway, Nevada",
+   "x": 0.45,
+   "y": 0.45
+  },
+  {
+   "at": 56.7,
+   "img": "upen/f04.jpg",
+   "mode": "left",
+   "label": "The Pentagon",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 59.2,
+   "img": "jfile/f01.jpg",
+   "mode": "out",
+   "label": "Old secret file, not from this case",
+   "x": 0.7,
+   "y": 0.25,
+   "z": 1.35
+  },
+  {
+   "at": 61.05,
+   "img": "udoc/f00.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.25,
+   "y": 0.55,
+   "z": 1.2
+  },
+  {
+   "at": 62.7,
+   "img": "unv/f00.jpg",
+   "mode": "in",
+   "label": "Nevada highway, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 63.8,
+   "img": "uinn/f01.jpg",
+   "mode": "in",
+   "label": "Rachel, Nevada, near Area 51",
+   "x": 0.33,
+   "y": 0.5
+  },
+  {
+   "at": 66.0,
+   "img": "upen/f05.jpg",
+   "mode": "in",
+   "label": "The Pentagon",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 67.9,
+   "img": "ustl/f04.jpg",
+   "mode": "in",
+   "label": "F-117 stealth fighter",
+   "x": 0.45,
+   "y": 0.4
+  },
+  {
+   "at": 69.45,
+   "img": "usau/f00.jpg",
+   "mode": "in",
+   "label": "Flying saucer photo, not the colonel's",
+   "x": 0.9,
+   "y": 0.3,
+   "z": 1.2
+  },
+  {
+   "at": 70.65,
+   "img": "unv/f01.jpg",
+   "mode": "in",
+   "label": "Nevada, file photo",
+   "x": 0.5
+  }
+ ],
+ "text": [
+  {
+   "at": 24.0,
+   "to": 26.8,
+   "head": "What they were hiding",
+   "body": "The stealth fighter"
+  },
+  {
+   "at": 40.45,
+   "to": 42.2,
+   "head": "The fake program",
+   "body": "Yankee Blue"
+  }
+ ],
+ "hits": [
+  3.46,
+  10.3,
+  16.4,
+  24.2,
+  41.2,
+  44.8,
+  58.3,
+  68.7
+ ],
+ "punch": [
+  [
+   5.7,
+   6.5
+  ],
+  [
+   28.1,
+   29.2
+  ],
+  [
+   44.2,
+   45.4
+  ],
+  [
+   69.4,
+   71.4
+  ]
+ ],
+ "outro_shot": 2
+}
