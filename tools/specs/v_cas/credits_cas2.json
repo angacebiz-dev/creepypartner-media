@@ -1,0 +1,42 @@
+{
+ "f00.jpg": {
+  "artist": "Dan Lundberg",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/9508280@N07/14081640638",
+  "pid": "14081640638",
+  "title": "20140422_St Augustine_7477 Castillo de San Marcos"
+ },
+ "f01.jpg": {
+  "artist": "Dan Lundberg",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/9508280@N07/14264964661",
+  "pid": "14264964661",
+  "title": "20140422_St Augustine_7490 Castillo de San Marcos"
+ },
+ "f02.jpg": {
+  "artist": "Craig Stanfill",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/35331737@N03/41175734642",
+  "pid": "41175734642",
+  "title": "Powder Room"
+ },
+ "f03.jpg": {
+  "artist": "Jared",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/93283041@N00/13545065245",
+  "pid": "13545065245",
+  "title": "St. Augustine - Castillo de San Marcos National Monument - The Powder Room - Me"
+ },
+ "f04.jpg": {
+  "artist": "Jared",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/93283041@N00/13545385684",
+  "pid": "13545385684",
+  "title": "St. Augustine - Castillo de San Marcos National Monument - The Powder Room - Eri"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "CastilloSanMarcos",
+ "title_top": "CASTILLO DE SAN MARCOS, FLORIDA",
+ "speed": 0.88,
+ "cover": {
+  "img": "cas2/f02.jpg",
+  "title": "They opened a sealed room in this fort",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'ANIMAL BONES' OR 'DOLORES'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In eighteen thirty three, soldiers opened a sealed room inside this fort. What they found started a legend that never died.",
+   "shots": [
+    {
+     "img": "cas/f25.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "cas2/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "This is the Castillo de San Marcos, in Saint Augustine, Florida. Spain broke ground in sixteen seventy two, and built it from coquina: stone made of billions of tiny shells.",
+   "shots": [
+    {
+     "img": "cas/f15.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "cas/f17.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "In seventeen oh two, English forces laid siege for fifty one days. The town around it burned. The fort held.",
+   "shots": [
+    {
+     "img": "cas2/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "cas/f23.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "One room, the old powder magazine, was built in sixteen seventy five. It was too damp for gunpowder. During that siege it became a trash pit, and later, it was sealed shut.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "cas2/f02.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "cas/f16.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "The legend says what the soldiers found: two skeletons, chained to the wall. The colonel's wife, Dolores, and the captain she loved, walled in alive. And the smell of her perfume.",
+   "shots": [
+    {
+     "img": "cas/f18.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "cas/f21.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Ghost stories say she still walks here, in a white dress.",
+   "pause": 0.3,
+   "shots": [
+    {
+     "img": "cas/f22.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "But the National Park Service says the bones found in that room were animal bones. Trash, from the siege. The story of the buried lovers grew out of them.",
+   "shots": [
+    {
+     "img": "cas/f24.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "cas2/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "The room is still there. Empty, at the end of a crawl tunnel about three feet high. The fort is a national monument, and you can visit.",
+   "pause": 0.3,
+   "shots": [
+    {
+     "img": "cas/f05.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "cas/f07.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "So who do you believe? Comment animal bones, or Dolores.",
+   "shots": [
+    {
+     "img": "cas/f00.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
