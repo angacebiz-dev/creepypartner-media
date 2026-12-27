@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Tristan Ferne",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/89056504@N00/6959742599",
+  "pid": "6959742599",
+  "title": "Roman street at night"
+ },
+ "f01.jpg": {
+  "artist": "Rob DiCaterino",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/25030443@N03/38666100755",
+  "pid": "38666100755",
+  "title": "Route 3 at night, Clifton, NJ 10/21/17"
+ },
+ "f02.jpg": {
+  "artist": "Rob Faulkner",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/45953381@N05/16748015297",
+  "pid": "16748015297",
+  "title": "Vicar Lane Light Trails"
+ },
+ "f03.jpg": {
+  "artist": "Tiomax80",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/69062568@N02/16938892672",
+  "pid": "16938892672",
+  "title": "Night rush."
+ },
+ "f04.jpg": {
+  "artist": "Nelo Hotsuma",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/63122283@N06/10745242195",
+  "pid": "10745242195",
+  "title": "MOAR cars!"
+ },
+ "f05.jpg": {
+  "artist": "Nan Palmero",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/97402086@N00/7866150304",
+  "pid": "7866150304",
+  "title": "Michigan Avenue Lights"
+ }
+}

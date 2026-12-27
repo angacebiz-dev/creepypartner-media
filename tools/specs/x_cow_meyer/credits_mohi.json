@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Reina Findley",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/90403972@N00/52134913559",
+  "pid": "52134913559",
+  "title": "Grove City Police Ford Police Interceptor Utility - Ohio"
+ },
+ "f01.jpg": {
+  "artist": "Steven Miller",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12508217@N08/4984296534",
+  "pid": "4984296534",
+  "title": "Grove City Public Library"
+ },
+ "f02.jpg": {
+  "artist": "Reina Findley",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/90403972@N00/52134695598",
+  "pid": "52134695598",
+  "title": "Grove City Police Ford Police Interceptor Utility - Ohio"
+ },
+ "f03.jpg": {
+  "artist": "Reina Findley",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/90403972@N00/51905511257",
+  "pid": "51905511257",
+  "title": "Grove City Police Ford Police Interceptor Utility - Ohio"
+ },
+ "f04.jpg": {
+  "artist": "Steven Miller",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12508217@N08/29564018911",
+  "pid": "29564018911",
+  "title": "Grove City Library"
+ },
+ "f05.jpg": {
+  "artist": "Reina Findley",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/90403972@N00/51906798604",
+  "pid": "51906798604",
+  "title": "Grove City Police Command Post Workhorse Stepvan - Ohio"
+ }
+}

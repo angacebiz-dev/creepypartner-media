@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Lari Koponen",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/130723024@N03/24507620403",
+  "pid": "24507620403",
+  "title": "Fresh pressed blood orange juice"
+ },
+ "f01.jpg": {
+  "artist": "Isaac Wedin",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/48889038283@N01/4644774263",
+  "pid": "4644774263",
+  "title": "Glass of red stuff"
+ },
+ "f02.jpg": {
+  "artist": "Maarten Takens",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/35742910@N05/5586396758",
+  "pid": "5586396758",
+  "title": "69/365 Gravity is out of order !"
+ },
+ "f03.jpg": {
+  "artist": "U.S. Department of Agriculture",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41284017@N08/28963014995",
+  "pid": "28963014995",
+  "title": "20160812-AMS-LSC-0169"
+ },
+ "f04.jpg": {
+  "artist": "Dan DeLuca",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/19257752@N00/4847889379",
+  "pid": "4847889379",
+  "title": "Modern-Art"
+ },
+ "f05.jpg": {
+  "artist": "Esther Spektor",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41890366@N03/5645121648",
+  "pid": "5645121648",
+  "title": "The Juice of Life."
+ }
+}

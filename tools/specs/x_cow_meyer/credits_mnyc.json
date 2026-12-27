@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Vlad Podvorny",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/47717671@N05/32376287030",
+  "pid": "32376287030",
+  "title": "NYC Skyline"
+ },
+ "f01.jpg": {
+  "artist": "Davy Landman",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/15439869@N03/6978329664",
+  "pid": "6978329664",
+  "title": "New York City-030 Manhattan Skyline"
+ },
+ "f02.jpg": {
+  "artist": "Bradley  Weber",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41294655@N00/29830596164",
+  "pid": "29830596164",
+  "title": "Manhattan from the Rock"
+ },
+ "f03.jpg": {
+  "artist": "Smith6612",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/91355143@N05/41050816891",
+  "pid": "41050816891",
+  "title": "Manhattan Skyline from SIXTY LES"
+ },
+ "f04.jpg": {
+  "artist": "snorpey",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/34667924@N08/6157197739",
+  "pid": "6157197739",
+  "title": "Manhattan at Night"
+ },
+ "f05.jpg": {
+  "artist": "snorpey",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/34667924@N08/6157198139",
+  "pid": "6157198139",
+  "title": "Manhattan at Night"
+ }
+}

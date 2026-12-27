@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Les Chatfield",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/61132483@N00/3665949674",
+  "pid": "3665949674",
+  "title": "Workshop"
+ },
+ "f01.jpg": {
+  "artist": "Gauthier Delecroix",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131814204@N04/49638290807",
+  "pid": "49638290807",
+  "title": "Repair center"
+ },
+ "f02.jpg": {
+  "artist": "Claire Thompson",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8102700@N02/5578268685",
+  "pid": "5578268685",
+  "title": "Kids' Garage"
+ },
+ "f03.jpg": {
+  "artist": "Mussi Katz",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/52775988@N00/55608017813",
+  "pid": "55608017813",
+  "title": "Hardware shop packed with steel wire rope coils, chains and chain hoists in Tala"
+ },
+ "f04.jpg": {
+  "artist": "Michael Coghlan",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/89165847@N00/11201533925",
+  "pid": "11201533925",
+  "title": "Carpentry Workshop"
+ },
+ "f05.jpg": {
+  "artist": "Les Chatfield",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/61132483@N00/7474603028",
+  "pid": "7474603028",
+  "title": "In my workshop"
+ }
+}

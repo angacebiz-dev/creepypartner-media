@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "A Disappearing Act",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/29442760@N00/29556981184",
+  "pid": "29556981184",
+  "title": "Underground City"
+ },
+ "f01.jpg": {
+  "artist": "Darron Birgenheier",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/28502132@N05/11146902294",
+  "pid": "11146902294",
+  "title": "Of the Playa We Speak"
+ },
+ "f02.jpg": {
+  "artist": "Gauthier Delecroix",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131814204@N04/52223759843",
+  "pid": "52223759843",
+  "title": "Tomorrow Never Knows"
+ },
+ "f03.jpg": {
+  "artist": "Gauthier Delecroix",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131814204@N04/52492260413",
+  "pid": "52492260413",
+  "title": "Ready to disappear"
+ },
+ "f04.jpg": {
+  "artist": "Gauthier Delecroix",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131814204@N04/52978302835",
+  "pid": "52978302835",
+  "title": "Shining at the door step"
+ },
+ "f05.jpg": {
+  "artist": "Gauthier Delecroix",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131814204@N04/51633754077",
+  "pid": "51633754077",
+  "title": "The gallery 2/2"
+ },
+ "f06.jpg": {
+  "artist": "Gauthier Delecroix",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131814204@N04/52988220410",
+  "pid": "52988220410",
+  "title": "Sunny April"
+ }
+}

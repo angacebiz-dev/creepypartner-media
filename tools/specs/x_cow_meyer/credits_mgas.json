@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Kat",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/31677782@N03/3264856209",
+  "pid": "3264856209",
+  "title": "in conclusion (the leaving) (5/52)"
+ },
+ "f01.jpg": {
+  "artist": "Christopher Angell",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/20484934@N00/414105073",
+  "pid": "414105073",
+  "title": "shell 01"
+ },
+ "f02.jpg": {
+  "artist": "Mats Peterson",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/11988752@N04/53546123925",
+  "pid": "53546123925",
+  "title": "Koppartrans bensinstation, Skara, 1960\u2010tal"
+ },
+ "f03.jpg": {
+  "artist": "Don Graham",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23155134@N06/46011204722",
+  "pid": "46011204722",
+  "title": "Grandpa, tell me 'bout the good old days, OR 2013"
+ },
+ "f04.jpg": {
+  "artist": "Karl Baron",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/82365211@N00/14390722277",
+  "pid": "14390722277",
+  "title": "Abandoned Gas Pumps"
+ },
+ "f05.jpg": {
+  "artist": "Charles Williams",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/99652207@N00/361171148",
+  "pid": "361171148",
+  "title": "Sinclair gas pump"
+ }
+}

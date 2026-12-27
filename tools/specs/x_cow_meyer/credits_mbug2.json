@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "JOHN LLOYD",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32109282@N00/36841259956",
+  "pid": "36841259956",
+  "title": "Dune Buggy"
+ },
+ "f01.jpg": {
+  "artist": "JOHN LLOYD",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32109282@N00/53315143353",
+  "pid": "53315143353",
+  "title": "1970 Dune Buggy"
+ },
+ "f02.jpg": {
+  "artist": "Alden Jewell",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/31411679@N08/48603181232",
+  "pid": "48603181232",
+  "title": "Playboy Dune Buggy Kit"
+ },
+ "f03.jpg": {
+  "artist": "dave_7",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/21612624@N00/8254286565",
+  "pid": "8254286565",
+  "title": "Dune Buggy"
+ },
+ "f04.jpg": {
+  "artist": "JOHN LLOYD",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32109282@N00/14934212038",
+  "pid": "14934212038",
+  "title": "Dune Buggy"
+ },
+ "f05.jpg": {
+  "artist": "The Pug Father",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/76929828@N00/6134087818",
+  "pid": "6134087818",
+  "title": "VW Dune Buggy"
+ }
+}

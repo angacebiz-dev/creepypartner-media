@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Jonathan C. Wheeler",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/37727465@N03/3872259432",
+  "pid": "3872259432",
+  "title": "Oklahoma Oil Field"
+ },
+ "f01.jpg": {
+  "artist": "Wilson Hui",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/51942038@N04/9492686216",
+  "pid": "9492686216",
+  "title": "20130811-164-of-365"
+ },
+ "f02.jpg": {
+  "artist": "Julie Jordan Scott",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/98609821@N00/4471874453",
+  "pid": "4471874453",
+  "title": "What is it bringing?"
+ },
+ "f03.jpg": {
+  "artist": "Julie Jordan Scott",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/98609821@N00/4472651272",
+  "pid": "4472651272",
+  "title": "Old school pump jack"
+ },
+ "f04.jpg": {
+  "artist": "Julie Jordan Scott",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/98609821@N00/4472659150",
+  "pid": "4472659150",
+  "title": "Chevron Fence with Barbed Wire"
+ },
+ "f05.jpg": {
+  "artist": "Julie Jordan Scott",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/98609821@N00/4471868267",
+  "pid": "4471868267",
+  "title": "Silent Watcher"
+ }
+}

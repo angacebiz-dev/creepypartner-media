@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Sergei Gussev",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/133200397@N03/31511110996",
+  "pid": "31511110996",
+  "title": "Beach Cities"
+ },
+ "f01.jpg": {
+  "artist": "Channone Arif",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/14376841@N06/30196940713",
+  "pid": "30196940713",
+  "title": ""
+ },
+ "f02.jpg": {
+  "artist": "Laura Lee Dooley",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/76679744@N00/42689626332",
+  "pid": "42689626332",
+  "title": "Dooley Across America: Part 1"
+ },
+ "f03.jpg": {
+  "artist": "David Orban",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/44124368329@N01/2829054860",
+  "pid": "2829054860",
+  "title": "Los Angeles Night"
+ },
+ "f04.jpg": {
+  "artist": "Erick Pleitez",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12372269@N04/4969844795",
+  "pid": "4969844795",
+  "title": "Find your Love"
+ },
+ "f05.jpg": {
+  "artist": "felixtsao",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/43163345@N06/6936880415",
+  "pid": "6936880415",
+  "title": "Downtown Freeway"
+ }
+}

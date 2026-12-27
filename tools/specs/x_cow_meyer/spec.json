@@ -1,0 +1,429 @@
+{
+ "id": "COW_MEYER",
+ "cover": {
+  "img": "mgas/f05.jpg",
+  "title": "He said his car ran on water",
+  "focus_y": 0.4,
+  "sub": "CREEPY PARTNER"
+ },
+ "comment": "Comment: genius, con man or silenced?",
+ "shots": [
+  {
+   "at": 0,
+   "img": "mres/f04.jpg",
+   "mode": "in",
+   "label": "File photo, not the restaurant in the story",
+   "x": 0.45,
+   "y": 0.5
+  },
+  {
+   "at": 1.9,
+   "img": "mohi/f01.jpg",
+   "mode": "in",
+   "label": "Grove City, Ohio",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 3.45,
+   "img": "mres/f00.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.55,
+   "y": 0.5
+  },
+  {
+   "at": 5.1,
+   "img": "mcop/f05.jpg",
+   "mode": "in",
+   "label": "File photo, not the place in the story",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 7.2,
+   "img": "mhdl/f01.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.35,
+   "y": 0.5
+  },
+  {
+   "at": 8.9,
+   "img": "mjui/f01.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 10.0,
+   "img": "mcop/f00.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 11.65,
+   "img": "jspy/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.55
+  },
+  {
+   "at": 13.1,
+   "img": "mbug2/f04.jpg",
+   "mode": "in",
+   "label": "Dune buggy, file photo, not his",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 15.4,
+   "img": "mbug/f00.jpg",
+   "mode": "in",
+   "label": "Dune buggy, file photo, not his",
+   "x": 0.7,
+   "y": 0.5
+  },
+  {
+   "at": 17.5,
+   "img": "mgas/f05.jpg",
+   "mode": "in",
+   "label": "Old gas pump, file photo",
+   "x": 0.6,
+   "y": 0.4
+  },
+  {
+   "at": 18.5,
+   "img": "mwet/f05.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.55,
+   "y": 0.5
+  },
+  {
+   "at": 19.2,
+   "img": "mroad/f03.jpg",
+   "mode": "in",
+   "label": "Los Angeles at night",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 20.3,
+   "img": "mnyc/f04.jpg",
+   "mode": "in",
+   "label": "New York at night",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 21.4,
+   "img": "mbug/f02.jpg",
+   "mode": "in",
+   "label": "Dune buggy, file photo, not his",
+   "x": 0.3,
+   "y": 0.5
+  },
+  {
+   "at": 23.0,
+   "img": "jspy/f03.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.5,
+   "y": 0.45
+  },
+  {
+   "at": 24.8,
+   "img": "mshop/f00.jpg",
+   "mode": "in",
+   "label": "Workshop, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 26.2,
+   "img": "mgas/f04.jpg",
+   "mode": "in",
+   "label": "Old gas pumps, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 27.9,
+   "img": "mres/f04.jpg",
+   "mode": "out",
+   "label": "File photo, not the restaurant in the story",
+   "x": 0.6,
+   "y": 0.6
+  },
+  {
+   "at": 29.9,
+   "img": "kbox/f02.jpg",
+   "mode": "in",
+   "label": "Archive, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 31.7,
+   "img": "mohi/f05.jpg",
+   "mode": "in",
+   "label": "Grove City, Ohio police, years later",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 33.1,
+   "img": "mohi/f03.jpg",
+   "mode": "in",
+   "label": "Grove City, Ohio police, years later",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 34.8,
+   "img": "kbox/f06.jpg",
+   "mode": "in",
+   "label": "Archive, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 37.2,
+   "img": "mjui/f00.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.35
+  },
+  {
+   "at": 38.7,
+   "img": "mbug2/f03.jpg",
+   "mode": "in",
+   "label": "Dune buggy, file photo, not his",
+   "x": 0.5,
+   "y": 0.55
+  },
+  {
+   "at": 40.7,
+   "img": "mcrt/f03.jpg",
+   "mode": "in",
+   "label": "An Ohio courthouse, not the one in the story",
+   "x": 0.5,
+   "y": 0.4
+  },
+  {
+   "at": 42.3,
+   "img": "mbug2/f01.jpg",
+   "mode": "in",
+   "label": "Dune buggy, file photo, not his",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 44.4,
+   "img": "mshop/f05.jpg",
+   "mode": "in",
+   "label": "Workshop, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 45.7,
+   "img": "mlab/f00.jpg",
+   "mode": "in",
+   "label": "Splitting water, file photo, not his cell",
+   "x": 0.6,
+   "y": 0.45
+  },
+  {
+   "at": 48.2,
+   "img": "mlab/f01.jpg",
+   "mode": "in",
+   "label": "Splitting water, file photo, not his cell",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 49.35,
+   "img": "mcrt/f04.jpg",
+   "mode": "in",
+   "label": "An Ohio courthouse, not the one in the story",
+   "x": 0.55,
+   "y": 0.4
+  },
+  {
+   "at": 50.3,
+   "img": "mlaw/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.55,
+   "y": 0.6
+  },
+  {
+   "at": 52.2,
+   "img": "mlaw/f00.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 53.55,
+   "img": "mwet/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 55.0,
+   "img": "mlab/f00.jpg",
+   "mode": "out",
+   "label": "Splitting water, file photo, not his cell",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 57.2,
+   "img": "moil/f00.jpg",
+   "mode": "in",
+   "label": "Oil field, file photo",
+   "x": 0.5,
+   "y": 0.6
+  },
+  {
+   "at": 58.2,
+   "img": "moil/f05.jpg",
+   "mode": "in",
+   "label": "Oil field, file photo",
+   "x": 0.65,
+   "y": 0.5
+  },
+  {
+   "at": 59.5,
+   "img": "mlab/f01.jpg",
+   "mode": "out",
+   "label": "Splitting water, file photo, not his cell",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 61.0,
+   "img": "mgas/f02.jpg",
+   "mode": "in",
+   "label": "Gas station, 1960s, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 62.5,
+   "img": "mgas2/f01.jpg",
+   "mode": "in",
+   "label": "Gas pump, file photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 63.95,
+   "img": "mbug2/f00.jpg",
+   "mode": "in",
+   "label": "Dune buggy, file photo, not his",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 65.1,
+   "img": "mroad/f01.jpg",
+   "mode": "in",
+   "label": "Los Angeles at night",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 66.8,
+   "img": "mshop/f04.jpg",
+   "mode": "in",
+   "label": "Workshop, file photo",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 67.5,
+   "img": "mlaw/f01.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.7,
+   "y": 0.5
+  },
+  {
+   "at": 68.15,
+   "img": "mcop/f00.jpg",
+   "mode": "out",
+   "label": "File photo",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 69.2,
+   "img": "mgas/f05.jpg",
+   "mode": "out",
+   "label": "Old gas pump, file photo",
+   "x": 0.6,
+   "y": 0.35
+  }
+ ],
+ "text": [
+  {
+   "at": 21.4,
+   "to": 22.95,
+   "head": "What he claimed",
+   "body": "22 gallons of water"
+  },
+  {
+   "at": 28.0,
+   "to": 29.85,
+   "head": "At the table",
+   "body": "Two investors"
+  },
+  {
+   "at": 50.3,
+   "to": 52.1,
+   "head": "What the court said",
+   "body": "Fraud"
+  }
+ ],
+ "hits": [
+  3.5,
+  10.1,
+  18.5,
+  28.6,
+  38,
+  52,
+  59.8,
+  68.3
+ ],
+ "punch": [
+  [
+   10,
+   11
+  ],
+  [
+   18.4,
+   19.1
+  ],
+  [
+   48.2,
+   49.2
+  ],
+  [
+   68.2,
+   70
+  ]
+ ],
+ "outro_shot": 17
+}
