@@ -1,0 +1,51 @@
+{
+ "name": "gad",
+ "ritual": "Comment 'HE RODE IT' or 'NEVER HAPPENED'",
+ "slides": [
+  {
+   "text": "DID PANCHO VILLA RIDE HIS HORSE UP THESE STAIRS?",
+   "img": "gad/f01.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Gadsden Hotel, Douglas, Arizona, right on the Mexican border. It opened in 1907, for cattlemen, ranchers, miners and businessmen.",
+   "img": "gad/f11.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "In the late 1920s it burned. The owner rebuilt it from the same plans. The marble staircase was the only part that survived.",
+   "img": "gad/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The legend: in April 1911, during a clash on the border, Pancho Villa rode his horse into the lobby and up the stairs.",
+   "img": "gad/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The proof, they say: a deep chip in the seventh step, left by a hoof. The chip is still there.",
+   "img": "gad/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "But in 1991 Arizona Highways checked: no historical account of that night puts Villa within miles of the border.",
+   "img": "gad/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Even the hotel's manager told them how the chip got there 'has never been verified.'",
+   "img": "gad/f00.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Upstairs, guests call room 333 the most haunted: a TV and a lamp that turn on and off by themselves, a touch from no one.",
+   "img": "gad/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "And some say a tall headless man in an army uniform walks the basement. The ghost stories say it's... Pancho Villa.",
+   "img": "gad/f07.jpg",
+   "tint": "dark"
+  }
+ ]
+}
