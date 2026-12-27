@@ -1,0 +1,144 @@
+{
+ "id": "USSKidd",
+ "title_top": "USS KIDD, BATON ROUGE",
+ "speed": 0.88,
+ "cover": {
+  "img": "kidd/f02.jpg",
+  "title": "Divers found only his ring",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'COME HOME, KIDD'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "His body was never found. Navy divers found only his ring, fused to the steel of a sunken battleship. Then they named a ship after him, and people say she's haunted.",
+   "shots": [
+    {
+     "img": "ari/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "kidd/f02.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "Pearl Harbor, December seventh, nineteen forty one. Rear Admiral Isaac Kidd ran to the bridge of the battleship Arizona. A bomb hit the bridge, and the Arizona blew up.",
+   "shots": [
+    {
+     "img": "ari/f07.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "ari/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "His body was never recovered. Navy divers found his Naval Academy ring, fused to a bulkhead on the bridge.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "ari/f04.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ari/f01.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "In nineteen forty three, his widow sponsored a new destroyer named for him: the Kidd. Her crew flew a pirate flag.",
+   "shots": [
+    {
+     "img": "kidd/f25.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "kidd/f15.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "On April eleventh, nineteen forty five, a Japanese plane crashed into her. Thirty eight men were killed.",
+   "pause": 0.3,
+   "shots": [
+    {
+     "img": "kidd/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "kidd/f16.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Since nineteen eighty two she's been a museum ship in Baton Rouge. Ghost sites collect the stories: footsteps in empty passageways, voices near the old sleeping quarters, sailors in nineteen forties uniforms.",
+   "shots": [
+    {
+     "img": "kidd/f13.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "kidd/f10.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "kidd/f14.jpg",
+     "mode": "up",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "But right now, she isn't there. She left for repairs in twenty twenty four, and the river is too low to float her home. The museum hopes she's back this spring.",
+   "pause": 0.3,
+   "shots": [
+    {
+     "img": "kidd/f20.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "kidd/f19.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "If you want her back on the Mississippi, comment: come home, Kidd.",
+   "shots": [
+    {
+     "img": "kidd/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
