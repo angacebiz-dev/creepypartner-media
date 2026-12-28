@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Gerry Dincher",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/11629603@N04/44164774611",
+  "pid": "44164774611",
+  "title": "Arby's Sign"
+ },
+ "f01.jpg": {
+  "artist": "S Jones",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/82862615@N00/227983699",
+  "pid": "227983699",
+  "title": "Dell Rhea's Chicken Basket"
+ },
+ "f02.jpg": {
+  "artist": "Chris",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/76224602@N00/26009259343",
+  "pid": "26009259343",
+  "title": "Neon Signs Wan Chai Hong Kong City"
+ },
+ "f03.jpg": {
+  "artist": "Gerry Dincher",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/11629603@N04/30297959288",
+  "pid": "30297959288",
+  "title": "Arby's on the Golden Strip"
+ },
+ "f04.jpg": {
+  "artist": "Gerry Dincher",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/11629603@N04/44164773481",
+  "pid": "44164773481",
+  "title": "Hoss's"
+ },
+ "f05.jpg": {
+  "artist": "Chas Redmond",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/34768732@N00/16587496715",
+  "pid": "16587496715",
+  "title": ""
+ }
+}

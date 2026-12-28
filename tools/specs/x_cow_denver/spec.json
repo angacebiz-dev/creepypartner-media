@@ -1,0 +1,420 @@
+{
+ "id": "COW_DENVER",
+ "cover": {
+  "img": "dbar/f01.jpg",
+  "title": "What's under this airport?",
+  "focus_y": 0.5,
+  "sub": "CREEPY PARTNER"
+ },
+ "comment": "Comment: bags, bunkers or worse?",
+ "shots": [
+  {
+   "at": 0,
+   "img": "dnit/f00.jpg",
+   "mode": "in",
+   "label": "Denver International Airport",
+   "x": 0.45,
+   "y": 0.6,
+   "soft": true
+  },
+  {
+   "at": 2.2,
+   "img": "dmas/f05.jpg",
+   "mode": "in",
+   "label": "Freemasons' mark, file photo, not the airport stone",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 4.15,
+   "img": "dcp2/f00.jpg",
+   "mode": "in",
+   "label": "Old Mason's grave, not the airport stone",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 5.7,
+   "img": "kbox/f06.jpg",
+   "mode": "in",
+   "label": "Archive, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 7.9,
+   "img": "dmas/f01.jpg",
+   "mode": "in",
+   "label": "Freemasons' tools, file photo",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 10.85,
+   "img": "jspy/f03.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.5,
+   "y": 0.45
+  },
+  {
+   "at": 12.2,
+   "img": "jspy/f02.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.6,
+   "y": 0.55
+  },
+  {
+   "at": 13.7,
+   "img": "dru2/f00.jpg",
+   "mode": "in",
+   "label": "The road to Denver's airport",
+   "x": 0.55,
+   "y": 0.35
+  },
+  {
+   "at": 14.75,
+   "img": "dmus/f00.jpg",
+   "mode": "in",
+   "label": "\"Blue Mustang\" by Luis Jimenez, Denver airport",
+   "x": 0.68,
+   "y": 0.5,
+   "soft": true
+  },
+  {
+   "at": 17.0,
+   "img": "dmus/f02.jpg",
+   "mode": "in",
+   "label": "\"Blue Mustang\" by Luis Jimenez, Denver airport",
+   "x": 0.68,
+   "y": 0.25,
+   "z": 2.2,
+   "soft": true
+  },
+  {
+   "at": 18.4,
+   "img": "dmus/f03.jpg",
+   "mode": "in",
+   "label": "\"Blue Mustang\" by Luis Jimenez, Denver airport",
+   "x": 0.4,
+   "y": 0.45
+  },
+  {
+   "at": 20.3,
+   "img": "dins/f04.jpg",
+   "mode": "in",
+   "label": "Denver International Airport",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 21.4,
+   "img": "dtu2/f01.jpg",
+   "mode": "in",
+   "label": "Tunnel, file photo, not Denver",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 22.5,
+   "img": "dtu2/f03.jpg",
+   "mode": "in",
+   "label": "Tunnel, file photo, not Denver",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 23.2,
+   "img": "dins/f01.jpg",
+   "mode": "in",
+   "label": "Denver International Airport",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 25.0,
+   "img": "dbar/f01.jpg",
+   "mode": "in",
+   "label": "Denver International Airport",
+   "x": 0.62,
+   "y": 0.6,
+   "soft": true
+  },
+  {
+   "at": 26.6,
+   "img": "dsvc/f00.jpg",
+   "mode": "in",
+   "label": "Tunnel, file photo, not Denver",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 28.2,
+   "img": "dbun/f01.jpg",
+   "mode": "in",
+   "label": "Bunker, file photo, not Denver",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 29.8,
+   "img": "dbun/f04.jpg",
+   "mode": "in",
+   "label": "Bunker, file photo, not Denver",
+   "x": 0.65,
+   "y": 0.5
+  },
+  {
+   "at": 30.95,
+   "img": "dtu2/f05.jpg",
+   "mode": "in",
+   "label": "Tunnel, file photo, not Denver",
+   "x": 0.75,
+   "y": 0.4
+  },
+  {
+   "at": 33.4,
+   "img": "dba2/f00.jpg",
+   "mode": "in",
+   "label": "Inside Denver International Airport",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 35.4,
+   "img": "kbox/f02.jpg",
+   "mode": "in",
+   "label": "Archive, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 37.05,
+   "img": "dbar/f01.jpg",
+   "mode": "out",
+   "label": "Denver International Airport",
+   "x": 0.35,
+   "y": 0.6,
+   "soft": true
+  },
+  {
+   "at": 38.8,
+   "img": "dmus/f00.jpg",
+   "mode": "out",
+   "label": "\"Blue Mustang\" by Luis Jimenez, Denver airport",
+   "x": 0.68,
+   "y": 0.4,
+   "soft": true
+  },
+  {
+   "at": 40.8,
+   "img": "dneo/f02.jpg",
+   "mode": "in",
+   "label": "Neon signs, file photo",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 42.7,
+   "img": "dtun/f02.jpg",
+   "mode": "in",
+   "label": "Escalators at Denver International Airport",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 43.75,
+   "img": "dtun/f00.jpg",
+   "mode": "in",
+   "label": "Airport train, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 44.6,
+   "img": "dbag/f01.jpg",
+   "mode": "in",
+   "label": "Airport baggage belts, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 46.2,
+   "img": "dsut/f01.jpg",
+   "mode": "in",
+   "label": "Broken suitcase, file photo",
+   "x": 0.45,
+   "y": 0.5
+  },
+  {
+   "at": 47.6,
+   "img": "dbag/f00.jpg",
+   "mode": "in",
+   "label": "Airport baggage belts, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 49.75,
+   "img": "dsvc/f00.jpg",
+   "mode": "out",
+   "label": "Tunnel, file photo, not Denver",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 51.3,
+   "img": "dbar/f00.jpg",
+   "mode": "in",
+   "label": "Driving into Denver's airport",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 52.6,
+   "img": "dgar/f01.jpg",
+   "mode": "in",
+   "label": "Gargoyle at Denver International Airport",
+   "x": 0.5,
+   "y": 0.35
+  },
+  {
+   "at": 54.5,
+   "img": "dcon/f05.jpg",
+   "mode": "in",
+   "label": "Construction site, file photo, not Denver",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 57.6,
+   "img": "usau/f05.jpg",
+   "mode": "in",
+   "label": "Flying saucer photo, file photo",
+   "x": 0.68,
+   "y": 0.35,
+   "z": 1.25
+  },
+  {
+   "at": 59.3,
+   "img": "dba2/f00.jpg",
+   "mode": "out",
+   "label": "Inside Denver International Airport",
+   "x": 0.4,
+   "y": 0.5
+  },
+  {
+   "at": 60.8,
+   "img": "jspy/f04.jpg",
+   "mode": "in",
+   "label": "File photo",
+   "x": 0.47,
+   "y": 0.5
+  },
+  {
+   "at": 62.9,
+   "img": "dbun/f03.jpg",
+   "mode": "in",
+   "label": "Bunker, file photo, not Denver",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 65.25,
+   "img": "dru2/f05.jpg",
+   "mode": "in",
+   "label": "Denver's airport from the air",
+   "x": 0.3,
+   "y": 0.6
+  },
+  {
+   "at": 66.75,
+   "img": "dbag/f05.jpg",
+   "mode": "in",
+   "label": "Baggage carousel, file photo",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 67.45,
+   "img": "dbun/f02.jpg",
+   "mode": "in",
+   "label": "Bunker, file photo, not Denver",
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "at": 68.15,
+   "img": "dtu2/f03.jpg",
+   "mode": "out",
+   "label": "Tunnel, file photo, not Denver",
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "at": 69.45,
+   "img": "dmus/f00.jpg",
+   "mode": "in",
+   "label": "\"Blue Mustang\" by Luis Jimenez, Denver airport",
+   "x": 0.68,
+   "y": 0.35,
+   "z": 1.6,
+   "soft": true
+  }
+ ],
+ "text": [
+  {
+   "at": 8.6,
+   "to": 10.7,
+   "head": "The name on the stone",
+   "body": "New World Airport"
+  },
+  {
+   "at": 23.8,
+   "to": 26.4,
+   "head": "Opened 1995",
+   "body": "16 months late"
+  },
+  {
+   "at": 48.2,
+   "to": 49.7,
+   "head": "Baggage robots",
+   "body": "Scrapped in 2005"
+  }
+ ],
+ "hits": [
+  2.4,
+  8.7,
+  17.4,
+  22.5,
+  29.9,
+  43.8,
+  56,
+  63.4,
+  68.6
+ ],
+ "punch": [
+  [
+   12.3,
+   13.2
+  ],
+  [
+   17.3,
+   18.2
+  ],
+  [
+   22.4,
+   23.1
+  ],
+  [
+   62.9,
+   64.9
+  ],
+  [
+   68.1,
+   69.2
+  ]
+ ],
+ "outro_shot": 0
+}

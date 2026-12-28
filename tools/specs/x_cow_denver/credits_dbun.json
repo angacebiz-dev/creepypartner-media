@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "JvL",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32051524@N08/7160754766",
+  "pid": "7160754766",
+  "title": "Bunker"
+ },
+ "f01.jpg": {
+  "artist": "Gadjo_Niglo",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/131263526@N02/21323898841",
+  "pid": "21323898841",
+  "title": "Bunker inside"
+ },
+ "f02.jpg": {
+  "artist": "Torsten Maue",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/28224460@N00/16147163146",
+  "pid": "16147163146",
+  "title": "Berlin Story Bunker"
+ },
+ "f03.jpg": {
+  "artist": "Morten Jensen",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22359271@N04/16866019268",
+  "pid": "16866019268",
+  "title": "Gl. Rye flyveplads"
+ },
+ "f04.jpg": {
+  "artist": "Kecko",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/70981241@N00/21520409686",
+  "pid": "21520409686",
+  "title": "ASU - Atomic shelter"
+ },
+ "f05.jpg": {
+  "artist": "Felipe Tofani",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/81035303@N00/32183891121",
+  "pid": "32183891121",
+  "title": "Yeah, this is not how you get inside this #bunker. But when you get in, be caref"
+ },
+ "f06.jpg": {
+  "artist": "Denna  Jones",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/95267793@N00/2321541710",
+  "pid": "2321541710",
+  "title": "MoD Bunker, Decontamination room"
+ }
+}

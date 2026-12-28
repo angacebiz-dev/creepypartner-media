@@ -1,0 +1,34 @@
+{
+ "f00.jpg": {
+  "artist": "Mike  Sinko",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/36520720@N04/15384910808",
+  "pid": "15384910808",
+  "title": "Blucifer at the Denver International Airport"
+ },
+ "f01.jpg": {
+  "artist": "Thad Zajdowicz",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40632439@N00/25828374437",
+  "pid": "25828374437",
+  "title": "Vaquero"
+ },
+ "f02.jpg": {
+  "artist": "Mike  Sinko",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/36520720@N04/39359159900",
+  "pid": "39359159900",
+  "title": "_MG_5009"
+ },
+ "f03.jpg": {
+  "artist": "Amy Gahran",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/78863070@N00/6070167891",
+  "pid": "6070167891",
+  "title": "BLUCIFER: horse of doom..."
+ }
+}

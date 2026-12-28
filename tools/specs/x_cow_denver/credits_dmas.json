@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "Steve Snodgrass",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/10710442@N08/4702220628",
+  "pid": "4702220628",
+  "title": "Freemasons"
+ },
+ "f01.jpg": {
+  "artist": "Bill Bradford",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41894183508@N01/3354460451",
+  "pid": "3354460451",
+  "title": "Holy Bible, Square, and Compasses"
+ },
+ "f02.jpg": {
+  "artist": "Daniel Lewis",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/82656139@N00/3217890712",
+  "pid": "3217890712",
+  "title": "Exeter Freemasons Hall"
+ },
+ "f03.jpg": {
+  "artist": "Prince Arthur",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/142603527@N02/51783050890",
+  "pid": "51783050890",
+  "title": "Freemasons Group Photo"
+ },
+ "f04.jpg": {
+  "artist": "Prince Arthur",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/142603527@N02/51815214350",
+  "pid": "51815214350",
+  "title": "State Masonic Grandmasters"
+ },
+ "f05.jpg": {
+  "artist": "Bill Bradford",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/41894183508@N01/3317644540",
+  "pid": "3317644540",
+  "title": "Gray Lodge #329 Building Square & Compasses"
+ }
+}

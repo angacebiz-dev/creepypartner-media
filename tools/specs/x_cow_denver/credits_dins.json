@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "airbus777",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/69502324@N00/53425053264",
+  "pid": "53425053264",
+  "title": "Denver International Airport, Concourse A"
+ },
+ "f01.jpg": {
+  "artist": "Dave & Margie Hill / Kleerup",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/29797746@N08/5914122465",
+  "pid": "5914122465",
+  "title": "Denver"
+ },
+ "f02.jpg": {
+  "artist": "airbus777",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/69502324@N00/29657388588",
+  "pid": "29657388588",
+  "title": "Denver concourse B west ramp"
+ },
+ "f03.jpg": {
+  "artist": "Scarlet Sappho",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/56619626@N05/6068278788",
+  "pid": "6068278788",
+  "title": "Denver International Airport"
+ },
+ "f04.jpg": {
+  "artist": "saturnism",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/52923129@N00/2442816931",
+  "pid": "2442816931",
+  "title": "Denver International Airport"
+ },
+ "f05.jpg": {
+  "artist": "Luke Jones",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23642145@N00/16661914058",
+  "pid": "16661914058",
+  "title": "Tarmac (Denver)"
+ }
+}

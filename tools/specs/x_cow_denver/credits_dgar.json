@@ -1,0 +1,18 @@
+{
+ "f00.jpg": {
+  "artist": "Eric Golub",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/39792968@N00/6968808056",
+  "pid": "6968808056",
+  "title": "Denver Airport murals"
+ },
+ "f01.jpg": {
+  "artist": "Jason Pettis",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53068176@N00/52929022912",
+  "pid": "52929022912",
+  "title": "Gargoyle in DIA"
+ }
+}
