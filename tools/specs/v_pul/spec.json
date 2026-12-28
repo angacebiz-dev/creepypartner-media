@@ -1,0 +1,160 @@
+{
+ "id": "FortPulaski",
+ "title_top": "FORT PULASKI, GEORGIA",
+ "speed": 0.88,
+ "cover": {
+  "img": "pul/f24.jpg",
+  "title": "Prisoners here ate cats to survive",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT '13'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The winter of eighteen sixty four. The prisoners locked inside these walls were so hungry, they caught and ate the cats.",
+   "shots": [
+    {
+     "img": "pul/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "pul/f22.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "Fort Pulaski, on Cockspur Island, Georgia. In April eighteen sixty two, Union rifled cannon smashed through its southeast corner, and the fort surrendered.",
+   "shots": [
+    {
+     "img": "pul/f24.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "pul/f01.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "pul/f25.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "In October eighteen sixty four, about five hundred and forty Confederate officers were marched in, and held in that same broken corner.",
+   "shots": [
+    {
+     "img": "pul/f09.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "pul/f04.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Both sides had put enemy prisoners under fire at Charleston. These men were part of the Immortal Six Hundred: Confederate officers the Union placed right in the line of their own side's guns.",
+   "shots": [
+    {
+     "img": "pul/f15.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "pul/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "That winter, in retaliation for how Union prisoners were treated in Confederate camps, their food was cut to a starvation diet. No meat. No fruit. No vegetables. Just rotten corn meal.",
+   "hit": true,
+   "shots": [
+    {
+     "img": "pul/f20.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "pul/f27.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "One of them, Captain Ogden Murray, wrote: hunger drove our men to catching and eating dogs, cats, and rats.",
+   "pause": 0.3,
+   "shots": [
+    {
+     "img": "pul/f14.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "pul/f11.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Thirteen of them died here. They never left the island. They lie in thirteen unmarked graves, just outside the fort.",
+   "pause": 0.3,
+   "shots": [
+    {
+     "img": "pul/f00.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "pul/f10.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "In March eighteen sixty five, the survivors were shipped north. Today the fort is a national monument. The thirteen graves still have no names.",
+   "shots": [
+    {
+     "img": "pul/f05.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "pul/f18.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "For the thirteen who never left Cockspur Island, comment: thirteen.",
+   "shots": [
+    {
+     "img": "pul/f21.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
