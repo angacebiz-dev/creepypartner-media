@@ -1,0 +1,51 @@
+{
+ "name": "pit",
+ "ritual": "Comment 'ROSES'",
+ "slides": [
+  {
+   "text": "THEY SAY YOU CAN STILL SMELL HER ROSES IN THIS HOUSE",
+   "img": "pit/f06.jpg",
+   "cover": true
+  },
+  {
+   "text": "Pittock Mansion, high in the hills above Portland, Oregon.",
+   "img": "pit/f13.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Henry Pittock came to Oregon in 1853 as a young printer. By the early 1860s he ran The Oregonian newspaper.",
+   "img": "pit/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "His wife Georgiana loved roses. She helped found the Portland Rose Society, and its rose show grew into the Rose Festival.",
+   "img": "pit/f23.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Their mansion was finished in 1914. They got about four years in it: Georgiana died in 1918, Henry in 1919.",
+   "img": "pit/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1958 the family put it up for sale. In 1962 the Columbus Day Storm badly damaged it.",
+   "img": "pit/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Portland residents raised $75,000 to help save it. The city bought it in 1964, and it opened as a museum in 1965.",
+   "img": "pit/f16.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Since then, visitors say they smell roses out of nowhere, upstairs. Windows shut and latch on their own.",
+   "img": "pit/f19.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "And a portrait of Henry Pittock, they say, keeps turning up somewhere else in the house.",
+   "img": "pit/f11.jpg",
+   "tint": "dark"
+  }
+ ]
+}
