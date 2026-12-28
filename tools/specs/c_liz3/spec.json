@@ -1,0 +1,51 @@
+{
+ "name": "liz3",
+ "ritual": "Comment 'GUILTY' or 'NOT GUILTY'",
+ "slides": [
+  {
+   "text": "THE JURY NEVER HEARD THIS ABOUT LIZZIE BORDEN",
+   "img": "liz3/f02.jpg",
+   "cover": true
+  },
+  {
+   "text": "Part 3: Fall River, Massachusetts, August 4, 1892. Andrew Borden and his wife Abby were killed inside this house. His daughter Lizzie, 32, was charged.",
+   "img": "liz3/f00.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "The day before, she had tried to buy prussic acid, a deadly poison, from a local druggist. To clean a sealskin cloak, supposedly.",
+   "img": "liz3/f06.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "At her trial in June 1893, the judge kept that out: too remote in time to have any connection.",
+   "img": "liz3/f15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Her own testimony at the inquest, with its changing stories, was ruled inadmissible too.",
+   "img": "liz3/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In the basement, police had found a hatchet head with a broken handle. The break looked fresh.",
+   "img": "liz3/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Three days after the murders, a friend found her in the kitchen holding a skirt: 'going to burn this old thing up; it is covered with paint.'",
+   "img": "liz3/f11.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Newspapers said the jury took about 40 minutes. Not guilty. She moved to a bigger house across town and called it Maplecroft.",
+   "img": "liz3/f13.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "She died in 1927, as 'Lizbeth,' and lies at Oak Grove Cemetery beside her sister Emma. No one else was ever charged.",
+   "img": "liz3/f21.jpg",
+   "tint": "dark"
+  }
+ ]
+}
