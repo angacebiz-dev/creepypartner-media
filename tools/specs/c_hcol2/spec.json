@@ -1,0 +1,51 @@
+{
+ "name": "hcol2",
+ "ritual": "Comment 'GLENWOOD' or 'MISSISSIPPI'",
+ "slides": [
+  {
+   "text": "WAS THE TEDDY BEAR REALLY BORN IN THIS HOTEL?",
+   "img": "hcol2/f20.jpg",
+   "cover": true
+  },
+  {
+   "text": "Part 2: Hotel Colorado, Glenwood Springs. In 1905, President Theodore Roosevelt stayed here during a bear hunt in the mountains nearby.",
+   "img": "hcol2/f22c.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "The legend: one day he came back empty-handed. So the hotel's maids stitched him a little bear out of scraps of cloth.",
+   "img": "hcol2/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "His daughter Alice supposedly named it 'Teddy.' A placard in the hotel shop says the teddy bear 'received its birth at the Hotel Colorado.'",
+   "img": "hcol2/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Problem one: that hunt wasn't a bust. Local accounts say his party brought in ten bears.",
+   "img": "hcol2/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Problem two: in November 1902, in Mississippi, Roosevelt had refused to shoot a captured bear. A cartoon of it ran in the Washington Post.",
+   "img": "hcol2/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Morris and Rose Michtom, Brooklyn candy-shop owners, made a toy bear and asked permission to call them 'Teddy's bears.'",
+   "img": "hcol2/f07.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "Even the hotel's own fact-check now rates its legend 'UNCERTAIN.' In its words: 'The truth is fuzzy.'",
+   "img": "hcol2/f00.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "But a local historian who spent a night in the Roosevelt Suite says something knocked on his door around 2 a.m. He opened it. 'Nobody's there.'",
+   "img": "hcol2/f09.jpg",
+   "tint": "dark"
+  }
+ ]
+}
