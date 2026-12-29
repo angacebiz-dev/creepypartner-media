@@ -1,0 +1,107 @@
+[
+ {
+  "id": "ThreeAM",
+  "img": "q_bed2/f10.jpg",
+  "text": "Something woke you up.\nWhat happened at 3 AM that you still can't explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 3,
+  "bright": 1.1
+ },
+ {
+  "id": "PetStare",
+  "img": "q_pet/f03.jpg",
+  "text": "It stared at the empty corner for an hour.\nWhat did your pet react to that you couldn't see?",
+  "tail": "(creepiest story wins)",
+  "sound": 2,
+  "focus": 0.4
+ },
+ {
+  "id": "FactRoanoke",
+  "img": "roa/f07.jpg",
+  "text": "Creepy fact: in 1590, a man came back to his colony on Roanoke Island. All of them were gone.\nCarved into a post: CROATOAN. Nobody knows where they went.",
+  "sound": 1,
+  "bright": 0.45,
+  "color": 0.5
+ },
+ {
+  "id": "MirrorSaw",
+  "img": "q_mir2/f06.jpg",
+  "text": "Don't look at it too long.\nWhat did you see in a mirror that you can't explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 1,
+  "focus": 0.7
+ },
+ {
+  "id": "CreepyCall",
+  "img": "q_ph2/f02.jpg",
+  "text": "You didn't know the number.\nWhat's the creepiest call or text you ever got?",
+  "tail": "(creepiest story wins)",
+  "sound": 3,
+  "bright": 0.85
+ },
+ {
+  "id": "Cemetery",
+  "img": "q_cem/f07.jpg",
+  "text": "Some people walk faster past them.\nWhat did you see or hear in a cemetery that you can't explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 2,
+  "bright": 0.8
+ },
+ {
+  "id": "FactRobertLetters",
+  "img": "rob/f00.jpg",
+  "text": "Creepy fact: a museum in Key West still gets letters addressed to a doll named Robert.\nThey're apologies. The museum says they arrive every day.",
+  "sound": 2,
+  "focus": 0.3,
+  "bright": 0.8
+ },
+ {
+  "id": "WindowNight",
+  "img": "q_win/f12.jpg",
+  "text": "Something was out there.\nWhat did you see outside your window at night?",
+  "tail": "(creepiest story wins)",
+  "sound": 1,
+  "focus": 0.75
+ },
+ {
+  "id": "StrangerSaid",
+  "img": "q_street/f12.jpg",
+  "text": "You never saw them again.\nWhat's the creepiest thing a stranger ever said to you?",
+  "tail": "(creepiest story wins)",
+  "sound": 3
+ },
+ {
+  "id": "AvoidRoom",
+  "img": "q_mir2/f04.jpg",
+  "text": "Every house has one.\nWhich room in your house do you avoid at night, and why?",
+  "tail": "(creepiest room wins)",
+  "sound": 2,
+  "bright": 0.75,
+  "focus_x": 0.35
+ },
+ {
+  "id": "DreamTrue",
+  "img": "q_bed/f00.jpg",
+  "text": "You dreamed it first.\nWhat dream of yours came true?",
+  "tail": "(creepiest story wins)",
+  "sound": 1,
+  "bright": 1.2
+ },
+ {
+  "id": "FactWinchester",
+  "img": "win/f09.jpg",
+  "text": "Creepy fact: in Sarah Winchester's house in San Jose, one staircase ends at the ceiling.\nOn the second floor, a door opens onto a straight drop.",
+  "sound": 3,
+  "bright": 0.6,
+  "color": 0.5,
+  "focus_x": 0.4
+ },
+ {
+  "id": "WalkHome",
+  "img": "q_street/f13.jpg",
+  "text": "Keys between your fingers.\nWhat happened on a walk home at night that still creeps you out?",
+  "tail": "(creepiest story wins)",
+  "sound": 2,
+  "focus": 0.6
+ }
+]
