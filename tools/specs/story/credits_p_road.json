@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "Bryan Alexander",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/36521954815@N01/25699323855",
+  "pid": "25699323855",
+  "title": "foggy road"
+ },
+ "f01.jpg": {
+  "artist": "Soumyadeep Paul",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/56933894@N07/13161054865",
+  "pid": "13161054865",
+  "title": "Out of nowhere"
+ },
+ "f02.jpg": {
+  "artist": "Simon_sees",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/39551170@N02/9014184683",
+  "pid": "9014184683",
+  "title": "Street lights, Headlights and fog"
+ },
+ "f03.jpg": {
+  "artist": "Sarah",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8978957@N07/4231488870",
+  "pid": "4231488870",
+  "title": "P1230389"
+ },
+ "f04.jpg": {
+  "artist": "Matt Buck",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23136508@N00/6524305883",
+  "pid": "6524305883",
+  "title": "IMGP0063"
+ },
+ "f05.jpg": {
+  "artist": "Matt Buck",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23136508@N00/6524306105",
+  "pid": "6524306105",
+  "title": "IMGP0064"
+ },
+ "f06.jpg": {
+  "artist": "Matt Buck",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/23136508@N00/6524306305",
+  "pid": "6524306305",
+  "title": "IMGP0066"
+ },
+ "f07.jpg": {
+  "artist": "Chris Kl\u00fcpfel",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/62058602@N06/54325270359",
+  "pid": "54325270359",
+  "title": "car driving through foggy woods"
+ }
+}

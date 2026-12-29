@@ -1,0 +1,42 @@
+{
+ "f00.jpg": {
+  "artist": "Ryan Dickey",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/96051441@N00/34492193221",
+  "pid": "34492193221",
+  "title": ""
+ },
+ "f01.jpg": {
+  "artist": "Ryan Dickey",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/96051441@N00/34492106131",
+  "pid": "34492106131",
+  "title": ""
+ },
+ "f02.jpg": {
+  "artist": "Paul VanDerWerf",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12357841@N02/51245144731",
+  "pid": "51245144731",
+  "title": "Great Refractor Observatory"
+ },
+ "f03.jpg": {
+  "artist": "Kees Scherer",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/50769593@N00/30573139680",
+  "pid": "30573139680",
+  "title": "NGC1333 / L1450 (DSLR Image)"
+ },
+ "f04.jpg": {
+  "artist": "bgwashburn",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/98859606@N00/38504764056",
+  "pid": "38504764056",
+  "title": "South Dome telescope"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "f00.jpg": {
+  "artist": "Mike Lewinski",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/73449134@N04/8194499092",
+  "pid": "8194499092",
+  "title": "Crack of Dawn"
+ },
+ "f01.jpg": {
+  "artist": "Paulo Valdivieso",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/58446476@N00/19499527612",
+  "pid": "19499527612",
+  "title": "Venus and Jupiter"
+ },
+ "f02.jpg": {
+  "artist": "Philip Tellis",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/57155801@N00/2165579164",
+  "pid": "2165579164",
+  "title": "Venus rising"
+ },
+ "f03.jpg": {
+  "artist": "Jannis",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/52336371@N07/23548888641",
+  "pid": "23548888641",
+  "title": "Moon, Venus and Spica"
+ },
+ "f04.jpg": {
+  "artist": "Thomas Gatzweiler",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/14988438@N05/4861847794",
+  "pid": "4861847794",
+  "title": "mercury and venus"
+ },
+ "f05.jpg": {
+  "artist": "Mike Lewinski",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/73449134@N04/8188344881",
+  "pid": "8188344881",
+  "title": "Pre-dawn meteor"
+ },
+ "f06.jpg": {
+  "artist": "Ed Dunens",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40883175@N06/13141819564",
+  "pid": "13141819564",
+  "title": "Venus"
+ },
+ "f07.jpg": {
+  "artist": "liz west",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53133240@N00/1441851429",
+  "pid": "1441851429",
+  "title": "Venus"
+ },
+ "f08.jpg": {
+  "artist": "Mike Lewinski",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/73449134@N04/8260706179",
+  "pid": "8260706179",
+  "title": "Saturn, Moon, Venus and Mercury at dawn"
+ },
+ "f09.jpg": {
+  "artist": "Ed Dunens",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40883175@N06/13156740904",
+  "pid": "13156740904",
+  "title": "Venus and Dawn Clouds"
+ },
+ "f10.jpg": {
+  "artist": "Paul Balfe",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65847397@N05/34545612411",
+  "pid": "34545612411",
+  "title": "Venus Rising"
+ },
+ "f11.jpg": {
+  "artist": "Jason Thien",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/26978304@N08/5311023406",
+  "pid": "5311023406",
+  "title": "Venus At Dawn From Bundu Tuhan, North Borneo"
+ },
+ "f12.jpg": {
+  "artist": "Jim Morefield",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/127605180@N04/15337438899",
+  "pid": "15337438899",
+  "title": "Venus at dawn from Mount Haleakala east Maui Hawaii"
+ },
+ "f13.jpg": {
+  "artist": "jason jenkins",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/48048313@N02/8366582629",
+  "pid": "8366582629",
+  "title": "Venus and the Moon"
+ },
+ "f14.jpg": {
+  "artist": "Doc Searls",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/52614599@N00/104527864",
+  "pid": "104527864",
+  "title": "venus-moon.JPG"
+ },
+ "f15.jpg": {
+  "artist": "Izolda Trakhtenberg",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75857999@N03/21846223938",
+  "pid": "21846223938",
+  "title": "What lovely birthday gift. The moon, Venus, Mars, Jupiter, Mercury and the Sun a"
+ }
+}

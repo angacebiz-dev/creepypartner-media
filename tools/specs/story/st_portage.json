@@ -1,0 +1,1264 @@
+{
+ "id": "PortageUFO",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Before sunrise, two Ohio deputies chased something down the highway at a hundred and three miles an hour. They followed it for about eighty five miles, into another state.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 628,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/tips.mp4",
+     "t": 308,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Driving Tips', Sid Davis / Prelinger Archives (public domain)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 127,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "text": "The Air Force said it was the planet Venus.",
+   "shots": [
+    {
+     "img": "p_venus/f05.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ],
+   "hit": true,
+   "pause": 0.8
+  },
+  {
+   "id": "h3",
+   "text": "But on the front page of the Air Force's own file, right next to that answer, somebody wrote three words by hand.",
+   "shots": [
+    {
+     "img": "p_bb/card.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/notagree.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "h4",
+   "text": "Do not agree.",
+   "shots": [
+    {
+     "img": "p_bb/notagree2.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 1.4,
+   "hit": true
+  },
+  {
+   "id": "h5",
+   "text": "This is a true story. The case file is ninety pages long, and it's public. The links are in the description. Where the reports disagree, I'll tell you.",
+   "card": "This is a true story.\nThe sources are in the description.",
+   "pause": 0.8
+  },
+  {
+   "id": "a1",
+   "text": "April 17th, 1966. A Sunday. Portage County, Ohio, a little after five in the morning.",
+   "shots": [
+    {
+     "img": "p_ohio/f10.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Ravenna, Ohio, today. "
+    },
+    {
+     "img": "p_ohio/f07.jpg",
+     "mode": "pan",
+     "tint": null,
+     "note": "Ravenna, Ohio, today. "
+    }
+   ],
+   "chapter": "PART ONE|Route 224"
+  },
+  {
+   "id": "a2",
+   "text": "Deputy Dale Spaur was thirty four. Riding with him was Wilbur Neff, a special deputy, twenty six. His friends called him Barney.",
+   "card": "Dale Spaur, 34\nWilbur 'Barney' Neff, 26",
+   "cps": 12
+  },
+  {
+   "id": "a3",
+   "text": "They had stopped on Route 224, near the little town of Atwater, to look at a car somebody had left on the side of the road.",
+   "shots": [
+    {
+     "vid": "vid/yourpol.mp4",
+     "t": 245.3,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real officers: 'Your Police', 1953, Prelinger Archives (public domain)",
+     "trim": 0.05
+    },
+    {
+     "img": "p_road/f00.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Spaur said he always looked behind him, so nobody could walk up on him. So he turned around, and looked at the woods. And there was a light in the trees.",
+   "shots": [
+    {
+     "img": "p_trees/f07.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "p_trees/f13.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo, not the real light. "
+    }
+   ],
+   "hit": true,
+   "pause": 0.8
+  },
+  {
+   "id": "a5",
+   "text": "The next day he told the Air Force what happened, over the phone. The notes from that call are in the file. He said it came up out of the woods and moved toward them, and it got so bright they couldn't look straight at it.",
+   "shots": [
+    {
+     "img": "p_bb/tel0.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_field/f04.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo, not the real woods. "
+    },
+    {
+     "img": "p_road/f02.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo, not the real light. "
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Then it came right over the car. And it stopped.",
+   "shots": [
+    {
+     "img": "p_bb/form.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 1.0,
+   "hit": true
+  },
+  {
+   "id": "a7",
+   "text": "The whole area lit up. He said it was like looking at an arc welder. And the only sound was a hum, like a power transformer.",
+   "shots": [
+    {
+     "img": "p_bb/light.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_field/f13.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "a8",
+   "text": "Spaur said he looked down at his own hands and his clothes, to see if they were burning. They weren't.",
+   "shots": [
+    {
+     "img": "p_trees/f04.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo, not the real woods. "
+    },
+    {
+     "img": "p_road/f03.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "a9",
+   "text": "He got on the radio. Years later, a Cleveland paper reported that the first order he got was to shoot it, and that a sergeant took it back. The Air Force notes only say this. Keep calm, and keep it in sight.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 75,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 54.5,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    },
+    {
+     "img": "p_radio/f00.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "text": "Then it started to move, east. So they got in the car, and they went after it.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 119,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/few.mp4",
+     "t": 129,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Few Too Many', Prelinger Archives",
+     "trim": 0.05
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "b1",
+   "text": "At first they were doing about eighty. Then it sped up, and so did they.",
+   "shots": [
+    {
+     "vid": "vid/tips.mp4",
+     "t": 44,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Driving Tips', Sid Davis / Prelinger Archives (public domain)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 310,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    }
+   ],
+   "chapter": "PART TWO|103 Miles an Hour"
+  },
+  {
+   "id": "b2",
+   "text": "Both men filled out Air Force forms by hand. Both were asked how fast they were moving. And both of them wrote the same number. One hundred and three.",
+   "shots": [
+    {
+     "img": "p_bb/n103.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/s103.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "The form also asks for a drawing. This one is Neff's. A round thing, with an antenna on one side, and light coming off the bottom.",
+   "shots": [
+    {
+     "img": "p_bb/sketchN.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "And this one is Spaur's. The names are blacked out, but the ages and the towns match. It looks like an ice cream cone. He wrote that it was thirty five to fifty feet across, and never more than a hundred and fifty feet away from him.",
+   "shots": [
+    {
+     "img": "p_bb/sketchS.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/sdist.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "Next question. What else would look like this in the sky? Neff wrote, I never seen anything like it before. Spaur wrote, I've never seen anything like this in my life.",
+   "shots": [
+    {
+     "img": "p_bb/neverN.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/neverS.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "They went past Salem, and on toward the Pennsylvania line. In a town called East Palestine, a patrolman named Wayne Huston was listening to all of it on his radio.",
+   "shots": [
+    {
+     "img": "p_bb/map.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    },
+    {
+     "img": "p_east/f01.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "East Palestine, Ohio, today. "
+    },
+    {
+     "img": "p_east/f07.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "East Palestine, Ohio, today. "
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "text": "He drove out to the main road, and he waited. He said it went right over him, about eight hundred feet up, shaped like an ice cream cone with the point down. Then the deputies came flying by behind it. He pulled out, and he joined them.",
+   "shots": [
+    {
+     "img": "p_venus/f07.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo. "
+    },
+    {
+     "img": "p_trees/f06.jpg",
+     "mode": "pan",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 134,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/few.mp4",
+     "t": 172.1,
+     "tint": "deep",
+     "rate": 0.6,
+     "label": "File film, not the real chase: 'Few Too Many', Prelinger Archives",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "text": "Now it was two police cars, from two different towns, crossing into Pennsylvania.",
+   "shots": [
+    {
+     "vid": "vid/tips.mp4",
+     "t": 304,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Driving Tips', Sid Davis / Prelinger Archives (public domain)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 206,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "Near the town of Rochester, they got tangled up in the bridges, and they lost it. Then Spaur came out from under a bridge. And he told reporters this.",
+   "shots": [
+    {
+     "img": "p_roch/f06.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Near Bridgewater and Rochester, Pennsylvania, today. "
+    },
+    {
+     "img": "p_roch/f08.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Near Bridgewater and Rochester, Pennsylvania, today. "
+    },
+    {
+     "img": "p_roch/f00.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "Old postcard, Rochester, Pennsylvania. "
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "It came down and waited for us. Just as though it knew.",
+   "card": "\"It came down and waited for us,\njust as though it knew.\"",
+   "cps": 16,
+   "pause": 1.4,
+   "hit": true
+  },
+  {
+   "id": "b11",
+   "text": "It ended in a little railroad town called Conway. Spaur was almost out of gas. He pulled over next to a local officer, Frank Panzanella, who was already standing there, looking up.",
+   "shots": [
+    {
+     "img": "p_beaver/f05.jpg",
+     "mode": "pan",
+     "tint": "night",
+     "note": "Conway rail yard, Pennsylvania. "
+    },
+    {
+     "img": "p_gas/f00.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo, not the real station. "
+    },
+    {
+     "img": "p_roch/f12.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Bridgewater, Pennsylvania, today. "
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "text": "He'd been watching a light for a while. So now there were four officers, from three police departments, standing by the road, all looking at the same spot in the sky.",
+   "shots": [
+    {
+     "img": "p_venus/f14.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "p_venus/f09.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "text": "Panzanella said it climbed until it was about as big as the tip of a ballpoint pen. By then, the sun was coming up.",
+   "shots": [
+    {
+     "img": "p_venus/f12.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "p_venus/f11.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. "
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "b14",
+   "text": "How it left depends on who you read. The papers said it went straight up. But the Air Force form asks, did the object disappear while you were watching it? And both deputies wrote, no.",
+   "shots": [
+    {
+     "img": "p_bb/noN.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/noS.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "c1",
+   "text": "Back in Portage County, there was another witness, and he had a camera.",
+   "shots": [
+    {
+     "img": "p_ohio/f13.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "Ravenna, Ohio, today. "
+    },
+    {
+     "img": "p_ohio/f03.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "Ravenna, Ohio, today. "
+    }
+   ],
+   "chapter": "PART THREE|The Photograph"
+  },
+  {
+   "id": "c2",
+   "text": "Gerald Buchert was the police chief in the village of Mantua. He heard the radio calls, and he saw a bright light too. He woke up his wife, and he took pictures of it from in front of his house. He said it looked like two table saucers, put together.",
+   "shots": [
+    {
+     "img": "p_bb/camera.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_venus/f06.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "p_road/f07.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "Newspapers printed one of the pictures. The Air Force asked for the negative, and he mailed it in.",
+   "shots": [
+    {
+     "img": "p_bb/neg2.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    },
+    {
+     "img": "p_bb/neg1.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Their lab said the bright light wasn't on it at all. The marks were damage, from old film and bad handling.",
+   "shots": [
+    {
+     "img": "p_bb/photo.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "Then he got a letter from Major Hector Quintanilla, the man who ran Project Blue Book, the Air Force office for UFO reports. It said that what the chief saw was probably Venus, and that his camera couldn't have caught it anyway.",
+   "shots": [
+    {
+     "img": "p_bb/letter.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "vid": "vid/ufoint.mp4",
+     "t": 217,
+     "tint": "grey",
+     "rate": 0.55,
+     "label": "Air Force officers talking about UFOs on film. National Archives 342-USAF-42990. Not this case",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "The radar didn't help, either. A radar squadron outside Pittsburgh said there was nothing on the screen. The airport said the same.",
+   "shots": [
+    {
+     "vid": "vid/radar.mp4",
+     "t": 1251,
+     "tint": "grey",
+     "rate": 0.8,
+     "label": "File film: 'Radar and Its Applications', 1962, U.S. National Archives (public domain)",
+     "trim": 0.05
+    },
+    {
+     "img": "p_bb/radar.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "vid": "vid/radar.mp4",
+     "t": 2344.7,
+     "tint": "grey",
+     "rate": 0.55,
+     "label": "File film: 'Radar and Its Applications', 1962, U.S. National Archives (public domain)",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "Some papers said jets went up after it. The Air Force file says they never did.",
+   "shots": [
+    {
+     "img": "p_f102/f02.jpg",
+     "mode": "in",
+     "tint": "grey",
+     "note": "F-102 jets. File photo. "
+    },
+    {
+     "img": "p_bb/scram.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "d1",
+   "text": "About a week later, the Air Force gave its answer.",
+   "shots": [
+    {
+     "img": "p_bb/report.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "chapter": "PART FOUR|The Answer"
+  },
+  {
+   "id": "d2",
+   "text": "First, they said, the deputies saw a satellite go over. When it faded, Spaur's eyes landed on the planet Venus. And he chased Venus the rest of the way.",
+   "shots": [
+    {
+     "img": "p_trees/f08.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "p_bb/venus.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "Spaur told a newspaper the Air Force had called him twice. One call lasted about two and a half minutes. The other, about a minute and a half.",
+   "card": "Call one: 2 and a half minutes.\nCall two: 1 and a half minutes.",
+   "cps": 13
+  },
+  {
+   "id": "d4",
+   "text": "People in Portage County were furious. A local judge, who used to be a congressman himself, wrote to Washington. He called the Venus answer ridiculous. And he said nobody had even come out to talk to the men.",
+   "shots": [
+    {
+     "img": "p_bb/judge1.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/judge.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/judge2.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "text": "After that, the major did come. The deputies' forms are dated May 10th. The answer didn't change.",
+   "shots": [
+    {
+     "vid": "vid/ufoint.mp4",
+     "t": 66,
+     "tint": "grey",
+     "rate": 0.8,
+     "label": "Air Force officers talking about UFOs on film. National Archives 342-USAF-42990. Not this case",
+     "trim": 0.05
+    },
+    {
+     "img": "p_ohio/f11.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Ravenna, Ohio, today. "
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "text": "But there's a memo in the file that most people never see. An airman called around, trying to find out which satellite it was. He asked about Echo first. Echo was a giant silver balloon in orbit, and you could see it with your own eyes.",
+   "shots": [
+    {
+     "img": "p_bb/echo1.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_nasa/LRC-1958-B701_P-03598.jpg",
+     "mode": "in",
+     "tint": "grey"
+    },
+    {
+     "img": "p_nasa/PIA21114.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "d7",
+   "text": "NASA told him, definitely not Echo. Both of the Echo satellites were over the southern hemisphere that morning.",
+   "shots": [
+    {
+     "img": "p_bb/echo.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_nasa/LRC-1958-B701_P-03603.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "d8",
+   "text": "He asked about another kind, called Pegasus, but nobody he reached was tracking those. They checked weather balloons, and secret balloons too. Those didn't fit. We went through the whole file, and we couldn't find a page that says which satellite it was.",
+   "shots": [
+    {
+     "img": "p_bb/balloon.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "vid": "vid/radar.mp4",
+     "t": 1398.6,
+     "tint": "grey",
+     "rate": 0.6,
+     "label": "File film: 'Radar and Its Applications', 1962, U.S. National Archives (public domain)",
+     "trim": 0.05
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "e1",
+   "text": "So, was it real? Let's be fair about this, because the case for Venus is a lot better than it sounds.",
+   "shots": [
+    {
+     "img": "p_venus/f00.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. "
+    }
+   ],
+   "chapter": "PART FIVE|Real or Fake?"
+  },
+  {
+   "id": "e2",
+   "text": "We worked out what was in the sky that morning. Venus had been up for about an hour. It was the brightest thing out there besides the moon, and it was low, a little south of east.",
+   "shots": [
+    {
+     "img": "p_bb/sky.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    },
+    {
+     "img": "p_venus/f10.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "text": "And that's the way the road runs. Go from Atwater to Conway, and you're heading the same way, a little south of east. So for most of that chase, Venus was somewhere out in front of them.",
+   "shots": [
+    {
+     "img": "p_bb/map.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    },
+    {
+     "img": "p_bb/sky.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "text": "You know how the moon seems to follow your car? It speeds up when you speed up. When you stop, it waits for you. Venus does the exact same thing. A writer named Robert Sheaffer has made that case for years.",
+   "shots": [
+    {
+     "img": "p_moon/f07.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "vid": "vid/tips.mp4",
+     "t": 196,
+     "tint": "deep",
+     "rate": 0.6,
+     "label": "File film, not the real chase: 'Driving Tips', Sid Davis / Prelinger Archives (public domain)",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 122.5,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "text": "But look at what Spaur said on the phone, one day later. There was a partial moon, he said, and there was one other object, like a star, to the right of the moon.",
+   "shots": [
+    {
+     "img": "p_bb/star.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "e6",
+   "text": "We checked. Venus was up and to the right of the moon that morning. So it sounds like he saw Venus, and he saw the thing he was chasing, too.",
+   "shots": [
+    {
+     "img": "p_bb/sky.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    },
+    {
+     "img": "p_moon/f08.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "The moon and Venus on another morning. "
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "e7",
+   "text": "And Venus doesn't hum. It doesn't come up out of the woods from the west. And it doesn't light up the ground under your feet.",
+   "shots": [
+    {
+     "img": "p_field/f12.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo, not the real light. "
+    },
+    {
+     "img": "p_venus/f03.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "text": "There's one more opinion in the file. William Powers worked for the Air Force's own science adviser. He talked to the men, and he said they probably started out with a real object, lost it, and then saw Venus. Later he wrote to Spaur, and he took back the part about Venus.",
+   "shots": [
+    {
+     "img": "p_bb/powers.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_hynek/f04.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "An observatory. File photo. "
+    },
+    {
+     "img": "p_hynek/f03.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "text": "So here's what we have. At least five officers who say they saw something. No radar. No good photo. And on the line for physical evidence, no.",
+   "shots": [
+    {
+     "img": "p_bb/phys.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "vid": "vid/radar.mp4",
+     "t": 1347,
+     "tint": "grey",
+     "rate": 0.8,
+     "label": "File film: 'Radar and Its Applications', 1962, U.S. National Archives (public domain)",
+     "trim": 0.05
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "f1",
+   "text": "It didn't end on that road for Dale Spaur.",
+   "shots": [
+    {
+     "img": "p_road/f01.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. "
+    }
+   ],
+   "chapter": "PART SIX|What It Did to Them",
+   "pause": 0.8
+  },
+  {
+   "id": "f1b",
+   "text": "The papers say he saw it one more time. It was a night in June, and he was driving on the interstate, alone. He looked up, and there it was. The radio room had picked a code name for it by then, so nobody listening in would know. They called it Floyd. That was Spaur's own middle name.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 628,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    },
+    {
+     "img": "p_trees/f05.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo. "
+    },
+    {
+     "img": "p_venus/f02.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "f1c",
+   "text": "He whispered, Floyd's here with me. Then he pulled over, lit a cigarette, and stared at the floor of the car for almost fifteen minutes. When he looked up, it was gone.",
+   "shots": [
+    {
+     "img": "p_road/f02.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo. "
+    },
+    {
+     "img": "p_field/f13.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo. "
+    }
+   ],
+   "pause": 1.2,
+   "hit": true
+  },
+  {
+   "id": "f2",
+   "text": "People laughed at him. Six months later, a reporter found him living in a motel room in Solon, Ohio, working as a painter. At the end of July he'd been jailed for assaulting his wife, and he turned in his badge. His marriage was over.",
+   "shots": [
+    {
+     "img": "p_motel/f01.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo, not the real motel. "
+    },
+    {
+     "img": "p_solon/f01.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Solon, Ohio. "
+    },
+    {
+     "img": "p_gas/f01.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. "
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "text": "He said, if I could change all that I have done in my life, I would change just one thing. And that would be the night we chased that damn thing. That saucer.",
+   "card": "\"I would change just one thing.\nAnd that would be the night\nwe chased that damn thing.\"",
+   "cps": 11,
+   "pause": 1.3
+  },
+  {
+   "id": "f4",
+   "text": "A sergeant who worked with him believed the story, but he wasn't sure all of those troubles came from the UFO.",
+   "shots": [
+    {
+     "img": "p_ohio/f02.jpg",
+     "mode": "pan",
+     "tint": "night",
+     "note": "Ravenna, Ohio, today. "
+    },
+    {
+     "vid": "vid/yourpol.mp4",
+     "t": 257,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real officers: 'Your Police', 1953, Prelinger Archives (public domain)",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "text": "Wayne Huston quit the police a few months after the chase, and went to Seattle to drive a bus. He said people laughed at him. Neff's wife said that after the chase he was real white, almost in a state of shock. Once, he told her, if that thing landed in my back yard, I wouldn't tell a soul.",
+   "shots": [
+    {
+     "img": "p_east/f03.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "East Palestine, Ohio, today. "
+    },
+    {
+     "img": "p_ohio/f08.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Ravenna, Ohio, today. "
+    },
+    {
+     "img": "p_ohio/f00.jpg",
+     "mode": "pan",
+     "tint": "night",
+     "note": "A house in Ravenna, Ohio, today. Not the family's home. "
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "text": "In 1977 you could see a scene a lot like it in a movie theater. Smithsonian magazine says this chase is one of the cases behind Close Encounters of the Third Kind.",
+   "shots": [
+    {
+     "vid": "vid/few.mp4",
+     "t": 162,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Few Too Many', Prelinger Archives",
+     "trim": 0.05
+    },
+    {
+     "vid": "vid/tips.mp4",
+     "t": 459,
+     "tint": "deep",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Driving Tips', Sid Davis / Prelinger Archives (public domain)",
+     "trim": 0.05
+    }
+   ]
+  },
+  {
+   "id": "f7",
+   "text": "Spaur's son says his father died in 1983. He says his dad always told him, I wish I'd never seen it.",
+   "shots": [
+    {
+     "img": "p_venus/f04.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "f8",
+   "text": "Project Blue Book closed in 1969. Out of more than twelve thousand reports, seven hundred and one are still unidentified. On paper, this one was solved. It says Venus.",
+   "shots": [
+    {
+     "vid": "vid/radar.mp4",
+     "t": 1104.6,
+     "tint": "grey",
+     "rate": 0.7,
+     "label": "File film: 'Radar and Its Applications', 1962, U.S. National Archives (public domain)",
+     "trim": 0.05
+    },
+    {
+     "img": "p_bb/card.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "f9",
+   "text": "Except for those three words. Do not agree. After them there are three initials. To us, they look like J. A. H. The Air Force's science adviser on Blue Book was an astronomer. His name was J. Allen Hynek.",
+   "shots": [
+    {
+     "img": "p_bb/notagree.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_bb/notagree2.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 1.0,
+   "hit": true
+  },
+  {
+   "id": "f10",
+   "text": "We can't prove that it's his handwriting. But somebody read all of this, and didn't believe the answer.",
+   "shots": [
+    {
+     "img": "p_bb/notagree2.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "p_venus/f08.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ],
+   "pause": 1.2
+  },
+  {
+   "id": "f11",
+   "text": "So what do you think they were chasing? Real, or Venus? Tell me in the comments. And subscribe, because there are more true stories like this one on the way.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 630,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real chase: 'Signal 30', Ohio State Highway Patrol, 1959 (Prelinger / archive.org)",
+     "trim": 0.05
+    },
+    {
+     "img": "p_road/f00.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    }
+   ],
+   "pause": 1.0
+  }
+ ]
+}

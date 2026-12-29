@@ -1,6 +1,6 @@
 """STORY: 8-20 min true-story YouTube videos (Lodo, Dec 28 2026). Forest/road footage + photos, typewriter text, calm voice. No Partner face.
 Usage: python3 story.py <wk dir>/spec.json [--voice-only] [--revoice] [--sheet] [--rerender]
-spec {id, speed, lines:[{id, text, pause, chapter "ONE|THE GAME", card "typed text" , hit, shots:[{img|vid, t (clip start s), label, tint night|grey|dark|cold|null, mode in|out|pan|panl, focus, focus_x}]}]}
+spec {id, speed, lines:[{id, text, pause, chapter "ONE|THE GAME", card "typed text" , hit, shots:[{img|vid, t (clip start s), label, tint night|grey|dark|cold|null, mode in|out|pan|panl|doc, scrim true (dark caption band for bright pages), focus, focus_x}]}]}
 "card" = the words are typed on screen (black if no shots). Paths relative to /home/claude/partner/wk. Output CP_STORY_<id>.mp4 (<95 MB) + sheet.jpg
 """
 import json, os, re, subprocess, sys, multiprocessing as mp
@@ -45,13 +45,14 @@ def credit(s):
     if c not in CR: CR[c]=json.load(open(c)) if os.path.exists(c) else {}
     m=CR[c].get(os.path.basename(p)); 
     return "" if not m else s.get("note","")+(m.get("text") or f"Photo: {re.sub(r'\\s+',' ',m.get('artist','?')).split(' from ')[0][:40]} / {m.get('license')} / {m.get('src','Flickr')}")
-TINT={"night":(.74,.60,.51),"grey":None,"dark":(.76,.76,.76),"cold":(.88,.74,.66),None:(.86,.84,.82)} # BGR
+TINT={"deep":(.60,.44,.36),"night":(.74,.60,.51),"grey":None,"dark":(.76,.76,.76),"cold":(.88,.74,.66),None:(.86,.84,.82)} # BGR
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32); VIG=np.clip(1.05-1.15*(((xx-W/2)/W)**2+((yy-H/2)/H)**2),0,1)[...,None]
 def tint(a,t):
     if t=="grey": g=cv2.cvtColor(a,cv2.COLOR_BGR2GRAY); return cv2.cvtColor((g*.72).astype(np.uint8),cv2.COLOR_GRAY2BGR)
     g=cv2.cvtColor(a,cv2.COLOR_BGR2GRAY)[...,None]; a=a*.72+g*.28   # muted look
     return np.clip(a*np.array(TINT.get(t,TINT[None]),np.float32),0,255).astype(np.uint8)
 EX=1.14
+SCR=(1-.80*np.clip(np.linspace(0,3.2,370),0,1))[:,None,None].astype(np.float32)   # dark band under captions on bright pages ("scrim":true); mode "doc" = whole picture, slow push
 def still(s):
     im=cv2.imread(WK+s["img"]); tw,th=int(W*EX),int(H*EX); h,w=im.shape[:2]
     if w/h<1.2:
@@ -62,7 +63,7 @@ def still(s):
     return (tint(a,s.get("tint")).astype(np.float32))
 VX=cv2.resize(VIG,(int(W*EX),int(H*EX)))[...,None]
 def move(a,s,p):
-    ah,aw=a.shape[:2]; m=s.get("mode","in"); z=1.0+(.10*p if m=="in" else .10*(1-p) if m=="out" else .02); cw,ch=aw/EX/z,ah/EX/z
+    ah,aw=a.shape[:2]; m=s.get("mode","in"); z=1.0+(.10*p if m=="in" else .10*(1-p) if m=="out" else -.115+.05*p if m=="doc" else .02); cw,ch=aw/EX/z,ah/EX/z
     cx=aw/2; 
     if m in("pan","panl"): q=p if m=="pan" else 1-p; cx=cw/2+(aw-cw)*q
     M=np.array([[cw/W,0,cx-cw/2],[0,ch/H,(ah-ch)/2]],np.float32); return cv2.warpAffine(a,M,(W,H),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP,borderMode=cv2.BORDER_REFLECT)
@@ -124,6 +125,7 @@ def part(ix,f0,f1,only=None):
             for l in ls: out.append(l[:max(k,0)] or " "); k-=len(l)
             text(fr,out,62,H//2-42*len(ls))
         c=next((c for c in CAP if c[0]<=t<c[1]),None)
+        if isinstance(s,dict) and s.get("scrim"): fr[H-370:]*=SCR
         if c: text(fr,wrap(c[2],52,1560),52,H-200 if len(wrap(c[2],52,1560))<2 else H-262)
         if isinstance(s,dict):
             r=credit(s); r and text(fr,[r],20,H-38,(185,185,180),x=24,sw=2,right=True)
