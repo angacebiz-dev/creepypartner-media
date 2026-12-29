@@ -1,0 +1,146 @@
+[
+ {
+  "id": "BelieveKid",
+  "img": "q_play/f07.jpg",
+  "text": "Ruin my sleep.\nWhat did you see as a kid that nobody believed?",
+  "tail": "(creepiest story wins)",
+  "sound": 2,
+  "focus": 1.0,
+  "bright": 1.15
+ },
+ {
+  "id": "HotelNight",
+  "img": "q_motel/f01.jpg",
+  "text": "Make me cancel my room.\nWhat's the scariest thing that ever happened to you in a hotel?",
+  "tail": "(scariest story wins)",
+  "sound": 1,
+  "focus": 0.62
+ },
+ {
+  "id": "WoodsSound",
+  "img": "q_wood/f05.jpg",
+  "text": "Talk me out of camping.\nWhat did you hear in the woods that you still can't explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 3,
+  "focus_x": 0.22,
+  "bright": 1.2
+ },
+ {
+  "id": "EmptyRoad",
+  "img": "q_road/f04.jpg",
+  "text": "I have a long drive tonight.\nWhat's the creepiest thing you ever saw on an empty road?",
+  "tail": "(creepiest story wins)",
+  "sound": 1,
+  "bright": 1.35,
+  "focus": 0.75
+ },
+ {
+  "id": "NightShift",
+  "img": "q_hall/f10.jpg",
+  "text": "Night shift workers only.\nWhat happened that you never told your boss?",
+  "tail": "(creepiest story wins)",
+  "sound": 3
+ },
+ {
+  "id": "NewHouse",
+  "img": "q_base/f00.jpg",
+  "text": "Don't make me go down there.\nWhat's the weirdest thing you found after moving into a house?",
+  "tail": "(weirdest find wins)",
+  "sound": 1,
+  "focus": 0.6
+ },
+ {
+  "id": "KidSaid",
+  "img": "q_hall/f05.jpg",
+  "text": "I need the lights on for this.\nWhat did a little kid say that still gives you chills?",
+  "tail": "(creepiest quote wins)",
+  "sound": 2
+ },
+ {
+  "id": "TownPlace",
+  "img": "q_play/f15.jpg",
+  "text": "Every town has one.\nWhere does nobody in your town go after dark, and why?",
+  "tail": "(creepiest place wins)",
+  "sound": 1
+ },
+ {
+  "id": "NursesKnow",
+  "img": "q_hall/f00.jpg",
+  "text": "Nurses, we know you've seen it.\nWhat happened on your floor that you can't explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 3,
+  "focus": 0.5
+ },
+ {
+  "id": "GrandmaWarned",
+  "img": "q_wood/f13.jpg",
+  "text": "They tried to tell us.\nWhat did your grandparents warn you about that turned out to be true?",
+  "tail": "(creepiest warning wins)",
+  "sound": 2,
+  "bright": 1.5
+ },
+ {
+  "id": "HomeAlone",
+  "img": "q_base/f15.jpg",
+  "text": "Nobody else was home.\nSo what did you hear?",
+  "tail": "(scariest story wins)",
+  "sound": 3,
+  "bright": 1.2
+ },
+ {
+  "id": "GutFeeling",
+  "img": "q_hall/f12.jpg",
+  "text": "You almost went. You didn't.\nWhen did a bad feeling save your life?",
+  "tail": "(wildest story wins)",
+  "sound": 1
+ },
+ {
+  "id": "WrongPlace",
+  "img": "q_hall/f08.jpg",
+  "text": "You walked in and it felt wrong.\nWhere were you, and what happened there?",
+  "tail": "(creepiest place wins)",
+  "sound": 2
+ },
+ {
+  "id": "NewYearsEve",
+  "img": "q_road/f00.jpg",
+  "text": "One more night of 2026.\nWhat's the creepiest thing that happened to you this year?",
+  "tail": "(creepiest story wins)",
+  "sound": 1,
+  "bright": 1.2
+ },
+ {
+  "id": "CornerEye",
+  "img": "q_play/f14.jpg",
+  "text": "You saw someone standing there.\nThen you looked again. What happened?",
+  "tail": "(creepiest story wins)",
+  "sound": 3,
+  "focus_x": 0.6
+ },
+ {
+  "id": "FactLincoln",
+  "img": "linc/f06.jpg",
+  "text": "Creepy fact: in 1876, a gang broke into Abraham Lincoln's tomb to steal his body.\nThey were already dragging the coffin out when agents moved in.",
+  "sound": 1,
+  "dur": 9,
+  "bright": 0.42,
+  "color": 0.15
+ },
+ {
+  "id": "FactBreadBox",
+  "img": "msp4/f10.jpg",
+  "text": "Creepy fact: in 1967, a man escaped a Missouri prison hidden in a bread box.\nLess than a year later, Martin Luther King Jr. was dead. That man pleaded guilty.",
+  "sound": 3,
+  "dur": 9.5,
+  "bright": 0.8
+ },
+ {
+  "id": "FactDenverPark",
+  "img": "chp/f15.jpg",
+  "text": "Creepy fact: people picnic in this Denver park every summer.\nThe city library says at least 2,000 graves under the grass were never moved.",
+  "sound": 2,
+  "dur": 9,
+  "bright": 0.42,
+  "color": 0.2
+ }
+]
