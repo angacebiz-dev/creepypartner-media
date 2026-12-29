@@ -49,6 +49,7 @@ PHONFIX = {"kˈɑːkspʊɹ": "kˈɒkspɜː", "ˈɑːɡdən": "ˈɒɡdən", "dˈ�
 
 
 PRON.update({"Pinchot": "Pin show", "CeSar": "Seezar", "Monte": "Monty"})  # Dec 20
+PHONFIX.update({"hˈɑːfmən": "hˈɒfmən", "dˈɑːni": "dˈɒni"})  # Hoffman, Donnie (Dec 29 PM)
 PHONFIX.update({"nˈɑːk": "nˈɒk", "dˈɑːn ": "dˈɒn "})  # knock (Dec 20)
 PHONFIX.update({"æʃtˈæbjʊlə": "ˌæʃtəbjˈuːlə", "fiˈɑːnsˈeɪ": "fiˈɒnseɪ", "fɚɡˈɑːʔn": "fəɡˈɒtən", "mˈɑːnjuːmənt": "mˈɒnjuːmənt", "pɹˈɑːbəbli": "pɹˈɒbəbli", "θɹˈɑːɾəl": "θɹˈɒtəl"})  # Dec 21 (Ashtabula = ash tuh BYOO luh)
 def speak(k, text, **kw):
