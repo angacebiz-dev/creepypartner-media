@@ -164,5 +164,7 @@ if __name__=="__main__":
         assert all(p.exitcode==0 for p in P); open("l.txt","w").write("file part0.mp4\nfile part1.mp4\n"); subprocess.run("ffmpeg -loglevel error -y -f concat -i l.txt -c copy frames.mp4",shell=True,check=True); os.remove("part0.mp4"); os.remove("part1.mp4")
     music(); fin=f"CP_STORY_{ID}.mp4"; vb=int(min(5000,(92e6*8/TOTAL-135000)/1000))
     subprocess.run(["ffmpeg","-loglevel","error","-y","-i","voice.wav","-i","bed.wav","-filter_complex","[0:a]loudnorm=I=-17:TP=-2[v];[1:a]volume=0.55[b];[v][b]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.85[a]","-map","[a]","-t",str(TOTAL),"-ac","2","-ar","48000","mix.wav"],check=True)
-    for ps in (1,2): subprocess.run(["ffmpeg","-loglevel","error","-y","-i","frames.mp4","-i","mix.wav","-c:v","libx264","-preset","veryfast" if ps==1 else "fast","-b:v",f"{vb}k","-maxrate",f"{vb*3}k","-bufsize",f"{vb*6}k","-pix_fmt","yuv420p","-pass",str(ps),"-passlogfile","pl"]+(["-an","-f","mp4","/dev/null"] if ps==1 else ["-c:a","aac","-b:a","128k","-shortest","-movflags","+faststart",fin]),check=True)
+    for ps in (1,2):
+        if ps==1 and os.path.exists("pl-0.log.mbtree") and os.path.getmtime("pl-0.log.mbtree")>os.path.getmtime("frames.mp4"): continue   # pass 1 already done (resume after a cut-off run)
+        subprocess.run(["ffmpeg","-loglevel","error","-y","-i","frames.mp4","-i","mix.wav","-c:v","libx264","-preset","veryfast" if ps==1 else "fast","-b:v",f"{vb}k","-maxrate",f"{vb*3}k","-bufsize",f"{vb*6}k","-pix_fmt","yuv420p","-pass",str(ps),"-passlogfile","pl"]+(["-an","-f","mp4","/dev/null"] if ps==1 else ["-c:a","aac","-b:a","128k","-shortest","-movflags","+faststart",fin]),check=True)
     print("DONE",fin,os.path.getsize(fin)//10**6,"MB",round(TOTAL,1),"s")
