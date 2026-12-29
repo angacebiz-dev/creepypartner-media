@@ -1,0 +1,34 @@
+{
+ "f03.jpg": {
+  "artist": "Jim Reynolds",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22324943@N00/1355451300",
+  "pid": "1355451300",
+  "title": "Hull House, upstairs left"
+ },
+ "f00.jpg": {
+  "artist": "Jim Reynolds",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22324943@N00/1354559705",
+  "pid": "1354559705",
+  "title": "Hull house, garden"
+ },
+ "f01.jpg": {
+  "artist": "Jim Reynolds",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22324943@N00/1356299306",
+  "pid": "1356299306",
+  "title": "Jane Addams' Hull House"
+ },
+ "f02.jpg": {
+  "artist": "Jim Reynolds",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22324943@N00/1355451112",
+  "pid": "1355451112",
+  "title": "Hull house, main staircase"
+ }
+}

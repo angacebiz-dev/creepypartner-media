@@ -1,0 +1,64 @@
+[
+ {
+  "id": "ThriftShop",
+  "img": "q_oldph/f01.jpg",
+  "text": "You took it home anyway.\nWhat's the creepiest thing you ever bought at a thrift store or antique shop?",
+  "tail": "(creepiest story wins)",
+  "sound": 1,
+  "bright": 0.9
+ },
+ {
+  "id": "ParkingGarage",
+  "img": "q_garage/f11.jpg",
+  "text": "Empty level. One light flickering.\nWhat happened to you in a parking garage at night?",
+  "tail": "(creepiest story wins)",
+  "sound": 2,
+  "bright": 0.85
+ },
+ {
+  "id": "FactHullHouse",
+  "img": "hull/f02.jpg",
+  "text": "Creepy fact: in the 1910s, crowds packed Chicago's Hull-House to see a 'Devil Baby.'\nThere was no baby. Jane Addams wrote it all down in 1916.",
+  "sound": 3,
+  "bright": 0.6
+ },
+ {
+  "id": "KnockNight",
+  "img": "q_door/f07.jpg",
+  "text": "It was after midnight.\nWho knocked on your door at night, and what happened?",
+  "tail": "(creepiest story wins)",
+  "sound": 1,
+  "bright": 0.75
+ },
+ {
+  "id": "DollMoved",
+  "img": "q_toy/f00.jpg",
+  "text": "Somebody moved it. Nobody admits it.\nWhat did a doll or toy do in your house that you can't explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 2,
+  "bright": 0.8
+ },
+ {
+  "id": "OldPhoto",
+  "img": "q_antq/f09.jpg",
+  "text": "Look closer at the background.\nWhat's in an old family photo that nobody can explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 3,
+  "bright": 0.85
+ },
+ {
+  "id": "FactFortWarren",
+  "img": "fwg/f05.jpg",
+  "text": "Creepy fact: the earliest telling we found of Boston's 'Lady in Black' ghost is a 1944 book.\nIts own author wrote there was no guarantee any of it was true.",
+  "sound": 1,
+  "bright": 0.55
+ },
+ {
+  "id": "CampTent",
+  "img": "q_camp/f07.jpg",
+  "text": "Lights out. Then something outside the tent.\nWhat happened on a camping trip that you still can't explain?",
+  "tail": "(creepiest story wins)",
+  "sound": 2,
+  "bright": 0.5
+ }
+]

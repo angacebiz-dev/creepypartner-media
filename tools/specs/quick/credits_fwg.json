@@ -1,0 +1,34 @@
+{
+ "f00.jpg": {
+  "artist": "Eric Kilby",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8749778@N06/15529310871",
+  "pid": "15529310871",
+  "title": "Beware"
+ },
+ "f01.jpg": {
+  "artist": "Eric Kilby",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8749778@N06/18786017994",
+  "pid": "18786017994",
+  "title": "Seaward Wall"
+ },
+ "f02.jpg": {
+  "artist": "Eric Kilby",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8749778@N06/15579640215",
+  "pid": "15579640215",
+  "title": "Sidelit Arches"
+ },
+ "f05.jpg": {
+  "artist": "Matt Kieffer",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/24879135@N04/7433529266",
+  "pid": "7433529266",
+  "title": "Fort Warren, Georges Island Boston"
+ }
+}
