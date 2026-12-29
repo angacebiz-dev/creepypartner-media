@@ -1,0 +1,51 @@
+{
+ "name": "tbc",
+ "ritual": "Comment 'ACCEPT' or 'DECLINE'",
+ "slides": [
+  {
+   "text": "THE SHERIFF SENT OUT INVITATIONS TO A HANGING.",
+   "img": "tbc/f07.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Cochise County Courthouse, Tombstone, Arizona. Built in 1882 of red brick, with the sheriff's office and the county jail inside.",
+   "img": "tbc/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "December 1883: five outlaws robbed a store in Bisbee, and five people were killed. A sixth man, John Heath, was accused of planning it.",
+   "img": "tbc/f11.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Heath got life in prison. A mob didn't accept it. On February 22, 1884, they took him from this jail and hanged him from a telegraph pole.",
+   "img": "tbc/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The other five were sentenced to hang in the jail yard on March 28, 1884. Sheriff Jerome Ward sent out invitations.",
+   "img": "tbc/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A local businessman built a grandstand outside the yard and started selling seats at $1.50 each.",
+   "img": "tbc/f19.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Nellie Cashman, who helped the town's poor, was disgusted. The day before, she and the people she'd gathered chopped the grandstand to pieces.",
+   "img": "tbc/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "About 1,000 people still came to watch, the Tombstone Epitaph reported. The five are buried at Boothill.",
+   "img": "tbc/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Today the courthouse is a state historic park. A replica gallows stands in the courtyard, and the museum shows an invitation to a hanging.",
+   "img": "tbc/f03.jpg",
+   "tint": "dark"
+  }
+ ]
+}

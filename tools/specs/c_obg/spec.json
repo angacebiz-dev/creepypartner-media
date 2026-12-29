@@ -1,0 +1,51 @@
+{
+ "name": "obg",
+ "ritual": "Comment 'WELCOME HOME'",
+ "slides": [
+  {
+   "text": "SHE CAME HOME FROM ENGLAND IN A BARREL OF RUM.",
+   "img": "obg/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Old Burying Ground, Beaufort, North Carolina. Burials here go back to the early 1700s, and the town got the land in 1731.",
+   "img": "obg/f10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Sailors, soldiers, and Otway Burns, a captain in the War of 1812, with a cannon on top of his tomb.",
+   "img": "obg/f15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The story goes: a little girl begged her father, a ship's captain, to take her to England. He promised her mother he'd bring her home.",
+   "img": "obg/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "On the way back, she fell ill and died at sea.",
+   "img": "obg/f11.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He couldn't give her to the sea. So, the story says, he placed her in a keg of rum, and she was buried here still inside it.",
+   "img": "obg/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A wooden board marks the grave. People leave toys, necklaces, coins and seashells, so many that the staff have to clear them away.",
+   "img": "obg/f23.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Is it true? No record of the burial has been found. The local historical association's director said it may have started with a 1960s storytelling group.",
+   "img": "obg/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Some visitors say they've heard a little girl humming here at night. You can walk the cemetery yourself: her grave is stop 24 on the self-guided tour.",
+   "img": "obg/f25.jpg",
+   "tint": "grey"
+  }
+ ]
+}

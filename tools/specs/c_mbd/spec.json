@@ -1,0 +1,51 @@
+{
+ "name": "mbd",
+ "ritual": "Comment 'REAL' or 'STAGED'",
+ "slides": [
+  {
+   "text": "A TV GHOST TEAM CAME HERE AND FOUND THE TRICKS.",
+   "img": "mbd/f00.jpg",
+   "cover": true
+  },
+  {
+   "text": "Moss Beach, California, on the cliffs south of San Francisco. In 1927, Frank Torres built a speakeasy up here: Frank's Place.",
+   "img": "mbd/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "During Prohibition, whiskey was landed on the beach below, dragged up the cliff and driven to San Francisco. The plaque says it was never raided.",
+   "img": "mbd/f13.jpg",
+   "tint": "grey"
+  },
+  {
+   "text": "The legend: a woman who wore blue was seeing the piano player. One night, walking with him on the beach, she was stabbed to death.",
+   "img": "mbd2/f00.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Since then, the story says, the Blue Lady haunts the Distillery: a woman in the bathroom mirror, giggling, bottles that move by themselves.",
+   "img": "mbd2/f08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Unsolved Mysteries told her story. A parapsychologist says he heard an unfamiliar woman's voice say hello.",
+   "img": "mbd/f20.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "2008: the Ghost Hunters TV team came to investigate. They found devices built in to scare people: a face in a bathroom mirror, a speaker that laughed on a sensor.",
+   "img": "mbd2/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "They refused to investigate further. A former Disney employee said he built devices that made the chandeliers sway and a phone ring by itself.",
+   "img": "mbd2/f17.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Records naming the woman have proven hard to find, and SFGATE called her origin story 'suspect.' The Distillery still tells her legend.",
+   "img": "mbd/f15.jpg",
+   "tint": "dark"
+  }
+ ]
+}
