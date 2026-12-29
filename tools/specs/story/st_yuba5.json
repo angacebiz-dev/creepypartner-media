@@ -1,0 +1,883 @@
+{
+ "id": "YubaFive",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "h1",
+   "text": "On a Friday night in 1978, five friends drove home from a basketball game. They never got there.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 100,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 118,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "text": "Their car turned up on a mountain road, in the snow, miles in the wrong direction. It still had gas. It still ran.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 478,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_snow/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "text": "And more than nineteen miles past it, in a trailer stocked with food and fuel, searchers found one of them. He had starved.",
+   "shots": [
+    {
+     "img": "y_snow/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "q_wood/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "hit": true,
+   "pause": 1.0
+  },
+  {
+   "id": "h4",
+   "text": "This is a true story. Every fact in it comes from published reports, and the links are in the description. Where the reports disagree, I'll tell you.",
+   "card": "This is a true story.\nThe sources are in the description.",
+   "pause": 0.8
+  },
+  {
+   "id": "g1",
+   "text": "February 24th, 1978. Northern California, near Yuba City.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 45,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.5
+    }
+   ],
+   "chapter": "PART ONE|The Game"
+  },
+  {
+   "id": "g2",
+   "text": "Jack Madruga was thirty. He'd been in the Army, and the car was his, a turquoise and white 1969 Mercury Montego.",
+   "shots": [
+    {
+     "img": "y_car/f00.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "Same model of car, not the real one. "
+    },
+    {
+     "img": "y_car/f03.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "note": "Same model of car, not the real one. "
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "text": "His friends were Bill Sterling, twenty nine. Ted Weiher, thirty two. Jackie Huett, twenty four. And Gary Mathias, twenty five, who had been in the Army too.",
+   "card": "Jack Madruga, 30\nBill Sterling, 29\nTed Weiher, 32\nJackie Huett, 24\nGary Mathias, 25",
+   "cps": 11
+  },
+  {
+   "id": "g4",
+   "text": "Some of them had intellectual disabilities. Gary had been diagnosed with schizophrenia. And all five of them played on the same basketball team.",
+   "shots": [
+    {
+     "img": "y_gym/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_gym/f03.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "text": "That weekend was a big one. The very next day, they had a game of their own, in a tournament tied to the Special Olympics. The prize was a trip to Southern California.",
+   "shots": [
+    {
+     "img": "y_gym/f03.jpg",
+     "mode": "out",
+     "tint": "dark"
+    },
+    {
+     "img": "y_gym/f01.jpg",
+     "mode": "in",
+     "tint": "grey"
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "text": "So that Friday, they drove about fifty miles north to Chico, to watch a college game. They wore light coats. It was only supposed to be one night out.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 72,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 84,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ]
+  },
+  {
+   "id": "g7",
+   "text": "The game ended. Just before ten, they stopped at a market in Chico that was about to close. They bought snacks, sodas, and milk.",
+   "shots": [
+    {
+     "img": "q_road/f07.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "q_road/f04.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "g8",
+   "text": "Then they got back in the car. Home was an easy drive south. By morning, not one of them had come home.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 58,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 104,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "c1",
+   "text": "The families reported them missing that morning. It was the same day as their own big game.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 88,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_plumas/f20.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "PART TWO|The Car"
+  },
+  {
+   "id": "c2",
+   "text": "Then, four days after the game by most accounts, the Mercury was found. It was nowhere near the road home.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 265,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 284,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "It was about seventy miles from Chico, up in the Plumas National Forest, on a mountain road at around forty four hundred feet.",
+   "shots": [
+    {
+     "img": "y_plumas/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_plumas/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_plumas/f00.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "It was stuck in a snow drift. But the snow wasn't very deep. The keys were gone. One window was rolled down.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 486,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_snow/f02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "Inside were food wrappers, the programs from the game, and a road map of California, folded up.",
+   "shots": [
+    {
+     "img": "y_car/f03.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "Same model of car, not the real one. "
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "Police hot-wired the car. It started right away. There was a quarter tank of gas left.",
+   "shots": [
+    {
+     "img": "y_car/f00.jpg",
+     "mode": "out",
+     "tint": "night",
+     "note": "Same model of car, not the real one. "
+    },
+    {
+     "img": "y_snow/f10.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo, not the real lights. "
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "c7",
+   "text": "Then they looked underneath. No dents. No scrapes. Not even mud. So whoever drove it up that road, in the dark, either went very slowly, or got very lucky.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 293,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 307,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 490,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "Five grown men had walked away from a car that worked, into the snow, at night, in light coats.",
+   "shots": [
+    {
+     "img": "y_plumas/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_plumas/f06.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "Then a storm rolled in. The snow vehicles out searching nearly got lost themselves. After two days, the search was called off.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 385,
+     "tint": "cold",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 403,
+     "tint": "cold",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 123,
+     "tint": "cold",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "s1",
+   "text": "One man may have seen them that night. His name was Joseph Schons.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 112,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ],
+   "chapter": "PART THREE|The Man on the Road"
+  },
+  {
+   "id": "s2",
+   "text": "He had driven up the same road that evening to check the snow before a family ski trip. Around five thirty, his car got stuck. And while he was up there alone, he started having a heart attack.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 275,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 476,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_snow/f05.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "Doctors later confirmed it was a mild one. That night, all he could do was lie in the car and keep the engine running for heat.",
+   "shots": [
+    {
+     "img": "y_snow/f07.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_snow/f13.jpg",
+     "mode": "out",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "About six hours later, he saw headlights.",
+   "shots": [
+    {
+     "img": "y_snow/f10.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo, not the real lights. "
+    }
+   ],
+   "hit": true,
+   "pause": 1.0
+  },
+  {
+   "id": "s5",
+   "text": "He said he saw a group of people in the light. He thought one of them was a woman, holding a baby. He called out to them for help.",
+   "shots": [
+    {
+     "img": "y_snow/f10.jpg",
+     "mode": "out",
+     "tint": null,
+     "note": "File photo, not the real lights. "
+    },
+    {
+     "img": "q_wood/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "And the lights went out.",
+   "card": "And the lights went out.",
+   "cps": 14,
+   "pause": 1.6
+  },
+  {
+   "id": "s7",
+   "text": "Investigators never found any evidence of a woman or a baby on that road. He was sick, he was in pain, and it was dark. He may have been wrong about what he saw.",
+   "shots": [
+    {
+     "img": "q_wood/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "q_wood/f11.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "text": "When his car ran out of gas, he walked about eight miles down the mountain to a lodge. He made it out alive.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 311,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_plumas/f12.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "text": "There was one more sighting. The day after the men vanished, a worker at a store in Brownsville said four men came in, driving a red pickup truck. Police called her a credible witness. Nobody has ever shown how that fits.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 62,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_plumas/f22.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 92,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "t1",
+   "text": "For more than three months, there was nothing. Then the snow melted.",
+   "shots": [
+    {
+     "img": "y_snow/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_plumas/f21.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "PART FOUR|The Trailer"
+  },
+  {
+   "id": "t2",
+   "text": "On June 4th, a group of motorcycle riders came across a Forest Service trailer at a campsite, more than nineteen miles from the car. One of the windows was broken.",
+   "shots": [
+    {
+     "img": "y_plumas/f18.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "q_wood/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_trail/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "text": "Inside, on a bed, wrapped in sheets, was Ted Weiher. The cause was starvation and the cold. He had been alive in there for weeks. Some reports say as long as three months.",
+   "shots": [
+    {
+     "img": "y_trail/f01.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "An old cabin, not the real trailer. "
+    },
+    {
+     "img": "y_snow/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ],
+   "hit": true,
+   "pause": 0.9
+  },
+  {
+   "id": "t4",
+   "text": "And this is the part nobody can get past. There was food in that trailer. Dozens of army ration cans had been opened and eaten. But a locker close by held enough dried food to last about a year. It was never opened.",
+   "shots": [
+    {
+     "img": "y_cans/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_cans/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_trail/f01.jpg",
+     "mode": "out",
+     "tint": "dark",
+     "note": "An old cabin, not the real trailer. "
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "text": "There were matches, and paperback books. No fire was ever lit. There was a butane tank that could have heated the place. Nobody ever turned the valve.",
+   "card": "Matches: unused.\nBooks: not burned.\nGas tank: never opened.\nA year of food: locked away.",
+   "cps": 12
+  },
+  {
+   "id": "t6",
+   "text": "It doesn't look like Ted was alone in there. The ration cans had been opened with a small army can opener. By one account, only the two Army men, Gary and Jack, knew how to use one.",
+   "shots": [
+    {
+     "img": "y_cans/f00.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo, not connected to the case. "
+    },
+    {
+     "img": "y_cans/f10.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "text": "Ted's shoes were gone. Gary's tennis shoes were there instead. And there was a gold watch in the trailer that Ted's family said did not belong to him.",
+   "shots": [
+    {
+     "img": "q_base/f01.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "q_hall/f01.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "f1",
+   "text": "The next day, searchers found Jack Madruga and Bill Sterling, on opposite sides of the road. Reports disagree on exactly how far they got. The cold had killed them both.",
+   "shots": [
+    {
+     "img": "y_snow/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_plumas/f23.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "PART FIVE|The Others"
+  },
+  {
+   "id": "f2",
+   "text": "Jackie Huett was found within a couple of miles of the trailer. The man who found him was his own father, who had gone out to help search.",
+   "shots": [
+    {
+     "img": "y_snow/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_snow/f01.jpg",
+     "mode": "out",
+     "tint": "night"
+    }
+   ],
+   "pause": 1.1
+  },
+  {
+   "id": "f3",
+   "text": "That left Gary Mathias. About a quarter mile from the trailer, they found three Forest Service blankets, and a rusted flashlight.",
+   "shots": [
+    {
+     "img": "y_misc/f11.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo of an old blanket. "
+    },
+    {
+     "img": "q_wood/f05.jpg",
+     "mode": "out",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "text": "That's all. Gary has never been found.",
+   "card": "Gary Mathias has never been found.",
+   "cps": 14,
+   "pause": 1.6
+  },
+  {
+   "id": "w1",
+   "text": "So why were they up there at all? One idea is that Gary had friends in a town called Forbestown, and they missed a turn on the way. ",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 80,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 298,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ],
+   "chapter": "PART SIX|What Happened?"
+  },
+  {
+   "id": "w2",
+   "text": "The day before, a snow vehicle had cleared a path toward that trailer. Maybe they found its tracks in the dark, and followed them, hoping they led to help.",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 408,
+     "tint": "cold",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_plumas/f13.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "img": "y_snow/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "text": "The families never believed it was just an accident. Jack's mother said, we know good and well somebody made them do it.",
+   "card": "\"We know good and well\nsomebody made them do it.\"\nJack Madruga's mother",
+   "cps": 15
+  },
+  {
+   "id": "w4",
+   "text": "Some in law enforcement looked hard at Gary himself. But Tony Wright, who wrote a book about the case, thinks Gary most likely just swapped shoes with Ted, because Ted's were better for the snow. There is no clear evidence that anyone was murdered.",
+   "shots": [
+    {
+     "img": "y_plumas/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_plumas/f06.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "img": "q_wood/f13.jpg",
+     "mode": "out",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "text": "But that still leaves the same questions. Why leave a car that runs? Why go deeper into the forest, instead of back down? If it was them on the road, why turn off the lights on a man calling for help? And why go hungry next to a locker full of food?",
+   "shots": [
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 480,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 116,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    },
+    {
+     "img": "y_snow/f10.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo, not the real lights. "
+    },
+    {
+     "img": "y_snow/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "w6",
+   "text": "A state agent who worked the case summed it up like this. No explanations. And a thousand leads.",
+   "card": "\"No explanations.\nAnd a thousand leads.\""
+  },
+  {
+   "id": "e1",
+   "text": "As of the reports I read, nobody has been charged, Gary is still missing, and the sheriff's office still takes calls. The number is in the description.",
+   "shots": [
+    {
+     "img": "y_plumas/f01.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 312,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road', Colorado State Highway Dept. / Prelinger Archives",
+     "focus": 0.55
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "text": "So I want to know what you think. Did they get lost? Or did somebody, or something they saw, send them up that mountain?",
+   "shots": [
+    {
+     "img": "q_wood/f00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_snow/f05.jpg",
+     "mode": "out",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "text": "Tell me in the comments. And subscribe, because there's another true story here tomorrow night.",
+   "card": "Lost, or chased?\nTell me in the comments.\n\nSubscribe. A true story every night.",
+   "cps": 22,
+   "pause": 2
+  }
+ ]
+}

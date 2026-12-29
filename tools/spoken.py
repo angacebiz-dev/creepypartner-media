@@ -79,3 +79,6 @@ PHONFIX.update({"ɹˈɑːnəld": "ɹˈɒnəld", "hˈɑːmɪsˌaɪd": "hˈɒmɪs�
 PRON.update({"Euterpe": "You turpee"})  # Dec 22 PM (Star of India's first name)
 PHONFIX.update({"ˈɔːtɑːpsi": "ˈɔːtɒpsi", "fˈɑːloʊ": "fˈɒloʊ", "ɹˈɑːt": "ɹˈɒt"})  # Dec 24 PM (autopsy, follow, rot)
 PHONFIX.update({"dʒˈɑːb": "dʒˈɒb"})  # Dec 25 PM (job)
+
+PRON.update({"Schons": "Shones"})  # Dec 28 (Yuba County Five)
+PRON.update({"Fugate": "Few gate", "Chiricahua": "Cheery kah wah", "Ruess": "Roo ess", "Escalante": "Eskalantee", "Dody": "Doe dee", "Kolb": "Kohlb"})  # Dec 28 (3 park disappearances)

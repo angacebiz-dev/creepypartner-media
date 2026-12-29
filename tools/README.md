@@ -31,3 +31,13 @@ Image paths in specs are relative to `/home/claude/partner/wk/`. `specs/jobs_wee
 
 Big videos: commit to `videos/` here and give Metricool the raw URL
 `https://raw.githubusercontent.com/angacebiz-dev/creepypartner-media/main/videos/<file>` (GitHub max ~100 MB per file).
+
+## Daily YouTube story videos + quick posts (Dec 28, 2026)
+Copy `story.py sthumb.py quick.py spoken.py wc.py` to /home/claude/partner. How-to, slots and story queue: project doc claude/Daily-Machine.md.
+| Script | What it does |
+|---|---|
+| `story.py wk/st_<x>/spec.json [--voice-only] [--revoice] [--sheet] [--rerender]` | 8-20 min 1080p story: real film + photos, typewriter captions, chapters, drone bed. Specs: `specs/story/`. Output CP_STORY_<id>.mp4 under 95 MB. About 9 min render + 8-15 min encode: run it so the turn stays alive (foreground waits), a container restart kills it. If frames.mp4 is finished, run it again WITHOUT --rerender to redo only the encode. |
+| `sthumb.py img "line one" "red line" out.jpg [bright fx fy zoom]` | 1280x720 thumbnail. Add the photo credit. |
+| `wc.py voice.wav` | Whisper transcript of a voice track, to catch misheard words. |
+| `quick.py batch.json` | 8-10 s TikTok question / fact posts. Specs: `specs/quick/`. |
+Old film goes in wk/vid/ (names used in the specs): snowroad.mp4 = archive.org/details/rpsnowroad; gchm.mp4 = 0627_HM_Grand_Canyon_Boulder_Dam_Las_Vegas_Los_Angeles_18_16_08_00 (_3mb.mp4); west40.mp4 = amateur_west_1940_1 (_512kb.mp4); gc39.mp4 = HMGrandCanyonofAri97410; parks35.mp4 = 48-18-r1. Photo sets: rebuild with refetch.py from specs/story/credits_*.json.

@@ -1,0 +1,868 @@
+{
+ "id": "Parks3",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "h1",
+   "text": "On a January afternoon in 1980, a park ranger went out to walk a trail. He told the clerk to close up without him if he wasn't back by four thirty. And he left his radio behind.",
+   "shots": [
+    {
+     "img": "y_chir/f19.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_ranger/f12.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_chir/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "text": "Nobody has ever found him.",
+   "card": "Nobody has ever found him.",
+   "cps": 15,
+   "hit": true,
+   "pause": 1.1
+  },
+  {
+   "id": "h3",
+   "text": "He's one of three stories tonight. A honeymoon boat, found floating with nobody in it. A young artist, who walked into the desert and left one strange word cut into the rock. And that ranger.",
+   "shots": [
+    {
+     "img": "y_gc/f07.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_ruess/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_ranger/f04.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "text": "All three are real. The links are in the description. Where the reports disagree, I'll tell you.",
+   "card": "Three true stories.\nThe sources are in the description.",
+   "pause": 0.8
+  },
+  {
+   "id": "a1",
+   "text": "October 20th, 1928. Green River, Utah. A couple pushes off in a wooden boat that the husband built himself.",
+   "shots": [
+    {
+     "img": "y_gc/f21.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_boat/f03.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "A historic Grand Canyon boat, not the Hydes' boat. "
+    }
+   ],
+   "chapter": "PART ONE|The Honeymoon Boat"
+  },
+  {
+   "id": "a2",
+   "text": "Glen Hyde was twenty nine, a farmer from Idaho. His wife, Bessie, was twenty two. They'd been married since April. And this was their honeymoon.",
+   "card": "Glen Hyde, 29\nBessie Hyde, 22\nMarried in April. This was the honeymoon.",
+   "cps": 13
+  },
+  {
+   "id": "a3",
+   "text": "The plan was to ride the river all the way through the Grand Canyon, and on to Needles, California. Glen wanted the speed record. Bessie would be the first woman known to run the whole canyon.",
+   "shots": [
+    {
+     "vid": "vid/west40.mp4",
+     "t": 26,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, 1940 amateur film / public domain / archive.org",
+     "focus": 0.5
+    },
+    {
+     "img": "y_gc/f24.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 860,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, old home movie / Prelinger Archives",
+     "focus": 0.5
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "The boat was a flat bottomed scow, about twenty feet long. And they didn't bring life jackets.",
+   "shots": [
+    {
+     "img": "z_boat/f10.jpg",
+     "mode": "in",
+     "tint": "grey",
+     "note": "A historic Grand Canyon boat, not the Hydes' boat. "
+    },
+    {
+     "img": "y_gc/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "In the middle of November, they climbed up to the South Rim for supplies. This is the house of Emery Kolb, a photographer who knew that river well. He asked about the life jackets. The story goes, Glen just laughed.",
+   "shots": [
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 884,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "img": "z_kolb/f02.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "The real Kolb Studio. "
+    },
+    {
+     "img": "z_kolb/f04.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "The real Kolb Studio. "
+    },
+    {
+     "img": "z_kolb/f05.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "The real Kolb Studio. "
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Before they left, Bessie looked at the clothes that Kolb's daughter was wearing. And she said, I wonder if I shall ever wear pretty shoes again.",
+   "card": "\"I wonder if I shall ever wear\npretty shoes again.\"\nBessie Hyde, November 1928",
+   "cps": 11,
+   "pause": 1.2
+  },
+  {
+   "id": "a7",
+   "text": "On November 18th, they pushed off below Hermit Rapid. That's the last time anyone is known to have seen them.",
+   "shots": [
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 816,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "img": "y_gc/f08.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "a8",
+   "text": "They were due in Needles in early December. They never showed up. Glen's father started a search. And around December 19th, a search plane spotted something on the water.",
+   "shots": [
+    {
+     "img": "y_gc/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_gc/f23.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "y_gc/f06.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "a9",
+   "text": "It was their boat. It was floating, right side up, more than a hundred miles past the last place they were seen. The supplies were still strapped in. Bessie's diary was in it. So was her camera.",
+   "shots": [
+    {
+     "img": "z_boat/f13.jpg",
+     "mode": "in",
+     "tint": "grey",
+     "note": "A historic Grand Canyon boat, not the Hydes' boat. "
+    },
+    {
+     "img": "z_boat/f02.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "A historic Grand Canyon boat, not the Hydes' boat. "
+    },
+    {
+     "img": "y_gc/f20.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ],
+   "hit": true,
+   "pause": 0.9
+  },
+  {
+   "id": "a10",
+   "text": "The last entry in the diary was November 30th. The last photo was taken a few days before that. Nothing she wrote said that anything was wrong.",
+   "shots": [
+    {
+     "img": "z_kolb/f07.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "The real Kolb Studio. "
+    },
+    {
+     "img": "y_gc/f21.jpg",
+     "mode": "out",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "text": "Searchers went through that part of the canyon for weeks. No bodies. No tracks. Nothing.",
+   "shots": [
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 838,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "vid": "vid/west40.mp4",
+     "t": 146,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, 1940 amateur film / public domain / archive.org",
+     "focus": 0.5
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "id": "a12",
+   "text": "Then the stories started. In 1971, on a river trip, an older woman told people around the campfire that she was Bessie Hyde, and that she had killed Glen. Later on, she took it back.",
+   "shots": [
+    {
+     "img": "y_gc/f08.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "img": "y_night/f22.jpg",
+     "mode": "in",
+     "tint": null
+    },
+    {
+     "img": "y_night/f23.jpg",
+     "mode": "in",
+     "tint": null
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "text": "In 1992, a famous river guide named Georgie Clark died. Her friends reportedly found the Hydes' marriage certificate in her home. But her early life is well documented, and nobody ever proved a link.",
+   "shots": [
+    {
+     "img": "y_gc/f24.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_gc/f13.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 900,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, old home movie / Prelinger Archives",
+     "focus": 0.5
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "text": "There was even a skeleton, found in Emery Kolb's garage. People wondered for years if it was Glen. In 2008, investigators worked out that it was somebody else.",
+   "shots": [
+    {
+     "img": "z_kolb/f09.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "The real Kolb Studio. "
+    },
+    {
+     "img": "z_kolb/f12.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "The real Kolb Studio. "
+    }
+   ]
+  },
+  {
+   "id": "a15",
+   "text": "The simplest answer is that the river took them. One historian pointed to a rapid near mile two thirty two, where the rocks could have thrown them both out of the boat. But nobody saw it. And neither one of them was ever found.",
+   "shots": [
+    {
+     "img": "y_gc/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 882,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "vid": "vid/west40.mp4",
+     "t": 264,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "Grand Canyon, 1940 amateur film / public domain / archive.org",
+     "focus": 0.5
+    }
+   ],
+   "pause": 1.2
+  },
+  {
+   "id": "b1",
+   "text": "Six years later. November, 1934. The desert outside Escalante, Utah.",
+   "shots": [
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 311,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage of the Southwest, old home movie / Prelinger Archives",
+     "focus": 0.5
+    }
+   ],
+   "chapter": "PART TWO|One Word on the Rock"
+  },
+  {
+   "id": "b2",
+   "text": "Everett Ruess was twenty years old. He made prints and watercolors. He wrote. And he wandered the Southwest alone, with a couple of burros to carry his things.",
+   "shots": [
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 505,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage of the Southwest, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "img": "z_burro/f03.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "A wild burro, not his. "
+    },
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 354,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage of the Southwest, old home movie / Prelinger Archives",
+     "focus": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "From Escalante, he wrote a letter to his family. As to when I shall revisit civilization, he said, it will not be soon.",
+   "card": "\"As to when I shall revisit civilization,\nit will not be soon.\"\nEverett Ruess, November 1934",
+   "cps": 13,
+   "pause": 1.1
+  },
+  {
+   "id": "b4",
+   "text": "Then he headed out into the desert. One report says a sheepherder saw him about a week later. After that, nothing.",
+   "shots": [
+    {
+     "img": "y_ruess/f07.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "y_ruess/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "By February, his parents still hadn't heard from him. They wrote to the post office in Escalante. And a search party went out.",
+   "shots": [
+    {
+     "img": "z_davis/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_davis/f08.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "In a canyon called Davis Gulch, they found his burros. They found a corral that he had built. But no Everett. His paints, his supplies, and his diary were gone.",
+   "shots": [
+    {
+     "img": "y_ruess/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_burro/f05.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "A wild burro, not his. "
+    },
+    {
+     "img": "y_ruess/f21.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "text": "And cut into the rock, they found one word, and one year.",
+   "shots": [
+    {
+     "img": "y_ruess/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "z_davis/f12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "b8",
+   "text": "Nemo. 1934.",
+   "card": "NEMO\n1934",
+   "cps": 5,
+   "hit": true,
+   "pause": 1.6
+  },
+  {
+   "id": "b9",
+   "text": "Nemo is Latin for nobody. It's also the captain in Twenty Thousand Leagues Under the Sea, one of his favorite books. Nobody knows for sure what he meant by it.",
+   "shots": [
+    {
+     "img": "z_davis/f13.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_ruess/f22.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "People have been guessing for more than ninety years. He fell from a cliff. He drowned in a flash flood. He was killed by cattle thieves. Or he just didn't want to be found.",
+   "shots": [
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 420,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage of the Southwest, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 486,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File footage of the Southwest, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "img": "y_ruess/f02.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "text": "Then, in 2009, it looked like it was finally over. Bones had been found in a grave near Bluff, Utah. And a DNA test seemed to say that they were his.",
+   "shots": [
+    {
+     "img": "y_ruess/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_ruess/f12.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_ruess/f10.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "text": "But the teeth didn't match his dental records. So another lab ran the test again. The first one was wrong. The bones were not Everett Ruess. They were most likely Native American.",
+   "shots": [
+    {
+     "img": "y_ruess/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_ruess/f00.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_ruess/f08.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "b13",
+   "text": "Today, that canyon is part of a national recreation area, and some of it is under the water of Lake Powell. If the answer is still out there, it might be down there too.",
+   "shots": [
+    {
+     "img": "z_davis/f11.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_ruess/f03.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "img": "y_gc/f17.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "File photo, not Lake Powell. "
+    }
+   ],
+   "pause": 1.2
+  },
+  {
+   "id": "c1",
+   "text": "Chiricahua National Monument, Arizona. January 13th, 1980.",
+   "shots": [
+    {
+     "img": "z_ranger/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ],
+   "chapter": "PART THREE|The Ranger"
+  },
+  {
+   "id": "c2",
+   "text": "Paul Fugate was forty one. He was a ranger and a naturalist. It was a Sunday, in the slow season. He was the only permanent staff member on duty, with one seasonal clerk.",
+   "shots": [
+    {
+     "img": "y_chir/f19.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_ranger/f07.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_chir/f03.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "Around two o'clock, he went out to walk a trail, in his ranger uniform. He took his keys. He left the radio. And he told the clerk to close up alone if he wasn't back by four thirty.",
+   "shots": [
+    {
+     "img": "y_chir/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_ranger/f06.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_chir/f04.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Four thirty came. Paul didn't.",
+   "card": "4:30 PM.",
+   "cps": 8,
+   "hit": true,
+   "pause": 1.4
+  },
+  {
+   "id": "c5",
+   "text": "They searched that park on foot, with tracking dogs, and from the air. It's about twelve thousand acres of rock towers and narrow canyons. They didn't find a single trace of him.",
+   "shots": [
+    {
+     "img": "z_ranger/f01.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_chir/f22.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_chir/f11.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "y_chir/f10.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "But somebody who worked at the park said they saw something. Around four o'clock that afternoon, a pickup truck was heading away from the monument, fast. There were three men in the cab. The one in the middle was slumped over. And the witness said it was Paul.",
+   "shots": [
+    {
+     "img": "y_chir/f19.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "vid": "vid/snowroad.mp4",
+     "t": 62,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "File footage, not the real road: 'Snow Road' / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "img": "q_road/f04.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "z_ranger/f12.jpg",
+     "mode": "out",
+     "tint": "night"
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "c7",
+   "text": "Be careful with that one. Police went over it with the witness under hypnosis, and a lot of people don't trust memories that come out that way.",
+   "shots": [
+    {
+     "img": "y_chir/f12.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "img": "y_chir/f17.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "Then comes the part that's hard to believe. About a year after he vanished, the Park Service fired him, for abandoning his post. And they told his wife, Dody, to pay back almost seven thousand dollars of his wages.",
+   "shots": [
+    {
+     "img": "z_ranger/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_chir/f15.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_chir/f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "One park official said he was living with somebody else, somewhere, and very healthy. Dody didn't buy it, and she fought them for years. In 1986, two investigators went back through everything. They found no reason to believe that Paul had left on his own.",
+   "shots": [
+    {
+     "img": "y_chir/f18.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "z_ranger/f09.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "y_chir/f21.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "z_ranger/f10.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "The theory that keeps coming back is that he walked up on something he wasn't supposed to see. Maybe smugglers. In 1983, a sheriff's official even said that an arrest was coming. It never came.",
+   "shots": [
+    {
+     "img": "y_night/f12.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "y_chir/f06.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "y_chir/f07.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "In 2018, the Park Service raised the reward, up to sixty thousand dollars. The case is still open. They're still taking tips. And Paul Fugate is still missing.",
+   "card": "Reward: up to $60,000\nCase: open\nPaul Fugate: still missing",
+   "cps": 11,
+   "pause": 1.4
+  },
+  {
+   "id": "e1",
+   "text": "Three cases. Four people. And every one of these places is somewhere you can go and stand today.",
+   "shots": [
+    {
+     "vid": "vid/gchm.mp4",
+     "t": 862,
+     "tint": "night",
+     "rate": 0.8,
+     "label": "Grand Canyon, old home movie / Prelinger Archives",
+     "focus": 0.5
+    },
+    {
+     "img": "y_ruess/f04.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "img": "z_ranger/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "text": "So which one gets to you? The boat with nobody in it? The word on the rock? Or the man in the truck?",
+   "shots": [
+    {
+     "img": "z_boat/f13.jpg",
+     "mode": "out",
+     "tint": "grey",
+     "note": "A historic Grand Canyon boat, not the Hydes' boat. "
+    },
+    {
+     "img": "y_ruess/f13.jpg",
+     "mode": "out",
+     "tint": "night"
+    },
+    {
+     "img": "y_chir/f19.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "text": "Comment boat, nemo, or truck, and tell me what you think happened. And subscribe, because there's another true story here tomorrow night.",
+   "card": "BOAT, NEMO or TRUCK?\nTell me what you think happened.\n\nSubscribe. A true story every night.",
+   "cps": 20,
+   "pause": 2
+  }
+ ]
+}
