@@ -1,0 +1,145 @@
+{
+ "id": "FortJeffersonDevilsIsland",
+ "title_top": "FORT JEFFERSON, DRY TORTUGAS",
+ "speed": 0.88,
+ "cover": {
+  "img": "ftj/f13.jpg",
+  "title": "This island got a nickname: Devil's Island",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'GUILTY' OR 'PARDONED'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Almost seventy miles past Key West stands a fort that was never finished. The island earned a nickname: Devil's Island.",
+   "shots": [
+    {
+     "img": "ftj/f14.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "ftj/f10.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "Fort Jefferson, Dry Tortugas, Florida. Work began in eighteen forty six. Nearly thirty years later, it still wasn't finished.",
+   "shots": [
+    {
+     "img": "ftj/f20.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "ftj/f05.jpg",
+     "mode": "in",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Walls eight feet thick and fifty feet high. After the Civil War, it was a prison, mostly for Union deserters.",
+   "shots": [
+    {
+     "img": "ftj/f03.jpg",
+     "mode": "up",
+     "tint": "dark"
+    },
+    {
+     "img": "ftj/f16.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "l3",
+   "text": "July eighteen sixty five: a new prisoner, Doctor Samuel Mudd, the man who set John Wilkes Booth's broken leg. He escaped a death sentence by one vote, and got life here.",
+   "shots": [
+    {
+     "img": "ftj/f11.jpg",
+     "mode": "pan",
+     "tint": "grey"
+    },
+    {
+     "img": "ftj/f15.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "He tried to escape. He was caught, and put in what's known as the dungeon.",
+   "shots": [
+    {
+     "img": "ftj/f12.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "l5",
+   "text": "Then, in August eighteen sixty seven, yellow fever. Two hundred and seventy of the three hundred men fell sick. Among the first to die: the post surgeon.",
+   "shots": [
+    {
+     "img": "ftj/f22.jpg",
+     "mode": "up",
+     "tint": "night"
+    },
+    {
+     "img": "ftj/f23.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "l6",
+   "text": "Mudd worked day and night beside a doctor from Key West. Thirty eight people died. Two years later, Mudd was pardoned.",
+   "shots": [
+    {
+     "img": "ftj/f19.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "ftj/f08.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "Today it's a national park. The ferry from Key West takes more than two hours.",
+   "shots": [
+    {
+     "img": "ftj/f00.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Guilty, or a doctor doing his job? Comment: guilty, or pardoned.",
+   "shots": [
+    {
+     "img": "ftj/f13.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  }
+ ]
+}
