@@ -1,0 +1,66 @@
+{
+ "f00.jpg": {
+  "artist": "David Wilson",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32693718@N07/30840028753",
+  "pid": "30840028753",
+  "title": "20160709 049 President Hotel, Kansas City, Missouri"
+ },
+ "f01.jpg": {
+  "artist": "BriYYZ",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40563877@N00/288206215",
+  "pid": "288206215",
+  "title": "President"
+ },
+ "f02.jpg": {
+  "artist": "artistmac",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/26329029@N06/7173709421",
+  "pid": "7173709421",
+  "title": "Muehlebach Hotel, Kansas City, MO"
+ },
+ "f03.jpg": {
+  "artist": "David Wilson",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/32693718@N07/30840027963",
+  "pid": "30840027963",
+  "title": "20160709 051 President Hotel, Kansas City, Missouri"
+ },
+ "f04.jpg": {
+  "artist": "artistmac",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/26329029@N06/7358947234",
+  "pid": "7358947234",
+  "title": "Muehlebach and Phillips Hotels, Kansas City, MO"
+ },
+ "f05.jpg": {
+  "artist": "Paul Sableman",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53301297@N00/44472958025",
+  "pid": "44472958025",
+  "title": "Hotel President"
+ },
+ "f06.jpg": {
+  "artist": "Nicolas Henderson",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/76792851@N07/43729919072",
+  "pid": "43729919072",
+  "title": "Hilton President Hotel, Kansas City, MO"
+ },
+ "f07.jpg": {
+  "artist": "artistmac",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/26329029@N06/7173718457",
+  "pid": "7173718457",
+  "title": "Muehlebach and Phillips Hotels, Kansas City, MO"
+ }
+}
