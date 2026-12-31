@@ -1,0 +1,192 @@
+{
+ "id": "RichmondVampire",
+ "title_top": "HOLLYWOOD CEMETERY, RICHMOND",
+ "speed": 0.88,
+ "cover": {
+  "img": "rva/hwcf07.jpg",
+  "title": "They said a vampire ran into this cemetery",
+  "focus_y": 0.5
+ },
+ "comment": "COMMENT 'REST EASY, BENJAMIN'",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In nineteen twenty five, the story goes, a group of men in Richmond, Virginia, chased a vampire into this cemetery.",
+   "shots": [
+    {
+     "img": "rva/hwcf07.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "rva/hwc2f09.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "October second, nineteen twenty five: the Church Hill railroad tunnel caves in on its work train.",
+   "shots": [
+    {
+     "img": "rva/chhf00.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "rva/chhf03.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Engine two thirty one and ten flatcars are buried. The engineer, Tom Mason, dies at the throttle.",
+   "shots": [
+    {
+     "img": "rva/chhf02.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "rva/chhf01.jpg",
+     "mode": "pan",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "His fireman, Benjamin Mosby, crawls out under the flatcars, badly burned, teeth broken. He dies later, in the hospital.",
+   "shots": [
+    {
+     "img": "rva/chhf04.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "rva/hwc2f01.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "The legend tells it differently: a bloody creature with jagged teeth ran from the tunnel toward the James River,",
+   "shots": [
+    {
+     "img": "rva/hwc2f02.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "rva/hwc2f13.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "into Hollywood Cemetery, and vanished into the tomb of a man named W. W. Pool.",
+   "shots": [
+    {
+     "img": "rva/hwcf04.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    },
+    {
+     "img": "rva/hwcf19.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "The tomb shows his initials and one year: nineteen thirteen. Some say the double W looks like fangs.",
+   "shots": [
+    {
+     "img": "rva/hwcf10.jpg",
+     "mode": "pan",
+     "tint": "night"
+    },
+    {
+     "img": "rva/hwc2f00.jpg",
+     "mode": "up",
+     "tint": "dark"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "l7",
+   "text": "The records are calmer. Pool was a bookkeeper. Nineteen thirteen is when his wife, Alice, died after an illness.",
+   "shots": [
+    {
+     "img": "rva/hwcf12.jpg",
+     "mode": "in",
+     "tint": "dark"
+    },
+    {
+     "img": "rva/hwcf09.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "And the first known printed vampire story? A student newspaper, in nineteen seventy six.",
+   "shots": [
+    {
+     "img": "rva/hwc2f11.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "Richmond ghost researchers say the vampire was most likely Mosby: a burned man, running for his life.",
+   "shots": [
+    {
+     "img": "rva/hwc2f05.jpg",
+     "mode": "in",
+     "tint": "night"
+    },
+    {
+     "img": "rva/hwcf06.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "l10",
+   "text": "The tunnel was sealed, with the engine still inside.",
+   "shots": [
+    {
+     "img": "rva/chhf03.jpg",
+     "mode": "in",
+     "tint": "night"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "He was a fireman, not a monster. Comment: rest easy, Benjamin.",
+   "shots": [
+    {
+     "img": "rva/hwc2f03.jpg",
+     "mode": "pan",
+     "tint": "dark"
+    }
+   ]
+  }
+ ]
+}

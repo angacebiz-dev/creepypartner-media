@@ -87,3 +87,4 @@ PRON.update({"Buchert": "Buck ert", "Mantua": "Man a way", "Quintanilla": "Kwin 
 PHONFIX.update({"kˈɑːnweɪ": "kˈɒnweɪ", "pɹˈɑːdʒɛkt": "pɹˈɒdʒɛkt", "sˈɑːlɑːn": "sˈoʊlən", "ɐstɹˈɑːnəmɚ": "ɐstɹˈɒnəmə", "ˈɑːfɪs": "ˈɒfɪs", "ʃˈɑːk": "ʃˈɒk", "skwˈɑːdɹən": "skwˈɒdɹən"})
 PRON.update({"Archtor": "Arktor"})  # Dec 31 (Flannan Isles)
 PHONFIX.update({"ɡˈɑːd": "ɡˈɒd", "ɹˈɑːdɹɪk": "ɹˈɒdɹɪk", "ˈɑːntʊ": "ˈɒntʊ", "pˈɑːts": "pˈɒts", "pˈɑːpjʊlɚ": "pˈɒpjʊlə", "pɹˈɑːbləm": "pɹˈɒbləm", "swˈɑːp": "swˈɒp", "wˈɑːʃt": "wˈɒʃt", "kˈɑːpɪd": "kˈɒpɪd", "kˈɑːpɪɪŋ": "kˈɒpɪɪŋ", "mˈɛləŋkˌɑːli": "mˈɛlənkəli"})  # Dec 31
+PHONFIX.update({"mˈɑːsbi": "mˈɒzbi"})  # Jan 8 Short (Mosby)
