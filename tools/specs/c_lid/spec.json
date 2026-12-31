@@ -1,0 +1,57 @@
+{
+ "name": "lid",
+ "ritual": "Comment 'SPIRITS' or 'TOES'",
+ "slides": [
+  {
+   "text": "THE SISTERS WHO TALKED TO THE DEAD SAID IT WAS THEIR TOES.",
+   "img": "lidx/lidf03.jpg",
+   "cover": true
+  },
+  {
+   "text": "Lily Dale, New York: a small lakeside town where mediums live and work. It was founded in 1879, and thousands still visit every summer.",
+   "img": "lidx/lidf15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "It all goes back to two sisters. March 31, 1848, Hydesville, New York: Kate Fox, about 11, and Maggie, about 14, said something in their house was knocking.",
+   "img": "lidx/lidf01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Kate snapped her fingers, and the raps answered. The spirit, the family said, was a peddler murdered in that house and buried in the cellar.",
+   "img": "lidx/lidf04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A movement grew out of it, and the sisters held seances for decades. Then, on October 21, 1888, Maggie walked onto a New York stage and confessed.",
+   "img": "lidx/lidf05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In front of a packed hall, she took off her shoe. Doctors on stage agreed: the raps came from the joint of her big toe.",
+   "img": "lidx/lidf17.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A year later, she took it all back. Both sisters died poor within five years, and were buried in paupers' graves in Brooklyn.",
+   "img": "lidx/lidf08.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Their Hydesville house was moved here to Lily Dale and kept as a shrine, until it burned down in 1955.",
+   "img": "lidx/lidf10.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1904, bones turned up behind a cellar wall of the old house. A doctor said they included chicken bones. They're in the Lily Dale Museum, with a peddler's tin box.",
+   "img": "lidx/lidf07.jpg",
+   "tint": "dark",
+   "focus": 0.15
+  },
+  {
+   "text": "And every summer, mediums still give demonstrations at Inspiration Stump, in the woods.",
+   "img": "lidx/lid2f00.jpg",
+   "tint": "dark"
+  }
+ ]
+}
