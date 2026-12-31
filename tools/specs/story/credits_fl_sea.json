@@ -1,0 +1,58 @@
+{
+ "f00.jpg": {
+  "artist": "Paul VanDerWerf",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12357841@N02/38853036730",
+  "pid": "38853036730",
+  "title": "Waves"
+ },
+ "f12.jpg": {
+  "artist": "Sergei Gussev",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/133200397@N03/53078219674",
+  "pid": "53078219674",
+  "title": "The Atlantic Ocean waves crashing on rocky coast of Saint-Pierre-Quiberon, Lorie"
+ },
+ "f04.jpg": {
+  "artist": "Devin Stein",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/101260638@N07/15875661967",
+  "pid": "15875661967",
+  "title": "All calm on the eastern front"
+ },
+ "f13.jpg": {
+  "artist": "Piktour | Neville Wootton",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/69706441@N03/51808347322",
+  "pid": "51808347322",
+  "title": "Storm laden Clouds over Bude"
+ },
+ "f08.jpg": {
+  "artist": "Greg Clarke",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/46018179@N00/12274882693",
+  "pid": "12274882693",
+  "title": "gc365day33"
+ },
+ "f10.jpg": {
+  "artist": "Sergei Gussev",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/133200397@N03/53434057034",
+  "pid": "53434057034",
+  "title": "Storm over the Atlantic Ocean near A Guarda, Galicia, Spain, December 2023"
+ },
+ "f02.jpg": {
+  "artist": "Barbara Eckstein",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/12368786@N06/6129697201",
+  "pid": "6129697201",
+  "title": "sailor take warning"
+ }
+}

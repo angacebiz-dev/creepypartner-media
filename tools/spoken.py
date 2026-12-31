@@ -85,3 +85,5 @@ PRON.update({"Schons": "Shones"})  # Dec 28 (Yuba County Five)
 PRON.update({"Fugate": "Few gate", "Chiricahua": "Cheery kah wah", "Ruess": "Roo ess", "Escalante": "Eskalantee", "Dody": "Doe dee", "Kolb": "Kohlb"})  # Dec 28 (3 park disappearances)
 PRON.update({"Buchert": "Buck ert", "Mantua": "Man a way", "Quintanilla": "Kwin ta nee yah", "Huston": "Hew ston", "Panzanella": "Pan za nella"})  # Dec 29 (Portage County UFO; Mantua, Ohio is said "MAN-a-way")
 PHONFIX.update({"kˈɑːnweɪ": "kˈɒnweɪ", "pɹˈɑːdʒɛkt": "pɹˈɒdʒɛkt", "sˈɑːlɑːn": "sˈoʊlən", "ɐstɹˈɑːnəmɚ": "ɐstɹˈɒnəmə", "ˈɑːfɪs": "ˈɒfɪs", "ʃˈɑːk": "ʃˈɒk", "skwˈɑːdɹən": "skwˈɒdɹən"})
+PRON.update({"Archtor": "Arktor"})  # Dec 31 (Flannan Isles)
+PHONFIX.update({"ɡˈɑːd": "ɡˈɒd", "ɹˈɑːdɹɪk": "ɹˈɒdɹɪk", "ˈɑːntʊ": "ˈɒntʊ", "pˈɑːts": "pˈɒts", "pˈɑːpjʊlɚ": "pˈɒpjʊlə", "pɹˈɑːbləm": "pɹˈɒbləm", "swˈɑːp": "swˈɒp", "wˈɑːʃt": "wˈɒʃt", "kˈɑːpɪd": "kˈɒpɪd", "kˈɑːpɪɪŋ": "kˈɒpɪɪŋ", "mˈɛləŋkˌɑːli": "mˈɛlənkəli"})  # Dec 31

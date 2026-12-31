@@ -1,0 +1,1356 @@
+{
+"id": "FlannanIsles",
+"speed": 0.92,
+"lines": [
+{
+"id": "h1",
+"text": "On the day after Christmas, 1900, a ship came to a lighthouse in the middle of the sea. Nobody came down to meet it.",
+"shots": [
+{
+"vid": "vid/rough.mp4",
+"t": 8,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_gill/f02.jpg",
+"mode": "in",
+"tint": null,
+"note": "The Flannan Isles. ",
+"focus": 0.35
+},
+{
+"vid": "vid/code4.mp4",
+"t": 298.3,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+],
+"pause": 0.6
+},
+{
+"id": "h2",
+"text": "The gate was shut. The front door was shut. The beds were empty, and the clocks had stopped. All three keepers were gone.",
+"shots": [
+{
+"img": "fl_geo/g01.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_clock/f08.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+}
+],
+"pause": 0.9,
+"hit": true
+},
+{
+"id": "h3",
+"text": "You may have heard the rest. The dinner still on the table. The chair knocked over. And the logbook, where one keeper wrote that another one was crying, and that they had all been praying.",
+"shots": [
+{
+"img": "fl_inside/f14.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, not the real room. "
+},
+{
+"img": "fl_doc/po_chair.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/code5.mp4",
+"t": 256,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+],
+"pause": 0.6
+},
+{
+"id": "h4",
+"text": "So I went back to the reports from 1900. None of that is in them. The words from that logbook first show up almost thirty years later, in a cheap American magazine.",
+"shots": [
+{
+"img": "fl_doc/pl_full.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": false
+},
+{
+"vid": "vid/code5.mp4",
+"t": 596,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+],
+"pause": 0.8,
+"hit": true
+},
+{
+"id": "h5",
+"text": "But one real detail is in there, and I think it's worse. One of those men went out into the December wind without his coat. And nobody knows for sure why.",
+"shots": [
+{
+"vid": "vid/rough.mp4",
+"t": 17,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_gill/f00.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "The Flannan Isles. ",
+"focus": 0.35
+}
+],
+"pause": 0.8
+},
+{
+"id": "h6",
+"text": "This is a true story. The sources are in the description. Where they disagree, I'll tell you.",
+"card": "This is a true story.\nThe sources are in the description.",
+"pause": 0.8
+},
+{
+"id": "a1",
+"text": "The Flannan Isles are in the Atlantic Ocean, about 20 miles west of the Isle of Lewis, in Scotland. The old name for them is the Seven Hunters.",
+"shots": [
+{
+"img": "fl_gill/f12.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles, on the horizon. "
+},
+{
+"img": "fl_doc/map.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": false
+},
+{
+"img": "fl_gill/f01.jpg",
+"mode": "pan",
+"tint": null,
+"note": "The Flannan Isles. ",
+"focus": 0.35
+}
+],
+"chapter": "PART ONE|The Seven Hunters"
+},
+{
+"id": "a2",
+"text": "Nobody lives there. In 1888, a book about these islands said you could only land on them in the calmest and finest weather.",
+"shots": [
+{
+"img": "fl_doc/map_prof.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"img": "fl_doc/hb_land.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "a3",
+"text": "Then, in December of 1899, a new lighthouse was lit on the biggest one. A newspaper said the place was so exposed that even the horses had to be lifted up the cliff with a crane.",
+"shots": [
+{
+"img": "fl_doc/des_head.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"img": "fl_doc/des_horse.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "a4",
+"text": "This is it, in a book from 1913. Three men are standing in front of the tower. The book doesn't say who they are, or when the picture was taken.",
+"shots": [
+{
+"img": "fl_doc/pl_lamp.jpg",
+"mode": "in",
+"tint": null,
+"scrim": false
+},
+{
+"img": "fl_doc/pl_men.jpg",
+"mode": "in",
+"tint": null,
+"scrim": false
+}
+],
+"pause": 0.8
+},
+{
+"id": "a5",
+"text": "Three keepers worked out there at a time. A fourth one stayed on shore. Every two weeks, a ship was supposed to come and swap one of them out.",
+"shots": [
+{
+"img": "fl_geo/g03.jpg",
+"mode": "in",
+"tint": null,
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_geo/g07.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 215,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "a6",
+"text": "There was no radio, and no telephone. If something went wrong out there, the only sign was the light. So a gamekeeper on Lewis named Roderick Mackenzie kept watch for it, with his sons.",
+"shots": [
+{
+"img": "fm_callan/f04.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "Isle of Lewis, today. "
+},
+{
+"img": "fl_lewis/f09.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "Isle of Lewis, today. "
+},
+{
+"img": "fm_callan/f05.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "Isle of Lewis, today. "
+}
+]
+},
+{
+"id": "a7",
+"text": "In December of 1900, these were the three men on the island. James Ducat, the head keeper, 44 years old. Thomas Marshall, his assistant. And Donald McArthur, who was filling in for a man who was out sick.",
+"card": "James Ducat\nThomas Marshall\nDonald McArthur",
+"cps": 9,
+"pause": 0.7
+},
+{
+"id": "a8",
+"text": "Ducat had been a lighthouse keeper for 22 years. He had a wife, and four kids.",
+"shots": [
+{
+"img": "fl_inside/f05.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_lens/f06.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+}
+]
+},
+{
+"id": "a9",
+"text": "On December 7th, their boss, Robert Muirhead, came out to see them. Later he wrote that he had the melancholy recollection that he was the last person to shake hands with them, and say goodbye.",
+"shots": [
+{
+"img": "fl_geo/g04.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"vid": "vid/unch.mp4",
+"t": 303.5,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real place: 'The Unchanging Sea', 1910 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/unch.mp4",
+"t": 313,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real place: 'The Unchanging Sea', 1910 (public domain, archive.org)",
+"trim": 0.05
+}
+],
+"pause": 1.1
+},
+{
+"id": "b1",
+"text": "That same night, Mackenzie saw the light. Then for four nights, nothing. That was normal. Bad weather could hide it for days. On the 12th, he saw it again. And after that, it was gone.",
+"shots": [
+{
+"img": "fl_light/f15.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, not the Flannans. "
+},
+{
+"img": "fl_heb/f02.jpg",
+"mode": "pan",
+"tint": "night",
+"note": "Isle of Lewis, today. "
+},
+{
+"img": "fm_callan/f06.jpg",
+"mode": "in",
+"tint": "night",
+"note": "Isle of Lewis, today. "
+},
+{
+"vid": "vid/rough.mp4",
+"t": 27,
+"tint": "dark",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+}
+],
+"chapter": "PART TWO|No Light"
+},
+{
+"id": "b2",
+"text": "He told investigators that he was starting to get worried. But days went by, and nobody went out to look.",
+"shots": [
+{
+"img": "fm_callan/f03.jpg",
+"mode": "in",
+"tint": "night",
+"note": "Isle of Lewis, today. "
+},
+{
+"img": "fl_heb/f04.jpg",
+"mode": "in",
+"tint": "night",
+"note": "Isle of Lewis, today. "
+}
+],
+"pause": 0.8
+},
+{
+"id": "b3",
+"text": "Around midnight on December 15th, a steamship called the Archtor went past the islands. The captain saw no light at all.",
+"shots": [
+{
+"vid": "vid/code5.mp4",
+"t": 305.5,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 314,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+],
+"pause": 0.6,
+"hit": true
+},
+{
+"id": "b4",
+"text": "When he got to port, he reported it. Scotland's national archive says that report never got to the people who ran the lighthouse. The lighthouse board's own website says it did, three days later. Either way, no one came.",
+"shots": [
+{
+"vid": "vid/code4.mp4",
+"t": 446,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 354,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 389.2,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "b5",
+"text": "The relief ship was called the Hesperus. It was supposed to go out on the 20th, but the weather was too rough. It didn't get there until the 26th.",
+"shots": [
+{
+"vid": "vid/code4.mp4",
+"t": 428.6,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 558.9,
+"tint": "grey",
+"rate": 0.8,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_doc/des_pic.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": false
+}
+]
+},
+{
+"id": "b6",
+"text": "There was no flag flying. No one was at the landing. The captain blew the horn. Nothing. He fired a rocket. Nothing.",
+"shots": [
+{
+"img": "fl_gill/f02.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "The Flannan Isles. ",
+"focus": 0.35
+},
+{
+"img": "fl_geo/g06.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+}
+],
+"pause": 1.0
+},
+{
+"id": "b7",
+"text": "So one man went ashore, alone. His name was Joseph Moore, and he was the fourth keeper. He'd worked with these men. Now he had to walk up that hill by himself.",
+"shots": [
+{
+"img": "fl_geo/g04.jpg",
+"mode": "in",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_geo/g05.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_geo/g03.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+}
+],
+"pause": 0.7
+},
+{
+"id": "b8",
+"text": "Two days later, he wrote down what he found. The gate was closed. So was the front door, and the door inside that. But the kitchen door was open. The fire had been out for days. He went from room to room, and found, quote, the beds empty, just as they left them in the early morning.",
+"shots": [
+{
+"img": "fl_geo/g01.jpg",
+"mode": "out",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_inside/f17.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_inside/f02.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_inside/f20.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, another lighthouse. "
+}
+],
+"pause": 1.1
+},
+{
+"id": "b9",
+"text": "That day, the captain sent a telegram. It said, a dreadful accident has happened at the Flannans. Poor fellows, they must have been blown over the cliffs, or drowned.",
+"card": "\"A dreadful accident has happened\nat the Flannans.\"",
+"cps": 14,
+"pause": 0.9
+},
+{
+"id": "b10",
+"text": "And Moore had to go back up there. Somebody had to keep the light going. Three men from the ship volunteered to stay with him. And that night, the light came on again.",
+"shots": [
+{
+"img": "fl_geo/g02.jpg",
+"mode": "in",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_lens/f05.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_light/f03.jpg",
+"mode": "in",
+"tint": null,
+"note": "File photo, not the Flannans. "
+}
+],
+"pause": 0.9
+},
+{
+"id": "c1",
+"text": "So what did they really find in there? The lamp was clean, and it was full of oil. The pots and pans were washed, and the kitchen was tidy. There's not one word about a dinner on the table, or a chair on the floor.",
+"shots": [
+{
+"img": "fl_inside/f07.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_inside/f13.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_inside/f08.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+}
+],
+"chapter": "PART THREE|What They Really Found"
+},
+{
+"id": "c2",
+"text": "The real logbook was filled in up to December 13th. After that, there were notes on a slate, waiting to be copied. The last ones were from 9 o'clock in the morning, on Saturday, December 15th.",
+"card": "Last note on the slate:\nSaturday, December 15, 9 a.m.",
+"cps": 14
+},
+{
+"id": "c3",
+"text": "The morning work was all done. So the people who looked into it figured that whatever happened, it happened that afternoon.",
+"shots": [
+{
+"img": "fl_doc/pl_full.jpg",
+"mode": "out",
+"tint": null,
+"scrim": false
+},
+{
+"vid": "vid/rough.mp4",
+"t": 37,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+}
+],
+"pause": 0.7
+},
+{
+"id": "c4",
+"text": "Muirhead got there on December 29th. The island has two landings, one on each side. The east one was fine. The west one was wrecked.",
+"shots": [
+{
+"img": "fl_geo/g07.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_doc/map_mor.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"img": "fl_geo/g00.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+}
+]
+},
+{
+"id": "c5",
+"text": "The iron railings were bent and twisted. A block of stone that weighed more than a ton had been pushed down onto the path.",
+"shots": [
+{
+"img": "fl_sea/f00.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 702.2,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "c6",
+"text": "A big wooden box of ropes had been kept in a gap in the cliff, 110 feet above the water. That's about as high as a ten story building. It was gone.",
+"shots": [
+{
+"img": "fm_rope/f00.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+},
+{
+"img": "fl_geo/g00.jpg",
+"mode": "pan",
+"tint": "night",
+"note": "The Flannan Isles today. "
+}
+],
+"pause": 0.7,
+"hit": true
+},
+{
+"id": "c7",
+"text": "A life ring was missing, too. At first, Muirhead thought somebody had grabbed it, to save a man in the water. Then he looked at the ropes that had held it. Nobody had untied them. There were still pieces of canvas stuck to them. The sea had ripped it off.",
+"shots": [
+{
+"img": "fm_buoy/f01.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 249.2,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/rough.mp4",
+"t": 47,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_sea/f02.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+}
+],
+"pause": 1.0
+},
+{
+"id": "c8",
+"text": "Then there were the clothes. Marshall's sea boots and his rain gear were gone. So were Ducat's boots, and his old waterproof coat. Moore said the men only wore those to go down to the landings.",
+"shots": [
+{
+"img": "fl_lens/f08.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_bird/f10.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+},
+{
+"img": "fl_geo/g07.jpg",
+"mode": "panl",
+"tint": "night",
+"note": "The Flannan Isles today. "
+}
+],
+"pause": 0.6
+},
+{
+"id": "c9",
+"text": "But Donald McArthur's coat was still there. Moore said it was the only one he ever wore. So as far as Moore could tell, McArthur went outside in his shirt sleeves. In December. In the North Atlantic.",
+"shots": [
+{
+"img": "fl_inside/f18.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, another lighthouse. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 534.7,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/rough.mp4",
+"t": 12,
+"tint": "dark",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+}
+],
+"pause": 1.2,
+"hit": true
+},
+{
+"id": "c10",
+"text": "There was also a rule. One man always had to stay with the light. And that day, nobody did.",
+"shots": [
+{
+"img": "fl_doc/pl_lamp.jpg",
+"mode": "out",
+"tint": "dark",
+"scrim": false
+},
+{
+"img": "fl_gill/f00.jpg",
+"mode": "in",
+"tint": "night",
+"note": "The Flannan Isles. ",
+"focus": 0.35
+}
+],
+"pause": 1.0
+},
+{
+"id": "d1",
+"text": "So where did the creepy stuff come from? Some of it started right away. Within days, a few Scottish newspapers were talking about a half eaten breakfast. The official reports never mention one.",
+"shots": [
+{
+"img": "fl_doc/des_trag.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/code4.mp4",
+"t": 503.5,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_doc/ta_acc.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+}
+],
+"chapter": "PART FOUR|The Fake Parts"
+},
+{
+"id": "d2",
+"text": "Then, in 1911, a poet named Wilfrid Gibson wrote Flannan Isle. It's a great poem. It's also where the chair comes from.",
+"shots": [
+{
+"img": "fl_doc/po_title.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"img": "fl_gill/f01.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles. ",
+"focus": 0.35
+}
+]
+},
+{
+"id": "d3",
+"text": "For at the table head a chair, lay tumbled on the floor.",
+"shots": [
+{
+"img": "fl_doc/po_chair.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+}
+],
+"pause": 1.0
+},
+{
+"id": "d4",
+"text": "And the logbook? The famous version says there was a terrible storm. That Ducat was irritable. That McArthur was crying. That all three of them prayed. And on December 15th, it ends like this.",
+"shots": [
+{
+"vid": "vid/rough.mp4",
+"t": 22,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 563,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_light/f04.jpg",
+"mode": "out",
+"tint": "night",
+"note": "File photo, another lighthouse. "
+}
+],
+"pause": 0.4
+},
+{
+"id": "d5",
+"text": "Storm ended. Sea calm. God is over all.",
+"card": "\"Storm ended. Sea calm.\nGod is over all.\"",
+"cps": 12,
+"pause": 1.4,
+"hit": true
+},
+{
+"id": "d6",
+"text": "It's a chilling line. But the real log stopped on the 13th. And a chalk slate was all there was for the 15th.",
+"shots": [
+{
+"img": "fl_sea/f10.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 583,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "d7",
+"text": "The oldest copy of those words that anyone has found is from August, 1929. It was in an American magazine called True Strange Stories. The writer's name was Ernest Fallon.",
+"shots": [
+{
+"img": "fl_type/f06.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, a different magazine from the 1920s. "
+},
+{
+"img": "fl_type/f05.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, a different magazine from the 1920s. "
+}
+]
+},
+{
+"id": "d8",
+"text": "Mike Dash is a historian who spent years on this case. He says Ernest Fallon was a fake name, and the story was fiction. He thinks the real writer was a man named John Spivak. Not everyone agrees on who it was.",
+"shots": [
+{
+"img": "fl_type/f10.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, a different magazine from the 1920s. "
+},
+{
+"img": "fl_sea/f13.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 597.5,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "d9",
+"text": "But a popular book used those lines in 1965. And people have been copying them ever since.",
+"shots": [
+{
+"img": "fl_inside/f01.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+},
+{
+"img": "fl_light/f04.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+}
+]
+},
+{
+"id": "d10",
+"text": "So where's the real logbook? It's missing. The lighthouse board says nobody knows where it is.",
+"shots": [
+{
+"img": "fl_geo/g02.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_gale/f01.jpg",
+"mode": "pan",
+"tint": "night",
+"note": "File photo, not the Flannans. "
+}
+],
+"pause": 1.1
+},
+{
+"id": "e1",
+"text": "Muirhead thought the answer was pretty simple. That Saturday afternoon, the men went down to the west landing, to tie down that box of ropes. And then, he wrote, a huge wave came up, higher than they were.",
+"shots": [
+{
+"img": "fl_geo/g03.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_geo/g00.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 390,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+],
+"chapter": "PART FIVE|The Wave"
+},
+{
+"id": "e2",
+"text": "It came down on them, and swept them away, with resistless force.",
+"card": "\"...swept them away\nwith resistless force.\"",
+"cps": 13,
+"pause": 1.2,
+"hit": true
+},
+{
+"id": "e3",
+"text": "Can a wave really get that high? This is North Unst, another Scottish lighthouse. The light is 260 feet above the sea. That same book from 1913 says the waves go right over it. One time, they broke open the front door. And that door weighed almost a ton.",
+"shots": [
+{
+"img": "fl_doc/unst.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": false
+},
+{
+"img": "fl_doc/unst2.jpg",
+"mode": "in",
+"tint": null,
+"scrim": false
+},
+{
+"img": "fl_doc/ta_door.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "e4",
+"text": "And the west landing on the Flannans is in a narrow gap in the cliffs, with a cave at the end. In a big sea, the water runs into that cave, and then it blasts back out.",
+"shots": [
+{
+"img": "fl_geo/g00.jpg",
+"mode": "in",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_bird/f01.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, a cliff at St Kilda, not the Flannans. "
+},
+{
+"img": "fl_sea/f12.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+}
+]
+},
+{
+"id": "e5",
+"text": "A man named Walter Aldebert worked at this lighthouse in the 1950s. He had an idea that would explain the coat.",
+"shots": [
+{
+"img": "fl_gill/f02.jpg",
+"mode": "in",
+"tint": "night",
+"note": "The Flannan Isles. ",
+"focus": 0.35
+},
+{
+"img": "fl_inside/f16.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another lighthouse. "
+}
+]
+},
+{
+"id": "e6",
+"text": "One man gets washed off the landing. The other one runs back up to the lighthouse, for help. McArthur doesn't stop to get his coat. He just runs. And then, there's a second wave.",
+"shots": [
+{
+"vid": "vid/rough.mp4",
+"t": 32,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_geo/g04.jpg",
+"mode": "out",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_sea/f08.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+}
+],
+"pause": 1.3,
+"hit": true
+},
+{
+"id": "e7",
+"text": "It fits. But no one saw it. And remember, the front door and the gate were closed. Some people don't think a man in that much of a hurry would stop to close them.",
+"shots": [
+{
+"img": "fl_geo/g01.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_geo/g05.jpg",
+"mode": "out",
+"tint": "night",
+"note": "The Flannan Isles today. "
+}
+]
+},
+{
+"id": "e8",
+"text": "There's another problem. The worst storm that month was on December 20th, five days after the last note on the slate. So some of that damage could have happened after the men were already gone.",
+"shots": [
+{
+"vid": "vid/code4.mp4",
+"t": 447.5,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/rough.mp4",
+"t": 42,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_gale/f02.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, not the Flannans. "
+}
+]
+},
+{
+"id": "e9",
+"text": "And in 1990, one of Ducat's daughters talked to a newspaper. She said the keepers had been fined five shillings, because some gear got damaged in a storm. She believed her father went out there so it wouldn't happen again. I haven't seen that interview myself, only what other writers say about it.",
+"shots": [
+{
+"vid": "vid/unch.mp4",
+"t": 455.7,
+"tint": "grey",
+"rate": 0.25,
+"label": "Old movie film, not the real place: 'The Unchanging Sea', 1910 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/unch.mp4",
+"t": 305,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real place: 'The Unchanging Sea', 1910 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_sea/f04.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "File photo, not the Flannans. "
+},
+{
+"img": "fl_heb/f08.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "Isle of Lewis, today. "
+}
+],
+"pause": 0.9
+},
+{
+"id": "f1",
+"text": "So here's what we know. Three men finished their morning work. Two of them got dressed to go down to the landing. And that night, the light didn't come on.",
+"shots": [
+{
+"img": "fl_doc/pl_cap.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"img": "fl_geo/g06.jpg",
+"mode": "out",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"vid": "vid/code5.mp4",
+"t": 308.5,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+],
+"chapter": "PART SIX|What's Left"
+},
+{
+"id": "f2",
+"text": "Here's what we don't know. Why all three of them went. If it was one wave, or two. And what Donald McArthur saw, or heard, that made him go outside without his coat.",
+"shots": [
+{
+"vid": "vid/rough.mp4",
+"t": 50,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_geo/g02.jpg",
+"mode": "out",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_gill/f00.jpg",
+"mode": "out",
+"tint": "night",
+"note": "The Flannan Isles. ",
+"focus": 0.35
+}
+],
+"pause": 1.0
+},
+{
+"id": "f3",
+"text": "No bodies were ever found. The death records for all three men say, probably drowning. And in the keepers' register, by the names of Ducat and Marshall, there's a note, in red ink.",
+"shots": [
+{
+"vid": "vid/code5.mp4",
+"t": 250.5,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/unch.mp4",
+"t": 316,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real place: 'The Unchanging Sea', 1910 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "fl_geo/g05.jpg",
+"mode": "in",
+"tint": "night",
+"note": "The Flannan Isles today. "
+}
+]
+},
+{
+"id": "f4",
+"text": "Disappeared, on or about 15 December, 1900.",
+"card": "\"Disappeared on or about\n15 December 1900\"",
+"cps": 14,
+"pause": 1.3
+},
+{
+"id": "f5",
+"text": "Ducat left a wife and four kids. The youngest was six. McArthur left a wife and two kids.",
+"shots": [
+{
+"img": "fl_lewis/f05.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "Isle of Lewis, today. "
+},
+{
+"img": "fm_callan/f01.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "Isle of Lewis, today. "
+}
+],
+"pause": 0.8
+},
+{
+"id": "f6",
+"text": "The lighthouse is still there, and it still works. It's been automatic since 1971. Every 30 seconds, it flashes twice. And there's nobody inside.",
+"shots": [
+{
+"img": "fl_geo/g01.jpg",
+"mode": "in",
+"tint": null,
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_geo/g06.jpg",
+"mode": "in",
+"tint": "night",
+"note": "The Flannan Isles today. "
+},
+{
+"img": "fl_light/f15.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, not the Flannans. "
+}
+],
+"pause": 1.4
+},
+{
+"id": "f7",
+"text": "So what do you think? What would make you run out of that door without your coat? Tell me in the comments. And subscribe, if you want more true stories, with the real records.",
+"shots": [
+{
+"img": "fl_doc/po_end.jpg",
+"mode": "doc",
+"tint": null,
+"scrim": true
+},
+{
+"img": "fl_gill/f02.jpg",
+"mode": "out",
+"tint": "night",
+"note": "The Flannan Isles. ",
+"focus": 0.35
+},
+{
+"vid": "vid/rough.mp4",
+"t": 29,
+"tint": "dark",
+"rate": 0.5,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+}
+],
+"pause": 0.5
+}
+]
+}
