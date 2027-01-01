@@ -1,0 +1,56 @@
+{
+ "name": "sup",
+ "ritual": "Comment 'LEAVE IT BURIED'",
+ "slides": [
+  {
+   "text": "PEOPLE WENT INTO THESE MOUNTAINS FOR GOLD. SOME NEVER CAME OUT.",
+   "img": "sup/f22.jpg",
+   "cover": true
+  },
+  {
+   "text": "The Superstition Mountains, east of Phoenix, Arizona. Somewhere in here, the legend says, is the Lost Dutchman's gold mine.",
+   "img": "sup/f14.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The 'Dutchman' was Jacob Waltz, an immigrant from Germany. He died in Phoenix in 1891, cared for by a neighbor, Julia Thomas.",
+   "img": "sup/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "He's said to have described the mine to her before he died. Most stories put it near Weaver's Needle, the tall rock spire in the range. Nobody has ever found it.",
+   "img": "sup/f13.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1931 Adolph Ruth, an old treasure hunter from Washington, D.C., came with a map he believed showed the way. He walked with a limp from an old leg injury.",
+   "img": "sup/f01.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Two cowhands packed him into West Boulder Canyon and left him at a camp. Ruth never came back from the mountains.",
+   "img": "sup/f18.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Months later, in December, searchers found the first of his remains. The rest were found weeks after that.",
+   "img": "sup/f19.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The county sheriff wrote that he died of thirst. A Smithsonian scientist thought he'd been shot. A local historian called the murder-plot story 'extremely far fetched.' It was never settled.",
+   "img": "sup/f12.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A local historical society speaks of dozens of deaths in these mountains, and says many have died or disappeared here since 1880.",
+   "img": "sup/f20.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "Lost Dutchman State Park opened at the foot of the range in 1977. People still hike in, and some still look for the gold.",
+   "img": "sup/f06.jpg",
+   "tint": "dark"
+  }
+ ]
+}
