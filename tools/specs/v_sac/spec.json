@@ -1,0 +1,31 @@
+{
+ "id": "SachsBridge",
+ "title_top": "SACHS COVERED BRIDGE, GETTYSBURG",
+ "speed": 0.88,
+ "cover": {"img": "sac/f19.jpg", "title": "They say soldiers were hanged from this bridge", "focus_y": 0.5},
+ "comment": "COMMENT 'REST EASY, SOLDIERS'",
+ "lines": [
+  {"id": "hook", "text": "They say three soldiers were hanged from the beams of this bridge. Try to find the record.",
+   "shots": [{"img": "sac/f19.jpg", "mode": "in", "tint": "night"}, {"img": "sac/f15.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l1", "text": "Sachs Covered Bridge, over Marsh Creek, just outside Gettysburg, Pennsylvania. A hundred feet of wooden lattice, built in the eighteen fifties.",
+   "shots": [{"img": "sac/f04.jpg", "mode": "pan", "tint": "dark"}, {"img": "sac/f00.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l2", "text": "July first, eighteen sixty three: Union troops cross it, marching toward the battle.",
+   "shots": [{"img": "sac/f07.jpg", "mode": "pan", "tint": "dark"}]},
+  {"id": "l3", "text": "Four days later, much of Robert E. Lee's army retreats back over it.",
+   "shots": [{"img": "sac/f12.jpg", "mode": "pan", "tint": "night"}, {"img": "sac/f09.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l4", "text": "The legend: three Confederate soldiers were hanged from these beams. Some say they were spies. Some say deserters.",
+   "shots": [{"img": "sac/f15.jpg", "mode": "up", "tint": "dark"}, {"img": "sac/f21.jpg", "mode": "in", "tint": "night"}], "hit": true},
+  {"id": "l5", "text": "Visitors tell of voices, cold spots, and figures in uniform. Ghost hunters come here at night.",
+   "shots": [{"img": "sac/f23.jpg", "mode": "in", "tint": "night"}, {"img": "sac/f17.jpg", "mode": "pan", "tint": "night"}]},
+  {"id": "l6", "text": "But the stories can't even agree on who hanged them: the Union, or their own side.",
+   "shots": [{"img": "sac/f05.jpg", "mode": "in", "tint": "night"}]},
+  {"id": "l7", "text": "None of the sources we checked names a single man, gives a date, or points to a record. One ghost site admits neither story has been verified.",
+   "shots": [{"img": "sac/f10.jpg", "mode": "pan", "tint": "dark"}, {"img": "sac/f13.jpg", "mode": "in", "tint": "night"}], "hit": true},
+  {"id": "l8", "text": "The bridge does carry real scars. In June nineteen ninety six, a flash flood knocked it off one of its abutments.",
+   "shots": [{"img": "sac/f22.jpg", "mode": "pan", "tint": "dark"}, {"img": "sac/f06.jpg", "mode": "in", "tint": "dark"}]},
+  {"id": "l9", "text": "It was repaired and rededicated the next summer. Cars haven't crossed it since nineteen sixty eight. Today it belongs to walkers.",
+   "shots": [{"img": "sac/f09.jpg", "mode": "pan", "tint": "night"}, {"img": "sac/f00.jpg", "mode": "up", "tint": "night"}]},
+  {"id": "end", "text": "If they were real, nobody wrote their names down. Comment: rest easy, soldiers.",
+   "shots": [{"img": "sac/f19.jpg", "mode": "pan", "tint": "night"}]}
+ ]
+}
