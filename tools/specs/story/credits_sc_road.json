@@ -1,0 +1,74 @@
+{
+ "f00.jpg": {
+  "artist": "David",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/65193799@N00/234526475",
+  "pid": "234526475",
+  "title": "Historic Route 66"
+ },
+ "f01.jpg": {
+  "artist": "Michael Zanussi",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/33512132@N00/15855710655",
+  "pid": "15855710655",
+  "title": "San Mateo Mountains"
+ },
+ "f02.jpg": {
+  "artist": "John Fowler",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/53986933@N00/51180756186",
+  "pid": "51180756186",
+  "title": "Downtown"
+ },
+ "f03.jpg": {
+  "artist": "Matthew Rutledge",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/26809429@N02/4557842126",
+  "pid": "4557842126",
+  "title": "Eddy County Road 418"
+ },
+ "f04.jpg": {
+  "artist": "u\u0131\u0250\u027e \u029e \u0287\u0250\u026f\u0250s",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/99842842@N00/5351367946",
+  "pid": "5351367946",
+  "title": "Dirt track into the mist"
+ },
+ "f05.jpg": {
+  "artist": "Nicol\u00e1s Boullosa",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/90802476@N00/14573490609",
+  "pid": "14573490609",
+  "title": "tower as seen from arcosanti's dirt road underneath"
+ },
+ "f06.jpg": {
+  "artist": "Matthew Rutledge",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/26809429@N02/4563898431",
+  "pid": "4563898431",
+  "title": "Eddy County Road 418"
+ },
+ "f07.jpg": {
+  "artist": "John Kane",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/196301716@N03/52745931771",
+  "pid": "52745931771",
+  "title": "Car next to gas well"
+ },
+ "f08.jpg": {
+  "artist": "Mike Shaheen",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/63015897@N02/6117324535",
+  "pid": "6117324535",
+  "title": "Grandpa's Backyard"
+ }
+}

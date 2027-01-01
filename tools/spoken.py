@@ -83,8 +83,10 @@ PHONFIX.update({"dʒˈɑːb": "dʒˈɒb"})  # Dec 25 PM (job)
 
 PRON.update({"Schons": "Shones"})  # Dec 28 (Yuba County Five)
 PRON.update({"Fugate": "Few gate", "Chiricahua": "Cheery kah wah", "Ruess": "Roo ess", "Escalante": "Eskalantee", "Dody": "Doe dee", "Kolb": "Kohlb"})  # Dec 28 (3 park disappearances)
-PRON.update({"Buchert": "Buck ert", "Mantua": "Man a way", "Quintanilla": "Kwin ta nee yah", "Huston": "Hew ston", "Panzanella": "Pan za nella"})  # Dec 29 (Portage County UFO; Mantua, Ohio is said "MAN-a-way")
+PRON.update({"Buchert": "Buck ert", "Mantua": "Man a way", "Huston": "Hew ston", "Panzanella": "Pan za nella"})  # Dec 29 (Portage County UFO; Mantua, Ohio is said "MAN-a-way")
 PHONFIX.update({"kˈɑːnweɪ": "kˈɒnweɪ", "pɹˈɑːdʒɛkt": "pɹˈɒdʒɛkt", "sˈɑːlɑːn": "sˈoʊlən", "ɐstɹˈɑːnəmɚ": "ɐstɹˈɒnəmə", "ˈɑːfɪs": "ˈɒfɪs", "ʃˈɑːk": "ʃˈɒk", "skwˈɑːdɹən": "skwˈɒdɹən"})
 PRON.update({"Archtor": "Arktor"})  # Dec 31 (Flannan Isles)
 PHONFIX.update({"ɡˈɑːd": "ɡˈɒd", "ɹˈɑːdɹɪk": "ɹˈɒdɹɪk", "ˈɑːntʊ": "ˈɒntʊ", "pˈɑːts": "pˈɒts", "pˈɑːpjʊlɚ": "pˈɒpjʊlə", "pɹˈɑːbləm": "pɹˈɒbləm", "swˈɑːp": "swˈɒp", "wˈɑːʃt": "wˈɒʃt", "kˈɑːpɪd": "kˈɒpɪd", "kˈɑːpɪɪŋ": "kˈɒpɪɪŋ", "mˈɛləŋkˌɑːli": "mˈɛlənkəli"})  # Dec 31
 PHONFIX.update({"mˈɑːsbi": "mˈɒzbi"})  # Jan 8 Short (Mosby)
+PHONFIX.update({"sˈɑːkɚɹˌoʊ": "səkˈɔːɹoʊ", "zˈæmɔːɹə": "zəmˈɔːɹə", "tʃˈɑːvɛz": "tʃˈɑvɛz", "bˈaɪənz": "bˈɜːnz", "lˈɪnəs": "lˈaɪnəs", "lˈɑːni": "lˈɒni", "ˈɛnɪbˌɑːdi": "ˈɛnɪbˌɒdi", "nˈoʊbɑːdi": "nˈoʊbədi", "sˈʌmbɑːdi": "sˈʌmbədi", "bˈɑːɾəm": "bˈɒtəm", "kænˈɑːt": "kˈænɒt", "kˈɑːlɪdʒ": "kˈɒlɪdʒ", "kˈɑːmɛnts": "kˈɒmɛnts", "kˈɑːpi": "kˈɒpi", "dˈɑːkjuːməntᵻd": "dˈɒkjuːmɛntɪd", "dˈɑːts": "dˈɒts", "dɹˈɑːpt": "dɹˈɒpt", "hˈɛlɪkˌɑːptɚ": "hˈɛlɪkˌɒptə", "ˈɑːnɪst": "ˈɒnɪst", "hˈɑːt": "hˈɒt", "nˈɑːt": "nˈɒt", "əklˈɑːk": "əklˈɒk", "pˈɑːsᵻbəl": "pˈɒsɪbəl", "pˈɑːsᵻbli": "pˈɒsɪbli", "ɹˈɑːkɪt": "ɹˈɒkɪt", "spˈɑːt": "spˈɒt", "stˈɑːp": "stˈɒp", "tˈɑːp": "tˈɒp", "ɡˈɑːt": "ɡˈɒt"})  # Jan 1 2027 (Socorro UFO)
+PHONFIX.update({"kwˌɪntɐnˈɪlə": "kˌiːntənˈiːjə"})  # Jan 1 2027: Quintanilla = keen tuh NEE yuh (replaces the PRON respelling, whisper heard "Tarni Yar")

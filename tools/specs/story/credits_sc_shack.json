@@ -1,0 +1,50 @@
+{
+ "f00.jpg": {
+  "artist": "u\u0131\u0250\u027e \u029e \u0287\u0250\u026f\u0250s",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/99842842@N00/4363950991",
+  "pid": "4363950991",
+  "title": "Abandoned shack"
+ },
+ "f01.jpg": {
+  "artist": "Beth Scupham",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/22519875@N08/6340031921",
+  "pid": "6340031921",
+  "title": "To greet myself coming and going"
+ },
+ "f02.jpg": {
+  "artist": "Queensland State Archives",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/60455048@N02/36259214636",
+  "pid": "36259214636",
+  "title": "Tobruk Memorial Baths, Townsville, c 1953"
+ },
+ "f03.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/66993442",
+  "pid": "66993442",
+  "title": "Colorful Butte, Castolon, Big Bend National Park, Texas"
+ },
+ "f04.jpg": {
+  "artist": "Axel B\u00fchrmann",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/9852972@N03/3465064196",
+  "pid": "3465064196",
+  "title": "Karoo Blockhouse"
+ },
+ "f05.jpg": {
+  "artist": "Queensland State Archives",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/60455048@N02/31001025216",
+  "pid": "31001025216",
+  "title": "Tobruk Memorial Baths, Townsville"
+ }
+}

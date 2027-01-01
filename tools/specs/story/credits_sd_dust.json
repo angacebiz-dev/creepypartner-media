@@ -1,0 +1,82 @@
+{
+ "f00.jpg": {
+  "artist": "Rajiv Bhuttan",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/134758269@N08/24183592502",
+  "pid": "24183592502",
+  "title": "Dust Storm"
+ },
+ "f01.jpg": {
+  "artist": "Marc Cooper",
+  "license": "CC0",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/125843178@N06/23369771094",
+  "pid": "23369771094",
+  "title": "The Long Dusty Road"
+ },
+ "f02.jpg": {
+  "artist": "Craig Mirkin",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/42024632@N02/7283039190",
+  "pid": "7283039190",
+  "title": "Dust StormRt 93  near Alamo, Nevada"
+ },
+ "f03.jpg": {
+  "artist": "Mitch Barrie",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/26209464@N00/39357981210",
+  "pid": "39357981210",
+  "title": "Playa haboob"
+ },
+ "f04.jpg": {
+  "artist": "_jcthomas_",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8751402@N02/2907349028",
+  "pid": "2907349028",
+  "title": "Dust Storm on the Road to Dahab"
+ },
+ "f05.jpg": {
+  "artist": "_jcthomas_",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8751402@N02/2907349766",
+  "pid": "2907349766",
+  "title": "Dust Storm on the Road to Dahab"
+ },
+ "f06.jpg": {
+  "artist": "_jcthomas_",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8751402@N02/2907349324",
+  "pid": "2907349324",
+  "title": "Dust Storm on the Road to Dahab"
+ },
+ "f07.jpg": {
+  "artist": "_jcthomas_",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/8751402@N02/2906503257",
+  "pid": "2906503257",
+  "title": "Dust Storm on the Road to Dahab"
+ },
+ "f08.jpg": {
+  "artist": "BLM Nevada",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/55893585@N08/20836290668",
+  "pid": "20836290668",
+  "title": "Dust Storm on the Playa"
+ },
+ "f09.jpg": {
+  "artist": "Craig Mirkin",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/42024632@N02/7283027884",
+  "pid": "7283027884",
+  "title": "Dust StormNear Tonapah Nevada"
+ }
+}

@@ -1,0 +1,1363 @@
+{
+ "id": "Socorro1964",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "h1",
+   "text": "In 1964, a police officer in New Mexico drove over a hill to check on a car wreck. It wasn't a car. And it took off.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 131.7,
+     "tint": "dark",
+     "rate": 0.6,
+     "label": "File film, not the real officers: 'Signal 30', Ohio, 1959 (Prelinger / archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/pdoor.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: the spot where he parked, April 1964 (Project Blue Book, public domain)"
+    },
+    {
+     "img": "so_doc/sk118.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "h1b",
+   "text": "When another officer got there, he said, you look like you've seen the devil. And he answered, well, maybe I have.",
+   "shots": [
+    {
+     "img": "so_doc/devil.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true,
+   "pause": 0.9
+  },
+  {
+   "id": "h2",
+   "text": "The FBI was there that same night. The Air Force opened a case file. And later, the man in charge of their UFO project wrote it up for the CIA's own journal.",
+   "shots": [
+    {
+     "img": "so_doc/fbihead.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/card.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/ciahead.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "h3",
+   "text": "He called it the best documented case on record. And he said they still could not explain it.",
+   "shots": [
+    {
+     "img": "so_doc/best.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true,
+   "pause": 0.9
+  },
+  {
+   "id": "h4",
+   "text": "But when he told the story there, he left something out. I have both versions. I'll show you exactly where it's missing.",
+   "shots": [
+    {
+     "img": "so_doc/ciarep.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/fbi2pw.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "id": "h5",
+   "text": "This is a true story. It comes straight from the Air Force file and the FBI file, and the links are in the description. Where the reports disagree, I'll tell you.",
+   "card": "This is a true story.\nThe files are in the description.",
+   "pause": 0.8
+  },
+  {
+   "id": "a1",
+   "text": "April 24th, 1964. Socorro, New Mexico. It was a Friday, about a quarter to six in the evening. The sky was clear, and the wind was blowing hard.",
+   "shots": [
+    {
+     "img": "so_doc/psoc.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: looking back at Socorro from the spot, 1964 (Project Blue Book, public domain)"
+    },
+    {
+     "img": "sd_dust/f09.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/s4.jpg",
+     "mode": "out",
+     "tint": "dark",
+     "scrim": true
+    }
+   ],
+   "chapter": "PART ONE|Friday, 5:45 PM"
+  },
+  {
+   "id": "a2",
+   "text": "Officer Lonnie Zamora had been with the town police for about five years. He was alone in a white 1964 Pontiac, chasing a black Chevrolet that was speeding south, out of town.",
+   "shots": [
+    {
+     "img": "sc_soc/f02.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "Socorro, today. ",
+     "scrim": true
+    },
+    {
+     "vid": "vid/yourpol.mp4",
+     "t": 256,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real officers: 'Your Police', 1953, Prelinger Archives (public domain)",
+     "trim": 0.06
+    },
+    {
+     "img": "sc_chev/f00.jpg",
+     "mode": "in",
+     "tint": "grey",
+     "note": "File photo, a 1964 Chevrolet. "
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Then he heard a roar. And he saw a flame in the sky, to the southwest. He said it was blue, and sort of orange.",
+   "shots": [
+    {
+     "img": "sc_flame/f05.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo, a gas flame. "
+    },
+    {
+     "img": "so_doc/flame.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "a4",
+   "text": "There was a small shack out there where people kept dynamite. He thought it had blown up. So he let the speeder go, and he turned onto a rough gravel road.",
+   "shots": [
+    {
+     "img": "sc_shack/f00.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo, not the real shack. ",
+     "scrim": true
+    },
+    {
+     "img": "sc_road/f04.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "The hill was steep and loose, and his wheels kept spinning. It took him three tries to get to the top.",
+   "shots": [
+    {
+     "img": "so_doc/map1.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "vid": "vid/wath.mp4",
+     "t": 108,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "Old home movie of New Mexico, not the real road: Wathen Collection / Prelinger Archives",
+     "trim": 0.06
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "And then, down in a dry gully, less than two hundred yards away, he saw something shiny.",
+   "shots": [
+    {
+     "img": "sd_creo/f08.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/pX.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: what he saw from the hill. The X marks the spot (Project Blue Book, public domain)"
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "a7",
+   "text": "At first, he thought it was a car, standing on its end. He thought some kids had flipped it.",
+   "shots": [
+    {
+     "img": "so_doc/sk117.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "a8",
+   "text": "And right next to it, he saw two people in white coveralls.",
+   "shots": [
+    {
+     "img": "so_doc/cover.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true,
+   "pause": 1.1
+  },
+  {
+   "id": "a9",
+   "text": "This is from the statement he gave that night. Quote. One of these persons seemed to turn and look straight at my car, and seemed startled. Seemed to quickly jump somewhat.",
+   "shots": [
+    {
+     "img": "so_doc/startled.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "a10",
+   "text": "He only looked for about two seconds. He said they seemed normal in shape. But possibly, they were small adults, or large kids.",
+   "shots": [
+    {
+     "img": "so_doc/kids.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "a11",
+   "text": "He got on the radio. He said he had a possible accident, and he was going to check it. Then he drove closer, and for a moment, the hill was in the way.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 74.5,
+     "tint": "dark",
+     "rate": 0.8,
+     "label": "File film, not the real officers: 'Signal 30', Ohio, 1959 (Prelinger / archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/map2.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "b1",
+   "text": "He parked about a hundred feet away. As he was getting out, he dropped the radio microphone, and he put it back. And then he heard two or three loud thumps. Like somebody shutting a door, hard.",
+   "shots": [
+    {
+     "img": "so_doc/pdoor2.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: Zamora shows how he got out of the car, 1964 (Project Blue Book, public domain)"
+    },
+    {
+     "img": "so_doc/thumps.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "chapter": "PART TWO|Twenty Seconds",
+   "pause": 0.7
+  },
+  {
+   "id": "b2",
+   "text": "When he got to where he could see it again, the two people were gone.",
+   "shots": [
+    {
+     "img": "so_doc/notseen.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true,
+   "pause": 0.9
+  },
+  {
+   "id": "b3",
+   "text": "Then came the roar. It started low, and it climbed, until it was very loud. There was a flame under the thing, light blue, and orange at the bottom. And it was going straight up.",
+   "shots": [
+    {
+     "img": "sc_flame/f12.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo, a gas flame. "
+    },
+    {
+     "img": "sc_flame/f10.jpg",
+     "mode": "pan",
+     "tint": null,
+     "note": "File photo, a gas flame. "
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "He said it was smooth, and whitish, like aluminum. It had no windows, and no doors. It was shaped like an egg. And in the middle of it, there was a red mark.",
+   "shots": [
+    {
+     "img": "so_doc/sk118.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/draw.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "b5",
+   "text": "He thought it was going to explode, so he ran. He banged his leg on the back of the police car. His glasses fell off. He left them there, and he kept running.",
+   "shots": [
+    {
+     "img": "so_doc/s2.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/s6.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "He ducked down over the edge of the hill, and he covered his face with his arms. And then the roar just stopped.",
+   "shots": [
+    {
+     "img": "so_doc/pcrouch.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: Zamora shows where he ducked, 1964 (Project Blue Book, public domain)"
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "id": "b7",
+   "text": "There was one sharp whine, for maybe a second. And after that, complete silence.",
+   "shots": [
+    {
+     "img": "so_doc/silence.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 1.3
+  },
+  {
+   "id": "b8",
+   "text": "He looked up. It was flying away from him, very fast, and very low. He said it cleared the dynamite shack by about three feet. There was no flame now. And no sound at all.",
+   "shots": [
+    {
+     "img": "so_doc/parms.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: Zamora points to where it was, and where it went, 1964 (Project Blue Book, public domain)"
+    },
+    {
+     "img": "sc_des/f00.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "Ladron Peak, near Socorro. ",
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "It went out over the desert, got small, and disappeared past the mountains. He guessed that the whole close part took about twenty seconds.",
+   "shots": [
+    {
+     "img": "sc_ws/f01.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "note": "White Sands, New Mexico, today. ",
+     "scrim": true
+    },
+    {
+     "img": "sc_sky/f09.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "New Mexico, today. ",
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "b10",
+   "text": "While it was still in sight, he called the radio man, and told him to look out the window. The radio man asked him, what is it? And Zamora said, it looks like a balloon.",
+   "shots": [
+    {
+     "vid": "vid/wscount.mp4",
+     "t": 1567.7,
+     "tint": "dark",
+     "rate": 0.4,
+     "label": "Army film, 1959, not the real radio man (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "vid": "vid/wath.mp4",
+     "t": 523,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "Old home movie of the Southwest: Wathen Collection / Prelinger Archives",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/balloon.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "b11",
+   "text": "Remember that line, because it comes back later. But that window faced north. And the thing was going the other way.",
+   "shots": [
+    {
+     "img": "sd_dust/f08.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "sc_sky/f12.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "New Mexico, today. ",
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "c1",
+   "text": "Sergeant Chavez, of the state police, got there about three minutes later. He found Zamora badly shaken, pale, and sweating.",
+   "shots": [
+    {
+     "vid": "vid/sig30.mp4",
+     "t": 208.9,
+     "tint": "dark",
+     "rate": 0.55,
+     "label": "File film, not the real officers: 'Signal 30', Ohio, 1959 (Prelinger / archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/pthree.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: police and Zamora at the spot, 1964 (Project Blue Book, public domain)"
+    }
+   ],
+   "chapter": "PART THREE|What It Left Behind"
+  },
+  {
+   "id": "c1b",
+   "text": "And that's when he said it. You look like you've seen the devil. And Zamora said, well, maybe I have.",
+   "shots": [
+    {
+     "img": "so_doc/pcar.jpg",
+     "mode": "out",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: Zamora, in the white shirt, with police at the spot, 1964 (Project Blue Book, public domain)"
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "c2",
+   "text": "Zamora did not want to go back down there. He asked the sergeant to go first. And the sergeant found marks in the ground.",
+   "shots": [
+    {
+     "img": "so_doc/ravine.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/s18.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: the circles show the marks in the ground, 1964 (Project Blue Book, public domain)"
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "c3",
+   "text": "Now, that same evening, an FBI agent happened to be in town on other business. His name was Arthur Byrnes. He drove out there, and this is what he wrote down.",
+   "shots": [
+    {
+     "img": "sc_soc/f03.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "Socorro, today. ",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/fbisite.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Four dents in the rough ground. Each one was about sixteen inches long and two inches deep, like something had pushed into the earth at an angle.",
+   "shots": [
+    {
+     "img": "so_doc/dents.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/d23.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "Inside the four dents, there were three burned patches of grass. And there were three small round marks. He said it was as if a jar lid had gently been pushed into the sand.",
+   "shots": [
+    {
+     "img": "so_doc/b22.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: one of the burned bushes, 1964 (Project Blue Book, public domain)"
+    },
+    {
+     "img": "so_doc/jarlid.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "c6",
+   "text": "Byrnes had known Zamora for about five years. He wrote that he was sober, hard working, and, quote, not given to fantasy.",
+   "shots": [
+    {
+     "img": "so_doc/fantasy.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "c7",
+   "text": "These are the real photos from the Air Force file. Police put those stones in circles around the dents, to protect them. But by Sunday, hundreds of people had walked all over the place.",
+   "shots": [
+    {
+     "img": "so_doc/d11t.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/d20.jpg",
+     "mode": "out",
+     "tint": "dark",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/d13.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/pstone.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "And here is where the reports disagree. The local newspaper said the burned bushes were still hot when the police got there. But the Air Force report says the brush was cold to the touch.",
+   "shots": [
+    {
+     "img": "so_doc/head30.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/pbush.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/cold.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "The newspaper said there were no footprints. But this sketch in the Air Force file has a spot marked, general area of footprints.",
+   "shots": [
+    {
+     "img": "so_doc/fp122.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/f19.jpg",
+     "mode": "in",
+     "tint": null,
+     "scrim": true,
+     "label": "Real photo from the file, labeled 'close up of foot print', 1964 (Project Blue Book, public domain)"
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "c10",
+   "text": "And then there's the tourist. A gas station manager said a man stopped in that evening, and told him a funny looking helicopter had just flown over his car. The Air Force tried to find that man. They never did.",
+   "shots": [
+    {
+     "img": "sc_gas/f14.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "A Whiting Brothers sign in New Mexico. ",
+     "scrim": true
+    },
+    {
+     "vid": "vid/wscount.mp4",
+     "t": 362,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "Army film, 1959, not the real one (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/tourist.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "d1",
+   "text": "Before the sergeant even got there, Zamora took out his pen, and he drew the red mark.",
+   "shots": [
+    {
+     "img": "so_doc/ins13.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "chapter": "PART FOUR|The Red Mark"
+  },
+  {
+   "id": "d2",
+   "text": "This is from the Air Force file, and that's his name on it. He wrote, this is the design I observed. It's an arc, with an arrow inside it, and a line underneath.",
+   "shots": [
+    {
+     "img": "so_doc/drawq.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/drawz.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "id": "d3",
+   "text": "But that same week, the newspapers described something different. An upside down V, with three lines through it.",
+   "shots": [
+    {
+     "img": "so_doc/head149.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/inv8.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "text": "The sergeant told reporters that the Air Force had asked Zamora not to talk about the mark. The Air Force's own expert said that wasn't true.",
+   "shots": [
+    {
+     "img": "so_doc/head15.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/f167.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "text": "And then that same expert, in his own report, called it an upside down V. So there are two different marks, in the same file.",
+   "shots": [
+    {
+     "img": "so_doc/inv137.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/sk118.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "d6",
+   "text": "One UFO writer said, years later, that Zamora was asked to give out a different mark than the real one. I can't prove that. But I can show you both.",
+   "shots": [
+    {
+     "img": "sd_type/f05.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/both.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": false
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "id": "e1",
+   "text": "The expert was Allen Hynek. He was an astronomer, and he worked for the Air Force on UFO cases. He flew in, he walked the ground with Zamora, and he asked him the same things again and again.",
+   "shots": [
+    {
+     "img": "so_doc/head7.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/head18.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/phand.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: one of the marks, 1964 (Project Blue Book, public domain)"
+    }
+   ],
+   "chapter": "PART FIVE|What Was It?"
+  },
+  {
+   "id": "e2",
+   "text": "There were a few small contradictions in the story. But he decided that Zamora was honest, and that he could not have set up a trick like this. He wrote that Zamora was so shaken, he asked if he should talk to a priest before he said anything.",
+   "shots": [
+    {
+     "img": "so_doc/contra.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/honest.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "sd_church/f02.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo, a church in Santa Fe. ",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/priest.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "e3",
+   "text": "So what was it? Well, the Air Force had a guess, and it's right here on their own card. They thought it was some kind of moon lander, being tested.",
+   "shots": [
+    {
+     "vid": "vid/wscount.mp4",
+     "t": 126,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "Army film, 'Countdown at White Sands', 1959 (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/card.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/cardlm.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "text": "The White Sands missile range was close by. So the Air Force wrote to fifteen companies, and asked about moon landers. They asked about secret projects at White Sands. And they asked if anybody used that red mark.",
+   "shots": [
+    {
+     "vid": "vid/wstour.mp4",
+     "t": 165,
+     "tint": null,
+     "rate": 0.7,
+     "label": "Army film of White Sands Missile Range, 1963 (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/white.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/faa.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "text": "They got nowhere. The card says, effort to date cannot place vehicle at site.",
+   "shots": [
+    {
+     "img": "so_doc/cardno.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "e6",
+   "text": "Years later, somebody found a White Sands log for that exact day. They were testing a moon lander called Surveyor, and a helicopter was carrying it. But the log says that was in the morning. And this is Surveyor. It doesn't look much like an egg.",
+   "shots": [
+    {
+     "vid": "vid/wstour.mp4",
+     "t": 253,
+     "tint": null,
+     "rate": 0.7,
+     "label": "Army film of White Sands Missile Range, 1963 (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "vid": "vid/wscount.mp4",
+     "t": 336,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "Army film, 'Countdown at White Sands', 1959 (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "sc_surv/f02.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "A real Surveyor, built for testing. "
+    },
+    {
+     "img": "sc_surv/f03.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "A real Surveyor, built for testing. "
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "e7",
+   "text": "What about radar? Nobody saw anything strange. But the radar closest to Socorro had been shut down for the day, at four o'clock.",
+   "shots": [
+    {
+     "vid": "vid/wscount.mp4",
+     "t": 755,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "Army film, 'Countdown at White Sands', 1959 (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/radar.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "e8",
+   "text": "Then there's the prank. Socorro has a science college, called New Mexico Tech. In the 1960s, a famous scientist, Linus Pauling, wrote to its president, and asked him about this case.",
+   "shots": [
+    {
+     "img": "so_doc/tech30.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "sd_type/f06.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "text": "The president wrote back by hand. He said he had a good indication of the student who set up the hoax, and that the student had left. Many years later, he said it was a candle in a balloon.",
+   "shots": [
+    {
+     "img": "sd_type/f08.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "sd_candle/f00.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo. "
+    },
+    {
+     "img": "sc_ball/f09.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo, a weather balloon. ",
+     "scrim": true
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "e10",
+   "text": "And remember, Zamora said it looked like a balloon.",
+   "shots": [
+    {
+     "img": "so_doc/balloon.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true,
+   "pause": 0.9
+  },
+  {
+   "id": "e11",
+   "text": "But the wind was blowing hard from the south. So a balloon should have gone north, over the town. Zamora said it went west. Hynek asked him about that over and over, and he never changed it.",
+   "shots": [
+    {
+     "img": "so_doc/wind.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "sd_dust/f01.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/psoc.jpg",
+     "mode": "panl",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: the town was to the north, 1964 (Project Blue Book, public domain)"
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "text": "And in more than sixty years, no student has ever come forward with proof.",
+   "shots": [
+    {
+     "img": "sc_night/f14.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "New Mexico, today. "
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "e13",
+   "text": "The Air Force tested the dirt, and the burned bush. They found nothing strange, and no rocket fuel. They also said there was no sign that it came from space.",
+   "shots": [
+    {
+     "vid": "vid/wscount.mp4",
+     "t": 431,
+     "tint": "dark",
+     "rate": 0.7,
+     "label": "Army film, 'Countdown at White Sands', 1959 (public domain, archive.org)",
+     "trim": 0.06
+    },
+    {
+     "img": "so_doc/b13.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "scrim": true,
+     "label": "Real photo: a burned bush, 1964 (Project Blue Book, public domain)"
+    },
+    {
+     "img": "so_doc/space.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "f1",
+   "text": "So they marked the case with one word. Unidentified.",
+   "shots": [
+    {
+     "img": "so_doc/carduni.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "chapter": "PART SIX|Three Dots",
+   "pause": 0.9
+  },
+  {
+   "id": "f2",
+   "text": "Then Hector Quintanilla, who ran the project, wrote about it for the CIA's journal. He said there was no doubt that Zamora saw something. And he printed Zamora's own statement.",
+   "shots": [
+    {
+     "img": "so_doc/ciahead.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/nodoubt.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "f3",
+   "text": "But read the two side by side. In the FBI's copy, Zamora says, I thought it was an accident. I saw the two persons.",
+   "shots": [
+    {
+     "img": "so_doc/fbi2p.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "f4",
+   "text": "In the CIA's journal, in that exact spot, there are three dots.",
+   "shots": [
+    {
+     "img": "so_doc/ciadots.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/ciadots2.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "hit": true,
+   "pause": 1.3
+  },
+  {
+   "id": "f5",
+   "text": "I checked the whole case, from start to finish. The two people in white coveralls are not in it. Not one word about them.",
+   "shots": [
+    {
+     "img": "so_doc/unsolved.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/ciarep.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "f6",
+   "text": "Maybe he was saving space. Maybe he just didn't believe that part. The article doesn't say.",
+   "shots": [
+    {
+     "img": "sc_night/f12.jpg",
+     "mode": "in",
+     "tint": null,
+     "note": "File photo, New Mexico. "
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "g1",
+   "text": "The Air Force shut the project down in 1969. They had looked at more than twelve thousand reports, and seven hundred and one of them were never identified. This is one of those.",
+   "shots": [
+    {
+     "img": "sd_file/f01.jpg",
+     "mode": "pan",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "sd_file/f04.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "File photo. ",
+     "scrim": true
+    },
+    {
+     "img": "so_doc/carduni.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "text": "Lonnie Zamora stayed in Socorro. As he got older, he almost never talked about it. He died in 2009. He was seventy six.",
+   "shots": [
+    {
+     "img": "sc_road/f01.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "New Mexico, today. ",
+     "scrim": true
+    },
+    {
+     "img": "sc_sky/f10.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "New Mexico, today. ",
+     "scrim": true
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "g3",
+   "text": "Hynek wrote that Zamora seemed to be hoping somebody would tell him it was a secret Air Force machine. Then he could stop thinking about it.",
+   "shots": [
+    {
+     "img": "so_doc/hoping.jpg",
+     "mode": "doc",
+     "tint": null,
+     "scrim": true
+    },
+    {
+     "img": "so_doc/s5.jpg",
+     "mode": "out",
+     "tint": "dark",
+     "scrim": true
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "g4",
+   "text": "Nobody ever did.",
+   "shots": [
+    {
+     "img": "sc_sky/f04.jpg",
+     "mode": "in",
+     "tint": "dark",
+     "note": "New Mexico, today. ",
+     "scrim": true
+    }
+   ],
+   "hit": true,
+   "pause": 1.5
+  },
+  {
+   "id": "g5",
+   "text": "So what do you think it was? A secret test, a prank, or something else? Tell me in the comments. And subscribe, if you want the next true story.",
+   "shots": [
+    {
+     "img": "sc_night/f11.jpg",
+     "mode": "in",
+     "tint": "night",
+     "note": "New Mexico, today. "
+    }
+   ],
+   "card": "A secret test, a prank,\nor something else?",
+   "cps": 14,
+   "pause": 0.6
+  }
+ ]
+}

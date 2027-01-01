@@ -1,0 +1,82 @@
+{
+ "f00.jpg": {
+  "artist": "Berit Watkin",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/9298216@N08/6073592478",
+  "pid": "6073592478",
+  "title": "Old typewriter, Germany"
+ },
+ "f01.jpg": {
+  "artist": "Andrew Taylor",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40944554@N04/4555309306",
+  "pid": "4555309306",
+  "title": "Old Typewriter"
+ },
+ "f02.jpg": {
+  "artist": "Andrew Taylor",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40944554@N04/4554678665",
+  "pid": "4554678665",
+  "title": "Old Typewriter"
+ },
+ "f03.jpg": {
+  "artist": "Marco Tedaldi",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/87021330@N00/3391634807",
+  "pid": "3391634807",
+  "title": "Typewriter"
+ },
+ "f04.jpg": {
+  "artist": "Mussi Katz",
+  "license": "Public domain",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/52775988@N00/22717806954",
+  "pid": "22717806954",
+  "title": "Typewriter"
+ },
+ "f05.jpg": {
+  "artist": "Karen Neoh",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/50266725@N02/5741794481",
+  "pid": "5741794481",
+  "title": "Old Typewriter"
+ },
+ "f06.jpg": {
+  "artist": "oatsy40",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/68089229@N06/10930883373",
+  "pid": "10930883373",
+  "title": "Old Typewriter"
+ },
+ "f07.jpg": {
+  "artist": "Laineys Repertoire",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/76283671@N00/143104960",
+  "pid": "143104960",
+  "title": "Old keys upclose"
+ },
+ "f08.jpg": {
+  "artist": "Laineys Repertoire",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/76283671@N00/143104959",
+  "pid": "143104959",
+  "title": "Old keys"
+ },
+ "f09.jpg": {
+  "artist": "Cl\u00e0udia Matges",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/133005116@N02/24675672264",
+  "pid": "24675672264",
+  "title": "Old typewriter"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "f00.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/2911761437",
+  "pid": "2911761437",
+  "title": "Ladron Peak, New Mexico"
+ },
+ "f01.jpg": {
+  "artist": "elwonger",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/35735283@N00/3134233202",
+  "pid": "3134233202",
+  "title": "Painted Desert Glossy Snake"
+ },
+ "f02.jpg": {
+  "artist": "Ken Lund",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/75683070@N00/2911761415",
+  "pid": "2911761415",
+  "title": "Ladron Peak and the Rio Salado"
+ }
+}
