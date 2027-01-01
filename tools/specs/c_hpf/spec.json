@@ -1,0 +1,56 @@
+{
+ "name": "hpf",
+ "ritual": "Comment 'GOOD MORNING, SPIRITS'",
+ "slides": [
+  {
+   "text": "THEY SAY THIS TOWN HAS AMERICA'S OLDEST GHOST TOUR.",
+   "img": "hpf/f10.jpg",
+   "cover": true
+  },
+  {
+   "text": "Harpers Ferry, West Virginia. This brick building was the federal armory's fire engine and guard house, built in 1848.",
+   "img": "hpf/f15.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "October 16 to 18, 1859: John Brown and his raiders barricaded themselves inside. U.S. Marines under Robert E. Lee stormed it. Brown was hanged in nearby Charles Town.",
+   "img": "hpf/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In 1891 the building was sold, taken apart and shipped to Chicago, to be shown near the World's Fair. In ten days, 11 people came to see it.",
+   "img": "hpf/f09.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "A journalist, Kate Field, raised money to bring it back. It stood on a farm, then at a college, and in 1968 the Park Service moved it about 150 feet from where it first stood.",
+   "img": "hpf/f14.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "In the 1970s, Shirley Dougherty began walking visitors through the town's ghost stories. Voice of America called it the oldest ghost tour in the United States.",
+   "img": "hpf2/f05.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "One story she told: Jenny, who lived in a shed near the armory. Her dress caught fire, she ran onto the tracks, and a night train hit her. Engineers slow down there, the tour says.",
+   "img": "hpf2/f03.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The tour tells of her own night in the 1960s: a doorknob turning, a door shaking, something falling down the stairs. Nobody was there.",
+   "img": "hpf2/f04.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "At the John Brown Wax Museum, the manager told VOA the sound turns on by itself, until she says good morning to the spirits.",
+   "img": "hpf/f02.jpg",
+   "tint": "dark"
+  },
+  {
+   "text": "The tour has met at the steps of St. Peter's Church, built in 1833, and walks the old streets after dark.",
+   "img": "hpf2/f00.jpg",
+   "tint": "dark"
+  }
+ ]
+}
