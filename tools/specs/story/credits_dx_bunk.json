@@ -1,0 +1,26 @@
+{
+ "f06.jpg": {
+  "artist": "Michael Coghlan",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/89165847@N00/53504307382",
+  "pid": "53504307382",
+  "title": "Captain's Quarters"
+ },
+ "f07.jpg": {
+  "artist": "Michael Coghlan",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/89165847@N00/53505514434",
+  "pid": "53505514434",
+  "title": "Captain's Room - Basin and Wardrobe"
+ },
+ "f08.jpg": {
+  "artist": "Michael Coghlan",
+  "license": "CC BY-SA",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/89165847@N00/53505514429",
+  "pid": "53505514429",
+  "title": "Single Bed and Couch"
+ }
+}

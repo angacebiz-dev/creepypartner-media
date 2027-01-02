@@ -1,0 +1,26 @@
+{
+ "f01.jpg": {
+  "artist": "Norman B. Leventhal Map Center",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/24528911@N05/5960812179",
+  "pid": "5960812179",
+  "title": "Carte de l'ocean occidental et partie de l'Amerique septentrionale"
+ },
+ "f02.jpg": {
+  "artist": "NOAA's National Ocean Service",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/40322276@N04/3903852519",
+  "pid": "3903852519",
+  "title": "NOAA Nautical Chart: Tampa Bay, Florida"
+ },
+ "f04.jpg": {
+  "artist": "Norman B. Leventhal Map Center",
+  "license": "CC BY",
+  "src": "Flickr",
+  "url": "https://www.flickr.com/photos/24528911@N05/2709980753",
+  "pid": "2709980753",
+  "title": "A plat of all the world"
+ }
+}

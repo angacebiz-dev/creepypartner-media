@@ -1,0 +1,1576 @@
+{
+"id": "Deering",
+"speed": 0.92,
+"lines": [
+{
+"id": "h1",
+"text": "In January of 1921, a huge sailing ship ran onto a sandbar off North Carolina. Every sail was up. And there was nobody on it.",
+"pause": 0.7,
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 3307,
+"tint": "grey",
+"rate": 0.6,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "de_real/deer_full.jpg",
+"mode": "in",
+"tint": null,
+"note": "",
+"scrim": true
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 1985.5,
+"tint": "grey",
+"rate": 0.65,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "h2",
+"text": "There was food on the stove. The lifeboats were gone. And on the ship's map, the captain's handwriting stopped, eight days before the wreck. After that, it was somebody else's.",
+"hit": true,
+"pause": 0.9,
+"shots": [
+{
+"img": "dx_galley/f04.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the real ship. "
+},
+{
+"vid": "vid/code4.mp4",
+"t": 470.6,
+"tint": "grey",
+"rate": 0.33,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "dx_chart/f01.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "An old map, not the ship's. "
+}
+]
+},
+{
+"id": "h3",
+"text": "Eleven men were on that ship, and not one of them was ever found. But a year later, a federal agent in Texas took two sailors off a Danish ship. They had the same names as two of the missing men.",
+"pause": 0.9,
+"shots": [
+{
+"vid": "vid/dsea.mp4",
+"t": 4758,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "de_real/deer_close.jpg",
+"mode": "in",
+"tint": null,
+"note": "",
+"scrim": true
+},
+{
+"vid": "vid/danm.mp4",
+"t": 104.3,
+"tint": "grey",
+"rate": 0.5,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "h4",
+"text": "This is a true story. The sources are in the description, and where they disagree, I'll tell you.",
+"card": "This is a true story.\nThe sources are in the description.",
+"pause": 0.8
+},
+{
+"id": "a1",
+"text": "The ship was called the Carroll A. Deering. It was built in Bath, Maine, in 1919, and it was named after the owner's son. It was 255 feet long, with five masts.",
+"chapter": "PART ONE|The Old Captain",
+"shots": [
+{
+"img": "de_loc/x_launch.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "de_bath/f02.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "The river at Bath, Maine, today. "
+},
+{
+"img": "de_loc/x_palmer.jpg",
+"mode": "pan",
+"tint": null,
+"note": ""
+}
+]
+},
+{
+"id": "a2",
+"text": "In August of 1920, it left Virginia with a load of coal, going to Brazil. The captain was a man named Merritt, and his son was the first mate.",
+"shots": [
+{
+"img": "de_loc/x_coalp.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 3320,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "de_loc/x_pcoal.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+}
+]
+},
+{
+"id": "a3",
+"text": "But Captain Merritt got sick. They stopped in Delaware, and he and his son got off the ship. One Coast Guard account says that he had also complained about trouble with the crew.",
+"shots": [
+{
+"vid": "vid/dsea.mp4",
+"t": 4730,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "de_loc/x_old.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "dx_lew/f05.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "The coast of Delaware, today. "
+}
+]
+},
+{
+"id": "a4",
+"text": "So the owners called in a retired captain from Portland, Maine. His name was Willis Wormell, and he was 66 years old. His new first mate was Charles McLellan.",
+"shots": [
+{
+"img": "de_loc/x_port.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "de_loc/portland2.jpg",
+"mode": "pan",
+"tint": null,
+"note": ""
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 2122,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "a5",
+"text": "Under them, there was an engineer, a cook, a bosun from Finland, and six sailors from Denmark. That makes eleven. Some of the newspapers said twelve. The youngest one was 18.",
+"pause": 0.6,
+"shots": [
+{
+"img": "dx_deck/f07.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the real ship. "
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4885.2,
+"tint": "grey",
+"rate": 0.3,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/danm.mp4",
+"t": 86.2,
+"tint": "grey",
+"rate": 0.5,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "a6",
+"text": "They got to Rio, and they dropped off the coal. And while he was there, the captain met an old friend. He told him that he didn't trust his crew. The only one he trusted was the engineer, Herbert Bates.",
+"shots": [
+{
+"img": "de_loc/x_rio1.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "de_loc/x_rio3.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "de_loc/x_rio2.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+}
+]
+},
+{
+"id": "a7",
+"text": "On the way home, they stopped in Barbados. The first mate got drunk in a cafe. And another captain heard him say this.",
+"pause": 0.5,
+"shots": [
+{
+"img": "de_loc/x_brid.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "de_barb/f10.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "Bridgetown, Barbados, today. "
+}
+]
+},
+{
+"id": "a8",
+"text": "I'll get the captain before we get to Norfolk, I will.",
+"card": "\"I'll get the captain before we get\nto Norfolk, I will.\"",
+"cps": 15,
+"pause": 1.1,
+"hit": true
+},
+{
+"id": "a9",
+"text": "The first mate was arrested. And Captain Wormell got him out of jail, and took him back on the ship. On January 9th, they left for home.",
+"pause": 0.9,
+"shots": [
+{
+"img": "dx_jail/f00.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, another jail. "
+},
+{
+"vid": "vid/danm.mp4",
+"t": 95.3,
+"tint": "grey",
+"rate": 0.5,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 3323.3,
+"tint": "grey",
+"rate": 0.4,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "b1",
+"text": "Almost three weeks later, the Deering sailed past a lightship. That's a ship with a light on it, and it stays anchored in a place where you can't build a lighthouse. This one was off Cape Lookout, in North Carolina.",
+"chapter": "PART TWO|The Man With Red Hair",
+"shots": [
+{
+"img": "de_loc/x_lsny.jpg",
+"mode": "in",
+"tint": null,
+"note": "",
+"scrim": true
+},
+{
+"img": "de_loc/x_lsb.jpg",
+"mode": "in",
+"tint": null,
+"note": "",
+"scrim": true
+},
+{
+"img": "de_cape/f00.jpg",
+"mode": "in",
+"tint": null,
+"note": "The Cape Lookout lighthouse, today. "
+}
+]
+},
+{
+"id": "b2",
+"text": "A man on the Deering called over to them, with a megaphone. He said that they'd lost both of their anchors in a storm, and he asked them to tell the ship's owners.",
+"shots": [
+{
+"vid": "vid/dsea.mp4",
+"t": 4718,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "dx_anch/f07.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+},
+{
+"img": "de_loc/x_lsd.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "",
+"scrim": true
+}
+]
+},
+{
+"id": "b3",
+"text": "The captain of the lightship was named Jacobson. He said the man was tall and thin, with reddish hair, and a foreign accent. He didn't act like an officer. And he was not the captain.",
+"pause": 0.8,
+"hit": true,
+"shots": [
+{
+"vid": "vid/code4.mp4",
+"t": 299.3,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "de_np/her_not.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4876,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "b4",
+"text": "There was something else. The crew was standing around on the quarterdeck, at the back of the ship. That part is for the officers. Regular sailors weren't supposed to be there.",
+"pause": 0.6,
+"shots": [
+{
+"vid": "vid/dsea.mp4",
+"t": 3896.3,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/danm.mp4",
+"t": 74,
+"tint": "grey",
+"rate": 0.4,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "dx_deck/f13.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the real ship. "
+}
+]
+},
+{
+"id": "b5",
+"text": "And this is the Deering, seen from that lightship. It's the last known photo of the ship. The National Archives says it's from January 28th. The State Department said the ship went by on the 29th.",
+"pause": 1.0,
+"shots": [
+{
+"img": "de_real/deer_full.jpg",
+"mode": "in",
+"tint": null,
+"note": "",
+"scrim": true
+},
+{
+"img": "de_real/deer_close.jpg",
+"mode": "in",
+"tint": null,
+"note": "",
+"scrim": true
+}
+]
+},
+{
+"id": "b6",
+"text": "The radio on the lightship was broken. So when a steamship came by, a little later, they tried to stop it, to pass on the message. It never answered. And they couldn't tell what ship it was.",
+"pause": 0.7,
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 3062,
+"tint": "grey",
+"rate": 0.35,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "de_np/her_noresp.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 3089.5,
+"tint": "grey",
+"rate": 0.6,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "b7",
+"text": "So who was the man with red hair? There's a crew list, copied out by a researcher. The closest one is the bosun, from Finland. It says he had a red face, and hair to match. But it also says he was five foot six. And Jacobson said the man was tall.",
+"pause": 0.8,
+"shots": [
+{
+"vid": "vid/code4.mp4",
+"t": 290,
+"tint": "grey",
+"rate": 0.3,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "dx_pen/f09.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "File photo, not the real list. "
+},
+{
+"vid": "vid/danm.mp4",
+"t": 80,
+"tint": "grey",
+"rate": 0.4,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/rough.mp4",
+"t": 20,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "b8",
+"text": "The next evening, another ship passed the Deering. Its captain wrote that the weather was clear, and all the sails were up. Nothing looked wrong. But it was, quote, steering a peculiar course. It looked like it was heading for Cape Hatteras.",
+"pause": 0.6,
+"shots": [
+{
+"vid": "vid/dsea.mp4",
+"t": 4724,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4762,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "de_hatt/f00.jpg",
+"mode": "in",
+"tint": null,
+"note": "The Cape Hatteras lighthouse. "
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4890,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "b9",
+"text": "There are sandbars out there, for miles, under the water. People call it the Graveyard of the Atlantic.",
+"pause": 1.0,
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 3311,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 3263.5,
+"tint": "grey",
+"rate": 0.6,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "c1",
+"text": "Early the next morning, January 31st, a Coast Guard man named Brady looked out from Cape Hatteras. And there it was. Five masts, with the sails still up, stuck on Diamond Shoals.",
+"chapter": "PART THREE|Nobody On Board",
+"shots": [
+{
+"img": "de_loc/x_hw.jpg",
+"mode": "in",
+"tint": "dark",
+"note": ""
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 3266,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "de_real/deer_close.jpg",
+"mode": "out",
+"tint": null,
+"note": "",
+"scrim": true
+}
+]
+},
+{
+"id": "c2",
+"text": "The Coast Guard sent boats out through the surf. But the waves were so bad, they could only get within a quarter of a mile. They saw a ladder hanging over the side. And no people.",
+"pause": 0.7,
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 3645.5,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05,
+"focus": 0.95
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 3650,
+"tint": "grey",
+"rate": 0.7,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05,
+"focus": 0.95
+},
+{
+"vid": "vid/code4.mp4",
+"t": 567.5,
+"tint": "grey",
+"rate": 0.7,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "c3",
+"text": "It took four days for the water to calm down. Then, on February 4th, Captain James Carlson, from a tugboat called the Rescue, climbed on board.",
+"pause": 0.8,
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 2012,
+"tint": "grey",
+"rate": 0.6,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 1920.5,
+"tint": "grey",
+"rate": 0.6,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 1946,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "c4",
+"text": "On the stove, there was coffee, and pea soup, and a pan of ribs. Somebody had been making a meal.",
+"pause": 0.6,
+"shots": [
+{
+"img": "dx_galley/f01.jpg",
+"mode": "in",
+"tint": null,
+"note": "File photo, not the real ship. "
+},
+{
+"img": "dx_galley/f04.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "File photo, not the real ship. "
+}
+]
+},
+{
+"id": "c5",
+"text": "The ship's log was gone. So were the papers, the clock, the tools they used to find their way, and the crew's own things. Both of the small boats were gone. And there were two red lights up in the rigging. That's a signal that the ship is out of control.",
+"pause": 0.6,
+"shots": [
+{
+"img": "de_bino/f05.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "An old drawing of a sextant. "
+},
+{
+"img": "dx_bunk/f08.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the real ship. "
+},
+{
+"vid": "vid/code4.mp4",
+"t": 74,
+"tint": "grey",
+"rate": 0.3,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "dx_lant/f03.jpg",
+"mode": "in",
+"tint": null,
+"note": "File photo. "
+}
+]
+},
+{
+"id": "c6",
+"text": "The steering gear was smashed. And there was a sledgehammer nearby.",
+"hit": true,
+"pause": 0.9,
+"shots": [
+{
+"vid": "vid/danm.mp4",
+"t": 91.3,
+"tint": "grey",
+"rate": 0.28,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 577,
+"tint": "grey",
+"rate": 0.35,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "c7",
+"text": "Accounts of the search say that three different men had been using the captain's cabin. There was an extra bed in there, and somebody had slept in it.",
+"pause": 0.7,
+"shots": [
+{
+"img": "dx_bunk/f06.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the real ship. "
+},
+{
+"img": "dx_bunk/f07.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the real ship. "
+}
+]
+},
+{
+"id": "c8",
+"text": "And then, there was the map. Captain Wormell had been marking where they were, in his own handwriting. Until January 23rd.",
+"pause": 1.0,
+"shots": [
+{
+"img": "dx_chart/f01.jpg",
+"mode": "in",
+"tint": null,
+"note": "An old map, not the ship's. "
+},
+{
+"img": "dx_chart/f04.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "An old map, not the ship's. "
+}
+]
+},
+{
+"id": "c9",
+"text": "After that, the marks keep going. But the handwriting is different.",
+"hit": true,
+"pause": 1.1,
+"shots": [
+{
+"img": "dx_chart/f02.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the real map. ",
+"focus": 1.0
+}
+]
+},
+{
+"id": "c10",
+"text": "That was about six days before the man with the megaphone.",
+"pause": 0.9,
+"shots": [
+{
+"img": "de_loc/x_lsny.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "",
+"scrim": true
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4902.5,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "c11",
+"text": "The only living things on the ship were three hungry cats. And if you've heard that it was a parrot, that's because of this newspaper, from February 3rd. But the ship wasn't searched until the 4th.",
+"pause": 0.8,
+"shots": [
+{
+"img": "dz_cat/f01.jpg",
+"mode": "in",
+"tint": null,
+"note": "File photo, not the ship's cat. "
+},
+{
+"img": "dz_cat/f03.jpg",
+"mode": "in",
+"tint": null,
+"note": "File photo, not the ship's cat. "
+},
+{
+"img": "de_np/wh_parrot.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_np/wh_gulls.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "d1",
+"text": "For two months, there was nothing. Then a fisherman named Christopher Columbus Gray said he found a bottle on the beach, near Cape Hatteras, with a note in it.",
+"chapter": "PART FOUR|The Bottle",
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 212,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "dx_bottle/f04.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo. "
+},
+{
+"img": "de_wreck/f13.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "Cape Hatteras, today. "
+}
+]
+},
+{
+"id": "d2",
+"text": "At first, he wouldn't tell anybody what it said. He wanted to make a deal with the ship's owners. Then it came out.",
+"pause": 0.5,
+"shots": [
+{
+"img": "de_np/wt_terms.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_np/wt_bottle.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "d3",
+"text": "Deering captured by oil burning boat. Taking off everything, handcuffing crew. Crew hiding all over ship. No chance to make escape.",
+"card": "\"Deering captured by oil burning boat...\ntaking off everything, handcuffing crew.\nCrew hiding all over ship.\nNo chance to make escape.\"",
+"cps": 15,
+"pause": 1.2
+},
+{
+"id": "d4",
+"text": "The captain had a daughter, Lula Wormell. The newspapers said she kept a lamp burning in the window for him. Her family got hold of that note. And they got a letter that the engineer, Herbert Bates, had written to his mother.",
+"shots": [
+{
+"img": "de_np/ri.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_np/ri_lamp.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_np/stl.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "d5",
+"text": "Three handwriting experts compared the two. And they all agreed. It was the engineer's handwriting.",
+"hit": true,
+"pause": 0.8,
+"shots": [
+{
+"img": "de_np/ken_unan.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "dx_bottle/x_sea.jpg",
+"mode": "in",
+"tint": null,
+"note": "File photo. "
+}
+]
+},
+{
+"id": "d6",
+"text": "So Lula went to Washington. And five government departments started looking into it. The State Department said there was every suspicion of foul play.",
+"shots": [
+{
+"img": "de_loc/x_swn.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "de_np/wt_foul.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "d7",
+"text": "The newspapers went crazy. They said it was pirates. They said it was Russians. Other ships had gone missing that winter, too. But most of those had sailed into terrible storms, far out in the Atlantic.",
+"pause": 0.6,
+"shots": [
+{
+"img": "de_np/wt_head.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_np/ken_senator.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_np/idt.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/rough.mp4",
+"t": 34,
+"tint": "grey",
+"rate": 0.6,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "d8",
+"text": "The man in charge of the case was Lawrence Richey. He worked for Herbert Hoover, who was president later on. And Richey's experts checked that note again. But this time, they compared it with the fisherman's own handwriting, from when he was in the Navy.",
+"pause": 0.7,
+"shots": [
+{
+"img": "de_type/f03.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+},
+{
+"img": "de_type/f00.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "File photo. "
+},
+{
+"img": "dx_pen/f09.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, not the real note. "
+}
+]
+},
+{
+"id": "d9",
+"text": "It was his. Gray wrote it himself.",
+"hit": true,
+"pause": 1.0,
+"shots": [
+{
+"img": "de_np/her_joke.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "d10",
+"text": "He ran off, and hid in the swamps. And when they finally got him to come out, he confessed. He wanted a job at the Cape Hatteras lighthouse. So he tried to make the men there look bad, and hoped that one of them would lose his job.",
+"shots": [
+{
+"img": "de_np/her_swamp.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "dz_swamp/f08.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo. "
+},
+{
+"img": "de_np/ind_job.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_loc/x_hat2.jpg",
+"mode": "in",
+"tint": "dark",
+"note": ""
+}
+]
+},
+{
+"id": "d11",
+"text": "He was never charged with anything. They weren't sure that he'd broken any law.",
+"pause": 0.9,
+"shots": [
+{
+"img": "de_np/her_law.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "e1",
+"text": "So the pirates were fake. But the government was still looking for somebody. That same summer, the State Department sent a confidential letter to its offices in port cities around the world.",
+"chapter": "PART FIVE|Two Sailors in Texas",
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 206,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "dz_tele/f00.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+},
+{
+"img": "de_loc/x_fish.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+}
+]
+},
+{
+"id": "e2",
+"text": "It had the names and descriptions of the Deering's crew. And it told them to put those names on the list of suspected aliens. If one of those men turned up on any ship, they had to send a telegram.",
+"pause": 0.6,
+"shots": [
+{
+"img": "de_type/f01.jpg",
+"mode": "pan",
+"tint": "night",
+"note": "File photo. "
+},
+{
+"img": "de_loc/x_v1.jpg",
+"mode": "in",
+"tint": "dark",
+"note": ""
+},
+{
+"img": "dz_tele/f02.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+}
+]
+},
+{
+"id": "e3",
+"text": "Now, I haven't seen the original letters. A researcher copied them out, and they're online. So keep that in mind.",
+"pause": 0.6,
+"shots": [
+{
+"img": "dz_file/f01.jpg",
+"mode": "pan",
+"tint": "dark",
+"note": "File photo. "
+}
+]
+},
+{
+"id": "e4",
+"text": "On December 31st, 1921, the office in Veracruz, Mexico, sent a message. A Danish ship was on its way to Galveston, Texas. And on the crew list, there was an H. C. Jensen, and a Peter Nielsen.",
+"shots": [
+{
+"img": "de_loc/x_v2.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"vid": "vid/danm.mp4",
+"t": 105.4,
+"tint": "grey",
+"rate": 0.25,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4001,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "e5",
+"text": "Two of the missing sailors were named Hans Carl Jensen, and Niels Peter Nielsen. And the descriptions matched, too.",
+"hit": true,
+"pause": 0.9,
+"shots": [
+{
+"vid": "vid/danm.mp4",
+"t": 83.3,
+"tint": "grey",
+"rate": 0.4,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4914,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "e6",
+"text": "On January 4th, a federal agent was waiting at the dock. He took both of them to an office, and asked them where they'd been.",
+"pause": 0.6,
+"shots": [
+{
+"vid": "vid/danm.mp4",
+"t": 63.8,
+"tint": "grey",
+"rate": 0.3,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/danm.mp4",
+"t": 59.2,
+"tint": "grey",
+"rate": 0.3,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "e7",
+"text": "Jensen said he was working on a small boat in Denmark that winter. Nielsen said he'd been arrested over there, on New Year's Day, for being drunk. He said he'd never heard of the Deering.",
+"shots": [
+{
+"img": "de_loc/x_cop1.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+},
+{
+"img": "de_loc/x_cop2.jpg",
+"mode": "in",
+"tint": null,
+"note": ""
+}
+]
+},
+{
+"id": "e8",
+"text": "The agent had no way to check it that day. So he let them go. And if anybody in Denmark ever did check it, the researcher couldn't find the answer.",
+"pause": 0.8,
+"shots": [
+{
+"vid": "vid/dsea.mp4",
+"t": 4766,
+"tint": "grey",
+"rate": 0.3,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "dz_file/f06.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4003.5,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "e9",
+"text": "To be fair, those are very common names in Denmark. So it might mean nothing at all.",
+"pause": 0.9,
+"shots": [
+{
+"img": "dx_storm/f06.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo. "
+}
+]
+},
+{
+"id": "f1",
+"text": "So what happened on that ship? A lot of people thought it was mutiny. The first mate made that threat. The captain's handwriting stopped. And a senator from Maine called it a plain case of mutiny.",
+"chapter": "PART SIX|What Happened?",
+"shots": [
+{
+"img": "de_np/es_mut.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 3882,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"img": "dx_chart/f01.jpg",
+"mode": "pan",
+"tint": "night",
+"note": "An old map, not the ship's. "
+}
+]
+},
+{
+"id": "f2",
+"text": "But there's a problem with that. If you had just taken over a ship, why would you sail right up to a lightship, and ask them to report you?",
+"pause": 0.8,
+"shots": [
+{
+"img": "de_real/deer_close.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "",
+"scrim": true
+},
+{
+"img": "de_loc/x_lsb.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "",
+"scrim": true
+}
+]
+},
+{
+"id": "f3",
+"text": "A Coast Guard captain, named Gaskill, said it was no mystery at all. He thought the men were still on board when it hit the sand. They got into the small boats, and tried to make it to shore. And nobody could live through those waves in a small boat.",
+"shots": [
+{
+"img": "de_np/ind_nomys.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/code4.mp4",
+"t": 582,
+"tint": "grey",
+"rate": 0.6,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 1980,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 253,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "f4",
+"text": "He said you could tell from the sails. But other people looked at those same sails, and decided the opposite. They said the crew would have taken them down first. So the men must have been gone before it ever hit.",
+"pause": 0.7,
+"shots": [
+{
+"img": "de_np/ind_sails.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"vid": "vid/danm.mp4",
+"t": 99.4,
+"tint": "grey",
+"rate": 0.35,
+"label": "Newsreel film of another ship, the Danmark, 1945 (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 3057.3,
+"tint": "grey",
+"rate": 0.3,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "f5",
+"text": "The company that owned the ship thought they ran into a storm, and drowned while they were lowering the boats. And the owner said that it always would remain a mystery.",
+"pause": 0.7,
+"shots": [
+{
+"img": "de_np/her_low.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+},
+{
+"img": "de_np/her_mystery.jpg",
+"mode": "in",
+"tint": null,
+"scrim": true
+}
+]
+},
+{
+"id": "f6",
+"text": "And then there's the steamship Hewitt. It disappeared that same winter, along the same coast, with everybody on board. Some people think it picked up the Deering's crew, and then it sank. But there's no proof.",
+"pause": 0.9,
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 3092,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"vid": "vid/code4.mp4",
+"t": 431,
+"tint": "grey",
+"rate": 0.5,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/code5.mp4",
+"t": 585,
+"tint": "grey",
+"rate": 0.4,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "f7",
+"text": "So here's what we know. After January 23rd, the captain wasn't marking that map. About six days later, somebody else did the talking. And two days after that, the ship was empty.",
+"pause": 0.8,
+"shots": [
+{
+"img": "dx_chart/f02.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "File photo, not the real map. ",
+"focus": 1.0
+},
+{
+"img": "de_real/deer_full.jpg",
+"mode": "out",
+"tint": null,
+"note": "",
+"scrim": true
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 2001,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "f8",
+"text": "Here's what we don't know. Who the man with red hair was. What happened to Captain Wormell. And what made them leave a meal on the stove.",
+"pause": 1.0,
+"shots": [
+{
+"vid": "vid/code4.mp4",
+"t": 120.5,
+"tint": "grey",
+"rate": 0.3,
+"label": "Old movie film, not the real event: 'The Code of the Sea', 1924 (Prelinger / archive.org)",
+"trim": 0.05
+},
+{
+"img": "dx_bunk/f08.jpg",
+"mode": "out",
+"tint": "night",
+"note": "File photo, not the real ship. "
+},
+{
+"img": "dx_galley/f04.jpg",
+"mode": "in",
+"tint": "night",
+"note": "File photo, not the real ship. "
+}
+]
+},
+{
+"id": "f9",
+"text": "The government never gave an official answer. They blew up the wreck that March, so that other ships wouldn't hit it. But a piece of it washed up on Ocracoke Island, and it stayed on that beach for more than thirty years, until a hurricane took it, in 1955.",
+"pause": 0.8,
+"shots": [
+{
+"vid": "vid/uscg.mp4",
+"t": 1960.5,
+"tint": "grey",
+"rate": 0.5,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+},
+{
+"img": "de_real/remains.jpg",
+"mode": "in",
+"tint": null,
+"note": "",
+"scrim": true
+},
+{
+"vid": "vid/uscg.mp4",
+"t": 2020,
+"tint": "grey",
+"rate": 0.3,
+"label": "Real Coast Guard film from the 1930s, not this event: 'The Story of the U.S. Coast Guard' (U.S. National Archives, public domain)",
+"trim": 0.05
+}
+]
+},
+{
+"id": "f10",
+"text": "One thing from that ship did make it home. It was the captain's Bible. They sent it to his daughter.",
+"pause": 1.4,
+"shots": [
+{
+"img": "dx_bible/f08.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "File photo, not the captain's. ",
+"scrim": true
+},
+{
+"img": "de_real/remains.jpg",
+"mode": "out",
+"tint": "dark",
+"note": "",
+"scrim": true
+}
+]
+},
+{
+"id": "f11",
+"text": "So who do you think was holding that megaphone? Tell me in the comments. And subscribe, if you want more true stories, with the real records.",
+"pause": 0.5,
+"shots": [
+{
+"img": "de_real/deer_full.jpg",
+"mode": "in",
+"tint": "dark",
+"note": "",
+"scrim": true
+},
+{
+"vid": "vid/dsea.mp4",
+"t": 4904.2,
+"tint": "grey",
+"rate": 0.3,
+"label": "Old movie film, not the real ship: 'Down to the Sea in Ships', 1922 (public domain, archive.org)",
+"trim": 0.05
+},
+{
+"vid": "vid/rough.mp4",
+"t": 44,
+"tint": "grey",
+"rate": 0.4,
+"label": "Real sea film from around 1900, place not given: 'Rough Sea' (public domain, archive.org)",
+"trim": 0.05
+}
+]
+}
+]
+}
